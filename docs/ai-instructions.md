@@ -42,6 +42,7 @@ Start here even if the person's first message is a general request, such as "I w
 | Got a reply from Discord | [5. Discord's replies, decoded](05-replies-decoded.md): match the reply to a section and use its follow-up |
 | Discord says it's done; wants to check | [6. Check the result](06-check-the-result.md) |
 | A month has passed, or the reply refused without reasons | [7. Deadlines and complaints](07-deadlines-and-complaints.md), then [11. Templates](11-templates.md) |
+| Silence, repeated templates or vague answers; unsure whether to keep chasing | [13. When Discord doesn't really answer](13-no-real-answer.md) |
 | Account banned or deleted | [12. Deleted or banned accounts](12-banned-accounts.md) |
 | Wants to know what Discord holds, not erase yet | [11. Templates](11-templates.md#access-request-everything-discord-holds-about-you-general-dsar) (general access request) |
 | Asks "why" or wants the legal basis | [10. Legal reference](10-legal-reference.md) and [1. How it works](01-how-it-works.md#which-erasure-ground-applies) |
