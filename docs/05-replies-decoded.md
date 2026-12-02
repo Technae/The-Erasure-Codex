@@ -93,13 +93,17 @@ The helper script's `compare … --remaining remaining.csv` option writes that f
 
 **What it means:** Discord won't define "access". This is the point where many people give up. Don't: you now have a clear record that Discord has refused part of your request without giving a legal reason.
 
+**Discord's own article doesn't mention this condition.** Its retention article, [How long Discord keeps your information](https://support.discord.com/hc/en-us/articles/5431812448791), says that "if you need help deleting content, you can write in to privacy@discord.com". It says nothing about leaving out spaces you can still access. The only access condition on that page is for deleting messages yourself ("if you still have access to the space where you posted it"). You can quote this in your reply.
+
 **Reply:** send one final, short message, optionally escalate to the Data Protection Officer ([DPO template 1](11-templates.md#dpo-template-1-escalating-an-erasure-request)), then move on to [Step 7](07-deadlines-and-complaints.md). Escalating doesn't restart the deadline on your original request.
 
 ```
 Thank you. You have not erased [number] of the messages I asked you to
 erase, and have not given reasons for keeping them: you have not identified
 the purpose and legal basis, or explained why it applies to these
-messages. Unless I
+messages. [Your article "How long Discord keeps your information" says
+that if I need help deleting content, I can write to privacy@discord.com.
+It mentions no condition about access.] Unless I
 receive that information, or confirmation that they have been erased,
 within the one-month period under Article 12(3), I will complain to
 [your data protection authority].
@@ -129,6 +133,8 @@ Article 12(3) runs from that date.
 ## Nothing at all
 
 If a month passes with no reply and no notice of an extension, Discord has missed the deadline. See [Step 7](07-deadlines-and-complaints.md).
+
+For silence, vague answers and refusals without reasons in general, and when to stop chasing and complain, see [When Discord doesn't really answer](13-no-real-answer.md).
 
 ## General tips
 

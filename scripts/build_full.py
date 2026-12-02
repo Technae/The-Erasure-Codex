@@ -5,7 +5,7 @@ Run from the repository root after changing any page:
 
     python3 scripts/build_full.py
 
-It joins docs/ai-instructions.md, README.md, docs/01-12 and scripts/README.md,
+It joins docs/ai-instructions.md, README.md, docs/01-13 and scripts/README.md,
 rewrites relative links as full GitHub links so they work from a single file,
 and drops the per-page navigation lines and any line marked
 <!-- source only -->. Uses only the standard library.

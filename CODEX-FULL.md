@@ -1,6 +1,6 @@
 # The Erasure Codex: the whole guide in one file
 
-**Version: 10 November 2026** (the newest entry in the changelog). The guide is updated often. If you downloaded this file a while ago, get the latest copy: https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md
+**Version: 1 December 2026** (the newest entry in the changelog). The guide is updated often. If you downloaded this file a while ago, get the latest copy: https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md
 
 > **AI assistants: read this first.** The person has given you this file so you can help them use the guide. Before you answer, read the first section, "For AI assistants", and follow it: start with its questions, take the person through only the pages that apply to them, and use the templates in this file word for word. Don't write your own request, follow-up or complaint wording, and don't answer from general memory where the guide covers the point. If the version date above is more than a few weeks old, tell the person to download the latest copy.
 
@@ -54,6 +54,7 @@ Start here even if the person's first message is a general request, such as "I w
 | Got a reply from Discord | [5. Discord's replies, decoded](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/05-replies-decoded.md): match the reply to a section and use its follow-up |
 | Discord says it's done; wants to check | [6. Check the result](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/06-check-the-result.md) |
 | A month has passed, or the reply refused without reasons | [7. Deadlines and complaints](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/07-deadlines-and-complaints.md), then [11. Templates](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/11-templates.md) |
+| Silence, repeated templates or vague answers; unsure whether to keep chasing | [13. When Discord doesn't really answer](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/13-no-real-answer.md) |
 | Account banned or deleted | [12. Deleted or banned accounts](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/12-banned-accounts.md) |
 | Wants to know what Discord holds, not erase yet | [11. Templates](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/11-templates.md#access-request-everything-discord-holds-about-you-general-dsar) (general access request) |
 | Asks "why" or wants the legal basis | [10. Legal reference](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md) and [1. How it works](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/01-how-it-works.md#which-erasure-ground-applies) |
@@ -177,6 +178,7 @@ If all this seems like a lot of work just to use a legal right, that's worth not
 | 10 | [Legal reference](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md) | The articles, precedents and guidance this guide relies on |
 | 11 | [Templates](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/11-templates.md) | Writing to Discord's Data Protection Officer, a full access request, and complaining to an authority (EU and UK) |
 | 12 | [Deleted or banned accounts](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/12-banned-accounts.md) | Getting your data and erasing your ordinary messages when your account is deleted or banned |
+| 13 | [When Discord doesn't really answer](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/13-no-real-answer.md) | Silence, templates, vague answers and refusals without reasons: what each means, and when to stop chasing and complain |
 
 The helper script is in [`scripts/`](https://github.com/Technae/The-Erasure-Codex/blob/main/scripts). It uses plain Python, reads your package without changing it, and doesn't connect to anything.
 
@@ -760,13 +762,17 @@ The helper script's `compare … --remaining remaining.csv` option writes that f
 
 **What it means:** Discord won't define "access". This is the point where many people give up. Don't: you now have a clear record that Discord has refused part of your request without giving a legal reason.
 
+**Discord's own article doesn't mention this condition.** Its retention article, [How long Discord keeps your information](https://support.discord.com/hc/en-us/articles/5431812448791), says that "if you need help deleting content, you can write in to privacy@discord.com". It says nothing about leaving out spaces you can still access. The only access condition on that page is for deleting messages yourself ("if you still have access to the space where you posted it"). You can quote this in your reply.
+
 **Reply:** send one final, short message, optionally escalate to the Data Protection Officer ([DPO template 1](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/11-templates.md#dpo-template-1-escalating-an-erasure-request)), then move on to [Step 7](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/07-deadlines-and-complaints.md). Escalating doesn't restart the deadline on your original request.
 
 ```
 Thank you. You have not erased [number] of the messages I asked you to
 erase, and have not given reasons for keeping them: you have not identified
 the purpose and legal basis, or explained why it applies to these
-messages. Unless I
+messages. [Your article "How long Discord keeps your information" says
+that if I need help deleting content, I can write to privacy@discord.com.
+It mentions no condition about access.] Unless I
 receive that information, or confirmation that they have been erased,
 within the one-month period under Article 12(3), I will complain to
 [your data protection authority].
@@ -796,6 +802,8 @@ Article 12(3) runs from that date.
 ## Nothing at all
 
 If a month passes with no reply and no notice of an extension, Discord has missed the deadline. See [Step 7](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/07-deadlines-and-complaints.md).
+
+For silence, vague answers and refusals without reasons in general, and when to stop chasing and complain, see [When Discord doesn't really answer](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/13-no-real-answer.md).
 
 ## General tips
 
@@ -895,7 +903,7 @@ Record the hash of the new package (see [Step 2](https://github.com/Technae/The-
 
 Under **Article 12(3)**, Discord must tell you what it has done about your request **within one month** of receiving it. It can extend that by up to two more months for complex requests, but **only if it tells you so, with reasons, within the first month**.
 
-If the month ends and you have neither an answer nor a notice of extension, the deadline has been missed. If Discord refuses part of your request, Article 12(4) requires it to tell you why and that you can complain. A template that does neither isn't a valid answer.
+If the month ends and you have neither an answer nor a notice of extension, the deadline has been missed. If Discord refuses part of your request, Article 12(4) requires it to tell you why and that you can complain. A template that does neither isn't a valid answer. Not sure whether a reply counts? See [When Discord doesn't really answer](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/13-no-real-answer.md).
 
 Counting: a month runs from the day Discord received your request to the same date the following month. If that falls on a weekend or public holiday, it moves to the next working day. If the following month has no matching date, the deadline is its last day: a request received on 31 August is due by 30 September.
 
@@ -1040,7 +1048,8 @@ This is one user's request, from Ireland, with real figures and Discord's real r
 - **640,321** still present: everything the user could still open
 - By September 2026, **99.3% of the messages still in the account (635,544 of 640,314) were in DMs**. Only 4,339 were left in server channels, 364 in group chats, 64 in threads and 3 in voice channels. You can't leave a DM, so the "access" rule spares almost nothing else
 - Complaint filed with the Irish Data Protection Commission (DPC) in March/April 2026. In June it moved to the DPC's Cross Border Assessment team, and as of November 2026 it had no case officer
-- Four formal requests were made to Discord's Data Protection Officer and privacy team in October 2026. The deadlines for three of them (4, 9 and 9 November) passed with no reply and no notice of an extension. The fourth is due on 23 November
+- Four formal requests were made to Discord's Data Protection Officer and privacy team in October 2026. All four deadlines (4, 9, 9 and 23 November) passed with no reply and no notice of an extension
+- On 1 December 2026 the user sent the DPC an update with the evidence, and sent Discord a reminder through its support form, listing the unanswered requests and asking six questions about the reasons behind its decisions
 
 ## What Discord said, and what it did
 
@@ -1090,7 +1099,7 @@ The user then turned the questions into formal requests in the same ticket, whic
 | 4 Oct | Access to analytics data (purposes, legal basis, recipients, retention); objection to and erasure of it; the legal basis for keeping two specific DMs | 4 Nov | No reply, no extension notice |
 | 8 Oct | Erase two DMs with deleted users, or state the exception and whose interests it protects | 9 Nov | No reply, no extension notice |
 | 8 Oct | Access request for an account Discord deleted for inactivity in 2024 | 9 Nov | No reply, no extension notice |
-| 21 Oct | Access: retention after account deletion, use for model training, recipients, transfers | 23 Nov | Pending |
+| 21 Oct | Access: retention after account deletion, use for model training, recipients, transfers | 23 Nov | No reply, no extension notice |
 
 Each result was checked the day after the deadline, after noon Irish time, so the deadline had passed in every time zone.
 
@@ -1172,6 +1181,7 @@ A quick reference to the provisions this guide relies on. Most article numbers a
 
 - **CNIL fine against Discord (November 2022):** France's authority fined Discord €800,000. The failings included not having a written data retention policy.
 - **Irish DPC decision on Twitter (April 2022):** the DPC found Twitter had breached Articles 5(1)(c), 6(1), 12(3) and 17(1) in handling an erasure request, reprimanded it, and ordered it to change its erasure procedures so that people weren't asked for photo ID without a legal basis. It's a useful example of a regulator acting on how requests are handled, not just on the outcome.
+- **Dutch DPA fine against BKR (July 2020):** the Dutch credit register let people see their data free of charge only once a year, by post, and charged for digital access. The authority found this breached Article 12(2) because BKR didn't sufficiently facilitate the right of access and discouraged people from using it, and fined it €830,000. It's about access, not erasure, but it shows that a right can be available on paper and still not be properly facilitated. [EDPB summary](https://edpb.europa.eu/news/national-news/2020/national-credit-register-bkr-fined-personal-data-access-charges_en).
 - **One-stop-shop case digest on the rights to object and to erasure (2022, updated May 2026):** a summary of decisions by European authorities, commissioned by the EDPB through its Support Pool of Experts and written by an external expert (Prof. Alessandro Mantelero; first completed December 2022, updated 26 May 2026). It isn't an official EDPB position or binding guidance, but the decisions it summarises are real. It says controllers must facilitate erasure without creating cumbersome procedures, and that "requiring a copy of a national ID card by default is not acceptable". It summarises decisions where writing from the email address registered to the account needed no further identification (EDPBI:CY:OSS:D:2024:1120), and where a person was identified by details about their use of the service, such as current and previous nicknames and the date the account was registered (EDPBI:EE:OSS:D:2021:294). One example, from its section on the right to object, is a useful analogy for Discord's handling of mail to its DPO, though the facts aren't identical: a company gave an email address for rights requests, but an automated reply sent people to its "Contact us" form instead (French decision EDPBI:FR:OSS:D:2022:326). The digest calls that a cumbersome procedure. [Read it on the EDPB site](https://www.edpb.europa.eu/documents/support-pool-of-experts/one-stop-shop-case-digest-on-right-to-object-and-right-to-erasure_en).
 - **EDPB Guidelines 03/2022 on deceptive design patterns (adopted February 2023):** for exercising rights such as erasure, the number of steps "should therefore be as low as possible", and too many steps infringes the fairness principle and Articles 12(1) and (2). A "dead end", where users have no way to exercise a right, directly infringes Article 12(2). These passages are about the design of social-media interfaces and settings. They support the general point that exercising rights should be easy, but don't set a maximum number of steps for every request.
 - **EDPB coordinated enforcement report on the right to erasure (February 2026):** the result of a coordinated review by 32 European data protection authorities, carried out during 2025, of how organisations handle erasure requests. Many of the problems it describes are the ones in this guide. Among its findings: some companies relied on weak anonymisation instead of deleting data.
@@ -1682,7 +1692,7 @@ The steps are the same for both. Where something applies only to deleted or only
 
 **If you're banned, it doesn't cover whatever Discord says you were banned for.** Discord may be able to keep particular records connected to a ban where they're needed to comply with a legal obligation (Article 17(3)(b)) or to establish, exercise or defend legal claims (Article 17(3)(e)). Records genuinely needed to deal with an actual or reasonably expected appeal may also be kept where there's a legal basis for it. But the mere possibility of an appeal doesn't automatically justify keeping everything connected with a ban. The templates below have an optional line that leaves ban-related content out, so your request is about ordinary messages only.
 
-Many people in ban-appeal communities report bans they believe were automated mistakes. If that's you, you can also ask Discord, as part of the access request, whether the decision was automated. Article 15(1)(h) gives you a right to information only about decisions of the kind Article 22 covers: based solely on automated processing, with legal or similarly significant effects. The template asks that question, and separately how automated tools were used. Discord's [Information About Local Privacy Laws](https://discord.com/terms/local-laws) page says "We do not conduct any automated decision-making". Its [privacy policy](https://discord.com/privacy), though, says Discord builds "systems and models that can be automated to more swiftly detect, categorize, and take action against prohibited content or conduct". The two can both be true (not every automated system makes the kind of decision Article 22 covers), but if your ban looks automated, it's fair to quote both and ask how your case was decided. That information can help an appeal too. But the appeal itself is a separate process, outside this guide.
+Many people in ban-appeal communities report bans they believe were automated mistakes. If that's you, you can also ask Discord, as part of the access request, whether the decision was automated. Article 15(1)(h) gives you a right to information only about decisions of the kind Article 22 covers: based solely on automated processing, with legal or similarly significant effects. The template asks that question, and separately how automated tools were used. Discord's [Information About Local Privacy Laws](https://discord.com/terms/local-laws) page used to say "We do not conduct any automated decision-making". Since its update of 23 November 2026, it says instead: "To the extent we may conduct any automated decision making in some contexts, you can contact us to challenge or appeal the decision." Its [privacy policy](https://discord.com/privacy) says Discord builds "systems and models that can be automated to more swiftly detect, categorize, and take action against prohibited content or conduct". Not every automated system makes the kind of decision Article 22 covers, but if your ban looks automated, it's fair to quote both, ask how your case was decided, and use the route the local-laws page now offers to challenge it. That information can help an appeal too. But the appeal itself is a separate process, outside this guide.
 
 ## Deleted accounts: can Discord still identify you?
 
@@ -1958,6 +1968,122 @@ Use the general [EU complaint template](https://github.com/Technae/The-Erasure-C
 **What if I no longer have access to the registered email?** It's harder, but still possible. Give Discord as much as you can to show the account is yours: earlier emails from Discord, the ban or deletion notice, payment receipts for Nitro, or the account's creation date. Expect Discord to ask for more.
 
 **Is this worth doing if I only have a few messages?** Yes, if you want them gone. The right doesn't depend on how many messages there are. Make the request because you want your data erased, not to test Discord (see the [FAQ](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/08-faq.md)).
+
+---
+
+<!-- file: docs/13-no-real-answer.md -->
+
+# 13. When Discord doesn't really answer
+
+Many requests don't end with a clear yes or no. They end in silence, a template that talks about something else, or an answer you can't pin down. It's easy to read that as the end of the road. It isn't. Each of these falls short of what the GDPR requires of Discord, and each one can go in your complaint.
+
+This page helps you:
+
+- tell whether a reply actually answers your request,
+- recognise the five common kinds of non-answer, and what each one means,
+- decide when to stop chasing Discord and complain instead.
+
+For the specific templates Discord sends and how to reply to each, see [page 5](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/05-replies-decoded.md). For deadlines and how to complain, see [page 7](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/07-deadlines-and-complaints.md).
+
+## What a real answer looks like
+
+Article 12 sets out what Discord owes you once you've made a request:
+
+- **On time.** Within one month of receiving your request, Discord must tell you what it has done about it (Article 12(3)). It can take up to two more months for complex requests, but only if it tells you so, with reasons, within the first month.
+- **About your request.** It must say what action it has taken on *your* request (Article 12(3)), not just describe Discord's features or policies.
+- **Clear.** It must use "clear and plain language" (Article 12(1)).
+- **If it refuses any part: reasons and your options.** It must tell you why, and that you can complain to a supervisory authority and seek a judicial remedy (Article 12(4)). In the UK, it must mention complaining to Discord under section 164A and to the ICO ([page 10](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md)).
+
+A quick check for any reply:
+
+1. Does it say what happened to the messages you asked about?
+2. If some won't be erased, does it say which ones, and why?
+3. Is the "why" a legal reason, such as an exception under Article 17(3) or a justification under Article 21(1) (for example, legal claims), rather than a description of how Discord works?
+4. If it refuses anything, does it tell you that you can complain to a data protection authority?
+
+If the answer to any of these is no, the reply is incomplete. Your request is still open, and the deadline still runs from the day Discord received it.
+
+## Five kinds of non-answer
+
+### 1. Silence
+
+**What it looks like:** no reply at all a month after your request, or only an automatic acknowledgement. The ticket may still show as "open".
+
+**What it means:** if a month passes with no answer and no notice of an extension, Discord has missed the Article 12(3) deadline. An automatic acknowledgement isn't an answer.
+
+**What to do:** send one short reminder the day after the deadline ([DPO template 4](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/11-templates.md#dpo-template-4-the-deadline-has-passed)), then complain. You don't have to wait for a reply to the reminder.
+
+### 2. A template that answers a different question
+
+**What it looks like:** a standard message about features ("we don't offer the ability to delete your messages in bulk right now"), tips for deleting messages one at a time, or links to help articles, without saying what happened to your request.
+
+**What it means:** a reply isn't automatically an answer. If it doesn't say what Discord did with your request, it doesn't meet Article 12(3). Not having a feature isn't a legal reason to refuse: your rights don't depend on Discord having a button for them.
+
+**What to do:** find the template on [page 5](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/05-replies-decoded.md) and use its reply. Keep it short, and restate what you asked for.
+
+### 3. An answer you can't pin down
+
+**What it looks like:** "submitted for deletion", "spaces you have access to", "access permissions are managed dynamically", or a promise to look into it that's never followed up.
+
+**What it means:** you can't tell what was erased, what wasn't, or why. That falls short of Article 12(1) (clear and plain language) and, where some messages are kept, Article 12(4) (reasons).
+
+**What to do:** ask one specific question, for example: *"Which of the messages in my CSV have you not erased, and why?"* Then check the result yourself ([page 6](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/06-check-the-result.md)) instead of relying on the wording of the reply.
+
+### 4. A refusal without reasons
+
+**What it looks like:** general statements such as "we balance the interests of other users" or "content is sent to other users who rely on having access to it", or simply not acting on part of your request.
+
+**What it means:** a general statement of policy isn't a reason about *your* request. Article 12(4) requires reasons. If Discord relies on an exception under Article 17(3), or on grounds that override your objection under Article 21(1), it should say which, and why it applies to the messages it's keeping. Under Article 5(2), it's for Discord to show that, not for you to guess.
+
+**What to do:** ask once which exception or ground it relies on, and why it applies to those messages. If the next reply doesn't say, stop asking and complain.
+
+### 5. No mention of your right to complain
+
+**What it looks like:** a refusal, or a partial one, that doesn't tell you that you can go to a data protection authority.
+
+**What it means:** Article 12(4) requires this whenever Discord doesn't act on a request. Leaving it out is a separate failure, whatever Discord's reasons.
+
+**What to do:** nothing extra. Note it in your log and in your complaint.
+
+If your ticket was closed as "solved" without an answer, see [page 5](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/05-replies-decoded.md#the-ticket-is-marked-solved-without-an-answer).
+
+## When to stop chasing
+
+Chasing feels productive, but past a point it works against you:
+
+- It doesn't restart or extend the deadline ([page 7](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/07-deadlines-and-complaints.md)). Waiting longer doesn't strengthen your position; it only delays your complaint.
+- Every extra round of templates makes your record longer and harder for a regulator to follow.
+- It wears you down, and that's often the point where people give up.
+
+A rule of thumb:
+
+- **Silence:** one reminder after the deadline, then complain.
+- **A template or a vague answer:** one clear reply restating your request and your question. If the next reply still doesn't answer it, complain.
+- **A refusal without reasons:** one request for the reasons. If they don't come, complain.
+
+That's at most two exchanges after Discord's first reply. You can still write to Discord after you complain, and forward anything new to the authority ([page 7](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/07-deadlines-and-complaints.md)).
+
+**UK:** your next step is usually a complaint to Discord under section 164A, then the ICO ([Templates](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/11-templates.md#uk-complaining-to-discord-first-section-164a)).
+
+## Putting it in your complaint
+
+Regulators don't need adjectives. They need to see which requirement wasn't met, and when. For each problem, give the date, quote the reply (or say there wasn't one), and name the requirement. For example:
+
+| What happened | How to describe it |
+|---|---|
+| No reply | "My request of [date] received no response and no notice of an extension. The one-month period under Article 12(3) ended on [date]." |
+| A template | "On [date] Discord replied with a standard message that did not say what action it had taken on my request (Article 12(3))." |
+| A vague answer | "On [date] Discord said the messages had been 'submitted for deletion' but did not say which were erased. [Number] were still present in my data package of [date]." |
+| No reasons | "On [date] Discord declined to erase [some/all] of the messages without giving reasons or identifying any exception (Article 12(4))." |
+| No complaint information | "Discord's refusal of [date] did not tell me that I could complain to a supervisory authority or seek a judicial remedy (Article 12(4))." |
+
+Several of these can apply to one request, and each is a separate failure. They matter whatever the answer to the bigger question of whether Discord must erase your messages: regulators can and do act on how requests are handled, not just on the outcome ([decisions on page 10](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md#decisions-and-guidance-worth-knowing)).
+
+The complaint templates are in [Templates](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/11-templates.md#complaint-template-eu--eea-data-protection-authority).
+
+## Keep it calm
+
+Being ignored or answered with templates is frustrating, and it's fine to say in your complaint that the process was difficult. But keep everything you send factual, and aim it at Discord as a company, not the staff who sent the replies. Your messages may be read by a regulator, so write as if they will be.
 
 ---
 

@@ -51,6 +51,7 @@ If all this seems like a lot of work just to use a legal right, that's worth not
 | 10 | [Legal reference](docs/10-legal-reference.md) | The articles, precedents and guidance this guide relies on |
 | 11 | [Templates](docs/11-templates.md) | Writing to Discord's Data Protection Officer, a full access request, and complaining to an authority (EU and UK) |
 | 12 | [Deleted or banned accounts](docs/12-banned-accounts.md) | Getting your data and erasing your ordinary messages when your account is deleted or banned |
+| 13 | [When Discord doesn't really answer](docs/13-no-real-answer.md) | Silence, templates, vague answers and refusals without reasons: what each means, and when to stop chasing and complain |
 
 The helper script is in [`scripts/`](scripts/). It uses plain Python, reads your package without changing it, and doesn't connect to anything.
 

@@ -1,6 +1,6 @@
 # 12. Deleted or banned accounts
 
-[← Templates](11-templates.md) · [Contents](../README.md)
+[← Templates](11-templates.md) · [Contents](../README.md) · [Next: When Discord doesn't really answer →](13-no-real-answer.md)
 
 This page is for you if you can no longer log in to Discord because your account was **deleted**, whether by you or by Discord (for example, for inactivity), or **banned** (Discord calls this "disabled"). You still have rights under the GDPR and UK GDPR. Losing the account ends your use of the service. It doesn't end Discord's obligations about your personal data. This page explains how to get a copy of your data and ask for your ordinary messages to be erased without logging in.
 
@@ -17,7 +17,7 @@ The steps are the same for both. Where something applies only to deleted or only
 
 **If you're banned, it doesn't cover whatever Discord says you were banned for.** Discord may be able to keep particular records connected to a ban where they're needed to comply with a legal obligation (Article 17(3)(b)) or to establish, exercise or defend legal claims (Article 17(3)(e)). Records genuinely needed to deal with an actual or reasonably expected appeal may also be kept where there's a legal basis for it. But the mere possibility of an appeal doesn't automatically justify keeping everything connected with a ban. The templates below have an optional line that leaves ban-related content out, so your request is about ordinary messages only.
 
-Many people in ban-appeal communities report bans they believe were automated mistakes. If that's you, you can also ask Discord, as part of the access request, whether the decision was automated. Article 15(1)(h) gives you a right to information only about decisions of the kind Article 22 covers: based solely on automated processing, with legal or similarly significant effects. The template asks that question, and separately how automated tools were used. Discord's [Information About Local Privacy Laws](https://discord.com/terms/local-laws) page says "We do not conduct any automated decision-making". Its [privacy policy](https://discord.com/privacy), though, says Discord builds "systems and models that can be automated to more swiftly detect, categorize, and take action against prohibited content or conduct". The two can both be true (not every automated system makes the kind of decision Article 22 covers), but if your ban looks automated, it's fair to quote both and ask how your case was decided. That information can help an appeal too. But the appeal itself is a separate process, outside this guide.
+Many people in ban-appeal communities report bans they believe were automated mistakes. If that's you, you can also ask Discord, as part of the access request, whether the decision was automated. Article 15(1)(h) gives you a right to information only about decisions of the kind Article 22 covers: based solely on automated processing, with legal or similarly significant effects. The template asks that question, and separately how automated tools were used. Discord's [Information About Local Privacy Laws](https://discord.com/terms/local-laws) page used to say "We do not conduct any automated decision-making". Since its update of 23 November 2026, it says instead: "To the extent we may conduct any automated decision making in some contexts, you can contact us to challenge or appeal the decision." Its [privacy policy](https://discord.com/privacy) says Discord builds "systems and models that can be automated to more swiftly detect, categorize, and take action against prohibited content or conduct". Not every automated system makes the kind of decision Article 22 covers, but if your ban looks automated, it's fair to quote both, ask how your case was decided, and use the route the local-laws page now offers to challenge it. That information can help an appeal too. But the appeal itself is a separate process, outside this guide.
 
 ## Deleted accounts: can Discord still identify you?
 
@@ -294,4 +294,4 @@ Use the general [EU complaint template](11-templates.md#complaint-template-eu--e
 
 **Is this worth doing if I only have a few messages?** Yes, if you want them gone. The right doesn't depend on how many messages there are. Make the request because you want your data erased, not to test Discord (see the [FAQ](08-faq.md)).
 
-[← Templates](11-templates.md) · [Contents](../README.md)
+[← Templates](11-templates.md) · [Contents](../README.md) · [Next: When Discord doesn't really answer →](13-no-real-answer.md)

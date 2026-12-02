@@ -8,6 +8,21 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
+## 1 December 2026
+
+### Updated: Discord's changed wording, and the case study
+- **Page 12:** Discord's local-laws page no longer says "We do not conduct any automated decision-making". Since 23 November 2026 it says you can contact Discord "to challenge or appeal the decision" where it uses automated decision-making. The page now quotes the new wording. *Why:* the old quote was out of date, and the new one gives banned users a published route to challenge an automated decision.
+- **Page 5:** added that Discord's retention article tells users who need help deleting content to write to privacy@discord.com, with no condition about access, and an optional line quoting it in the reply template. *Why:* it's Discord's own published wording, and it doesn't mention the access rule Discord applies.
+- **Page 9:** all four October deadlines have now passed with no reply; added the 1 December update to the DPC and reminder to Discord.
+- **Page 10:** the BKR link now points to the English version of the EDPB page.
+
+## 29 November 2026
+
+### Added: page 13, "When Discord doesn't really answer"
+- **New page** on silence, templates that answer a different question, vague answers, refusals without reasons, and refusals that don't mention your right to complain: what Article 12 requires, what each kind of non-answer means, when to stop chasing (at most two exchanges after Discord's first reply), and how to describe each one in a complaint. *Why:* many people stop at this point, and the guide didn't say clearly when to stop chasing and complain.
+- **Linked from** the contents, pages 5, 7 and 12, and the AI instructions.
+- **Added (page 10):** the Dutch DPA's 2020 fine against BKR under Article 12(2), for making access available but not properly facilitating it. *Why:* it supports the point that a right can exist on paper and still not be facilitated.
+
 ## 10 November 2026
 
 ### Updated: case study results
