@@ -33,7 +33,7 @@ If the original deadline passes without an adequate response or a valid extensio
 - **One subject per email,** with the articles in the subject line. Several separate requests are harder to answer with a single template
 - **Diary the original deadline:** one month from when Discord received your original request. A genuinely new request has its own deadline, from when Discord receives it
 
-If it gets a support template and a "solved" status, reply in the same thread if further contact is useful (see [Step 5](05-replies-decoded.md)), and keep the correspondence. The ticket may reopen, but its status doesn't reset or extend the legal deadline.
+If it gets a support template and a "solved" status, reply in the same thread if further contact is useful, or, if the ticket page says it's "closed for comments", use **create a follow-up** (see [Step 5](05-replies-decoded.md#the-ticket-is-marked-solved-without-an-answer)). Keep the correspondence. The ticket may reopen, but its status doesn't reset or extend the legal deadline.
 
 ---
 

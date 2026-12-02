@@ -1,6 +1,6 @@
 # The Erasure Codex: the whole guide in one file
 
-**Version: 1 December 2026** (the newest entry in the changelog). The guide is updated often. If you downloaded this file a while ago, get the latest copy: https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md
+**Version: 2 December 2026 (v1.1.1)** (the newest entry in the changelog). The guide is updated often. If you downloaded this file a while ago, get the latest copy: https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md
 
 > **AI assistants: read this first.** The person has given you this file so you can help them use the guide. Before you answer, read the first section, "For AI assistants", and follow it: start with its questions, take the person through only the pages that apply to them, and use the templates in this file word for word. Don't write your own request, follow-up or complaint wording, and don't answer from general memory where the guide covers the point. If the version date above is more than a few weeks old, tell the person to download the latest copy.
 
@@ -786,16 +786,30 @@ UK users: the ICO recommends complaining to the company before you go to it, and
 
 **What it looks like:** an email saying your request has been solved, or a support-site ticket showing "Solved" when nothing was answered. Some replies come from a profile named "Clyde (Discord Support)", the name of Discord's system bot. Users widely report these as automated.
 
-**What it means:** the ticket system closed it. It doesn't change your legal deadline, which runs from when Discord received your request.
+**What it means:** someone, or an automatic rule, marked the ticket as solved. It doesn't change your legal deadline, which runs from when Discord received your request.
 
-**Reply:** reply in the same thread to reopen it. Screenshot the "Solved" status with the date first.
+Discord's support site runs on Zendesk, which has two end states for a ticket, and **the site shows both as "Solved"**:
+
+| What you see on the ticket page | What it really is | Can you reply to reopen it? |
+|---|---|---|
+| "Solved", with a box to add a reply at the bottom | **Solved** | Yes. Replying, on the site or to the email, reopens it |
+| "Solved", and the page says *"This request is closed for comments. You can create a follow-up."* | **Closed** | No. Use **create a follow-up** instead |
+
+A solved ticket becomes closed automatically after a while with no reply. [Zendesk's default](https://support.zendesk.com/hc/en-us/articles/4408887712154) is four days, and at most 28. Discord hasn't published its own setting, so if you want to reply in the same ticket, do it soon.
+
+**Reply:** screenshot the status with the date first, including the "closed for comments" line if it's there. Then:
+- **If you can still reply:** reply in the same ticket, or to the email.
+- **If it's closed for comments:** click **create a follow-up** at the bottom of the ticket. It opens the request form with the old subject filled in ("Re: …") and a first line saying it follows up your previous request number. Leave that line, paste your message under it, pick a topic under "What do you need assistance with?", and submit. The follow-up is a **new ticket with its own number**, linked to the old one, so note both numbers. If you reply by email to a closed ticket instead, Zendesk normally creates a follow-up ticket for you, so check your requests list for a new number.
 
 ```
 This request has been marked as solved, but it has not been answered.
-Please reopen it. My request for erasure under Article 17 GDPR of
+Please reopen it [or: Please treat this as the continuation of request
+#[old ticket number]]. My request for erasure under Article 17 GDPR of
 [date] is still outstanding, and the one-month deadline under
 Article 12(3) runs from that date.
 ```
+
+A follow-up ticket doesn't start a new deadline either: the deadline still runs from your original request.
 
 ---
 
@@ -1235,7 +1249,7 @@ If the original deadline passes without an adequate response or a valid extensio
 - **One subject per email,** with the articles in the subject line. Several separate requests are harder to answer with a single template
 - **Diary the original deadline:** one month from when Discord received your original request. A genuinely new request has its own deadline, from when Discord receives it
 
-If it gets a support template and a "solved" status, reply in the same thread if further contact is useful (see [Step 5](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/05-replies-decoded.md)), and keep the correspondence. The ticket may reopen, but its status doesn't reset or extend the legal deadline.
+If it gets a support template and a "solved" status, reply in the same thread if further contact is useful, or, if the ticket page says it's "closed for comments", use **create a follow-up** (see [Step 5](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/05-replies-decoded.md#the-ticket-is-marked-solved-without-an-answer)). Keep the correspondence. The ticket may reopen, but its status doesn't reset or extend the legal deadline.
 
 ---
 

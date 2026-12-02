@@ -8,7 +8,13 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
-## 1 December 2026
+## 2 December 2026 (v1.1.1)
+
+### Fixed: "solved" tickets that can't be reopened
+- **Page 5** ("The ticket is marked solved without an answer") now explains that Discord's support site shows two different ticket states as "Solved". A solved ticket reopens when you reply; a closed one ("This request is closed for comments") doesn't, and you need **create a follow-up**, which makes a new linked ticket with its own number. Zendesk closes solved tickets automatically after a few days by default. The reply template now covers both. *Why:* the old advice, "reply in the same thread to reopen it", only works for the first few days, and users had run into this.
+- **Page 11:** the DPO section points to the same advice.
+
+## 1 December 2026 (v1.1.0)
 
 ### Updated: Discord's changed wording, and the case study
 - **Page 12:** Discord's local-laws page no longer says "We do not conduct any automated decision-making". Since 23 November 2026 it says you can contact Discord "to challenge or appeal the decision" where it uses automated decision-making. The page now quotes the new wording. *Why:* the old quote was out of date, and the new one gives banned users a published route to challenge an automated decision.
