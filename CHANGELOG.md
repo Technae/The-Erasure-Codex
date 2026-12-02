@@ -8,6 +8,11 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
+## 2 December 2026 (v1.1.3)
+
+### Fixed: the BKR example on page 10
+- The link now goes to the Dutch data protection authority's own announcement; the EDPB summary page no longer opened reliably. The entry now gives the decision and announcement dates, adds the Article 12(5) breach (charging for electronic access) alongside Article 12(2), and notes that BKR appealed. *Why:* checked against the authority's announcement and its decision of 30 July 2019.
+
 ## 2 December 2026 (v1.1.2)
 
 ### Added: three FAQ entries and two clarifications
