@@ -8,6 +8,23 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
+## 2 December 2026 (v1.1.2)
+
+### Added: three FAQ entries and two clarifications
+- **FAQ: logging bots.** Bots like Dyno can copy edited and deleted messages into log channels; Discord's erasure doesn't reach those copies, so ask the server owner. *Why:* a common question, and an easy one to miss.
+- **FAQ: servers that appear in web search.** Ask Discord to inform search engines and others it shared your messages with (Article 17(2)). *Why:* Discord now lets some public servers appear in web search.
+- **FAQ: "Won't erasure let abusers destroy evidence?"** Erasure only covers your own messages; reported content can be kept (Article 17(3)); report first and save evidence early. *Why:* the most common objection to bulk erasure.
+- **Page 5:** a short follow-up asking for the balancing assessment when Discord says it "balances" users' interests (Article 21(1); WP260). *Why:* it turns a stock phrase into a specific request.
+- **Anonymisation standard (FAQ, page 10, page 12):** the Austrian data protection authority's 2018 decision (DSB-D123.270/0009-DSB/2018): anonymising counts as erasing only if nobody can restore the link to the person without disproportionate effort, and making data harder to look up isn't enough. *Why:* it answers "Discord anonymises your account" with a concrete standard.
+- **Page 1:** nicknames don't make messages anonymous (Recital 26), and messages you deleted that Discord still holds may fall under your right of access (EDPB Guidelines 01/2022, paragraph 106).
+
+### Added: two citations and two practical points on page 12 (refused access requests)
+- **Recital 63** for the point that Article 15(4) doesn't justify refusing a whole access request: weighing others' rights "should not be that all information is refused". *Why:* it puts the law behind the page's main line on refusals.
+- **EDPB on Article 15(4) refusals:** a general concern for others isn't enough, the controller must show a concrete effect (paragraph 172); a refusal must give concrete reasons and mention the right to complain (paragraph 174).
+- **Article 23 restrictions in EU national law.** For EU users the controller is Discord Netherlands BV, so the relevant law is Dutch (Article 41 of the *Uitvoeringswet AVG*). Discord must name any restriction it relies on and say why it applies; a ban isn't one by itself. *Why:* the page only mentioned the UK's exemptions.
+- **Send the access request soon, and ask Discord to keep your data until it answers.** New checklist item and a line in the access template, citing the EDPB's access guidelines (version 2.1, paragraphs 38 and 39, Example 6): controllers must answer before data is due for deletion, mustn't escape a request by erasing or modifying data, and must "give access first and delete the data afterwards". The template's question about deleted messages now cites paragraph 106 (messages you sent and deleted that the provider still holds may fall under the right of access). *Why:* banned and deleted accounts are removed after a while, and users have reported access requests going unanswered until it was too late.
+- **New FAQ: "Discord replied that it won't reinstate my account."** That's an answer to an appeal, not to an access request; the deadline keeps running. *Why:* users have reported getting the reinstatement template in reply to access requests.
+
 ## 2 December 2026 (v1.1.1)
 
 ### Fixed: "solved" tickets that can't be reopened

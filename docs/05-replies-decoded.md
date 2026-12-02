@@ -111,6 +111,16 @@ within the one-month period under Article 12(3), I will complain to
 
 UK users: the ICO recommends complaining to the company before you go to it, and in most cases will ask you to. Make it explicit: *"Please treat this as a data protection complaint under section 164A of the Data Protection Act 2018."* Discord then has 30 days to acknowledge it.
 
+**If the reply says Discord "balances" users' interests:** that describes a balancing test, so ask to see it. If Discord relies on legitimate interests and you've objected, Article 21(1) puts the burden on Discord to *demonstrate* compelling grounds. The transparency guidelines the EDPB endorsed (WP260) also say information about the balancing test should be available to you on request. You can add this to your final message:
+
+```
+You say you balance users' interests. Please provide the balancing
+assessment you relied on for my messages: the interests you weighed,
+whose they are, and why they override my rights and my objection
+(Article 21(1)). Please also say whether it was made for my request or
+is a general rule.
+```
+
 ---
 
 ## The ticket is marked "solved" without an answer

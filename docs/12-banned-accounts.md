@@ -26,7 +26,7 @@ Discord's data package tool only works from a logged-in account, and deleting an
 The legal test is whether Discord can still identify you:
 - **If Discord can still link your messages to your old account,** for example because they still exist, shown as "Deleted User", but are tied to the account record, it can identify you. Then it must act on your request. Under Articles 11(2) and 12(2), it can refuse only if it *demonstrates* that it can't identify you, and you can give it extra information so that it can.
 - **The "Deleted User" label doesn't settle it either way.** What matters is whether the messages, any identifiers Discord kept, or their context still make you identifiable by means reasonably likely to be used.
-- **If Discord has truly anonymised the data,** so it can no longer be linked to you by any reasonably likely means, the GDPR no longer applies to that data. But Discord should then be able to tell you so.
+- **If Discord has truly anonymised the data,** so it can no longer be linked to you by any reasonably likely means, the GDPR no longer applies to that data. But Discord should then be able to tell you so, and show how. The Austrian data protection authority accepted anonymisation as a way of erasing only where neither the company nor anyone else could restore the link without disproportionate effort, and said that merely making the data harder to look up isn't enough ([DSB-D123.270/0009-DSB/2018](https://www.ris.bka.gv.at/Dokumente/Dsk/DSBT_20181205_DSB_D123_270_0009_DSB_2018_00/DSBT_20181205_DSB_D123_270_0009_DSB_2018_00.pdf), in German).
 
 **Make a clear Article 15 access request.** Say that you want a copy of your personal data, and what you need. You don't have to cite Article 15 or use legal wording for a request to count. But making it explicit, and separate from a question about Discord's data package tool, makes it harder to misread as an ordinary support question. The one-month deadline runs from when Discord receives it, and if Discord ignores it or refuses without reasons, you have a clear complaint.
 
@@ -56,6 +56,7 @@ So if you want your ordinary messages erased, Discord's own rule supports your r
 - [ ] **Make sure you can use the email address registered to the account.** That's your main proof that the account is yours
 - [ ] **Save Discord's emails about the account,** with their dates: the ban notice and any appeal emails, or deletion and inactivity notices
 - [ ] **Write down what identifies the account:** username, user ID if you know it, roughly when you created it, and any earlier ticket numbers
+- [ ] **Send the access request soon.** Banned and deleted accounts don't stay on Discord's systems for ever, and the request covers what Discord holds when it receives it. The EDPB's [access guidelines](https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf) are on your side here. Controllers must be ready to answer access requests "before the data will have to be deleted", and adapt to short retention periods so access doesn't become impossible (paragraph 38). And a controller "shall not deliberately escape the obligation to provide the requested personal data" by erasing or modifying it: it has to "give access first and delete the data afterwards" (paragraph 39 and Example 6). The template asks Discord to keep your data until it has answered
 
 ## Proving it's your account
 
@@ -117,8 +118,8 @@ Please provide:
 3. whether you still hold any messages I sent that are no longer
    visible in the app, because I deleted them or because they were
    deleted later, and if so a copy of them, with the purpose, legal
-   basis and retention period for keeping them. If you hold none,
-   please say so;
+   basis and retention period for keeping them (see EDPB Guidelines
+   01/2022, paragraph 106). If you hold none, please say so;
 4. [Banned accounts, optional: whether the decision to disable my
    account was based solely on automated processing, including
    profiling, with legal or similarly significant effects for me
@@ -126,6 +127,10 @@ Please provide:
    including meaningful information about the logic involved and the
    significance and envisaged consequences. If not, please say briefly
    how automated tools were used in reaching the decision.]
+
+Please keep my personal data until you have answered this request. A
+controller should not erase or modify personal data in response to an
+access request (EDPB Guidelines 01/2022, paragraphs 38 and 39).
 
 Please respond within one month, as Article 12(3) requires. If you need
 more information to confirm my identity, please tell me what your
@@ -286,7 +291,9 @@ Use the general [EU complaint template](11-templates.md#complaint-template-eu--e
 
 **Can't I just delete my banned account instead?** You can't delete a banned account from the app, and this guide doesn't recommend deleting accounts anyway. A ban already has the same effect from the outside: you can't access anything. The difference is that Discord may keep content related to the ban.
 
-**Discord refused my access request, citing Article 15(4).** Article 15(4) says that getting a *copy* of your data mustn't adversely affect the rights and freedoms of others. It lets Discord hold back or redact parts that would harm someone else, such as another user's personal data or a report someone made about you. It isn't a reason to refuse the whole request. You're still entitled to the rest of your data, and to the Article 15(1) information (purposes, recipients, retention and so on), which Article 15(4) doesn't cover. If Discord relies on it, ask which data it's holding back and why it can't simply redact it. A bare "this would affect others" isn't the reason Article 12(4) requires. UK users: UK law also has specific exemptions, for example where disclosure would prejudice preventing or detecting crime (Schedule 2 of the Data Protection Act 2018). Even then, Discord must tell you it has refused and how to complain.
+**Discord refused my access request, citing Article 15(4).** Article 15(4) says that getting a *copy* of your data mustn't adversely affect the rights and freedoms of others. It lets Discord hold back or redact parts that would harm someone else, such as another user's personal data or a report someone made about you. It isn't a reason to refuse the whole request: [Recital 63](https://gdpr-info.eu/recitals/no-63/) says that weighing other people's rights "should not be that all information is refused to the data subject". You're still entitled to the rest of your data, and to the Article 15(1) information (purposes, recipients, retention and so on), which Article 15(4) doesn't cover. If Discord relies on it, ask which data it's holding back and why it can't simply redact it. A bare "this would affect others" isn't the reason Article 12(4) requires. The EDPB says the same: a general concern isn't enough, and Discord must be able to show that in your case other people's rights would actually be affected ([Guidelines 01/2022](https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf), paragraph 172). A refusal must give the concrete reasons within a month and tell you that you can complain to a data protection authority or go to court (paragraph 174). EU law also lets countries restrict access rights by national law under [Article 23](https://gdpr-info.eu/art-23-gdpr/), for example to protect other people or to prevent crime. For EU users, Discord's controller is Discord Netherlands BV, so the relevant law is the Dutch one (Article 41 of the Dutch GDPR Implementation Act, the *Uitvoeringswet AVG*). If Discord relies on a restriction like that, it has to say which one and why it applies to your data. "Your account was banned" isn't a restriction in itself. UK users: UK law also has specific exemptions, for example where disclosure would prejudice preventing or detecting crime (Schedule 2 of the Data Protection Act 2018). Even then, Discord must tell you it has refused and how to complain.
+
+**Discord replied that it won't reinstate my account.** That's an answer to an appeal, not to an access request. Your request is still unanswered, and the one-month deadline keeps running from when Discord received it. Reply once in the same ticket: *"My request was not an appeal. It is a request for access under Article 15 GDPR, made on [date], and is still outstanding."* If the deadline then passes, use the [complaint template](#complaint-template-access-request-ignored).
 
 **Do I need the full access request, or just the data package?** For erasure, the data package is enough, because it lists your message IDs. If you also want to know what else Discord holds about you, such as safety records, logs or anything inferred about you, use the [general access request](11-templates.md#access-request-everything-discord-holds-about-you-general-dsar).
 

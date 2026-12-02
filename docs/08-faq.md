@@ -9,7 +9,7 @@ Tools that automate your account (often called self-bots) exist, but Discord's t
 It shouldn't. A request under Article 17 covers what you ask for and nothing more, so ask for your messages, not "all your personal data", and say plainly that you want to keep your account. The templates in this guide include that line. It matters because at least one user has reported an agent deleting their whole account partway through a message request without being asked, which also left them unable to follow up. If it happens to you, reply in the same thread straight away, point to the line in your request, and include it in any complaint.
 
 **Does deleting my account delete my messages?**
-No. Discord says it anonymises them: your username is replaced with "Deleted User", and your email and IP addresses are removed. The messages stay. If they can still be linked to you, they're still your personal data ([page 12](12-banned-accounts.md#deleted-accounts-can-discord-still-identify-you)), and the EDPB's February 2026 report on erasure criticises relying on weak anonymisation instead of deletion. Make your erasure request, and check the result, **before** you delete your account. Once your account is deleted or pending deletion, you can't make requests through it. You can still make them by email (see [Deleted or banned accounts](12-banned-accounts.md)), but it's harder.
+No. Discord says it anonymises them: your username is replaced with "Deleted User", and your email and IP addresses are removed. The messages stay. If they can still be linked to you, they're still your personal data ([page 12](12-banned-accounts.md#deleted-accounts-can-discord-still-identify-you)), and the EDPB's February 2026 report on erasure criticises relying on weak anonymisation instead of deletion. Anonymising can count as erasing, but only if nobody, the company included, can restore the link to you without disproportionate effort, and the company should be able to show how it did it ([Austrian data protection authority, 2018](https://www.ris.bka.gv.at/Dokumente/Dsk/DSBT_20181205_DSB_D123_270_0009_DSB_2018_00/DSBT_20181205_DSB_D123_270_0009_DSB_2018_00.pdf)). Make your erasure request, and check the result, **before** you delete your account. Once your account is deleted or pending deletion, you can't make requests through it. You can still make them by email (see [Deleted or banned accounts](12-banned-accounts.md)), but it's harder.
 
 **What about DMs with people who've deleted their accounts?**
 You can usually still open them, so under Discord's "access" rule they tend to be kept. But nobody else is left to benefit from keeping them, which makes "other users have a legitimate interest" hard to apply. Point that out in your follow-up, and list those channel IDs separately.
@@ -28,6 +28,20 @@ No. The law doesn't require it. In practice, leaving is what currently gets mess
 
 **What about servers I own?**
 You can delete channels, or the whole server, yourself. That removes everyone's messages, not just yours, so warn other members first. For servers you own but want to keep, include those channels in your CSV like any other.
+
+**Do bots that log messages keep copies?**
+Some servers use moderation bots, such as Dyno, that copy edited and deleted messages into a log channel. Discord's erasure only covers what Discord holds, so it doesn't reach those copies. If a server you were in used a logging bot, ask its owner or moderators to remove your messages from the logs.
+
+**My messages were in a server that appears in web search. What happens to copies there?**
+Discord lets some public servers show their messages in web search results (off by default in the EU). If yours were among them, ask Discord in your erasure request to tell search engines and anyone else it shared them with that you've asked for erasure. Where a company has made your data public, Article 17(2) requires it to take reasonable steps to do that. Search engines may keep copies for a while, and deleting a message yourself still only works one at a time.
+
+**Won't erasure let abusers destroy evidence?**
+Not in the way people fear. Erasure only ever covers your own messages, never anyone else's. Discord can keep content that has been reported, or that's needed for an investigation or a legal claim (Article 17(3)). If someone is harassing you:
+- **report them in the app first,** so Discord keeps what it needs;
+- **save your own evidence early:** screenshots with dates, and your own data package;
+- **contact the police** if it's a crime; they can ask Discord to preserve data.
+
+Today, an abuser doesn't need an erasure request anyway: deleting their account already hides their name from their messages.
 
 **Does this cover other people's messages to me?**
 Mostly not. This guide's CSV process covers messages you sent. You can't ask for someone else's messages to be erased just because they were sent to you. But a message written by someone else can contain personal data about *you*, for example your name, address or photo. You can ask for that to be erased, subject to the same Article 17 conditions and the rights of the person who wrote it.
