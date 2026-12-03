@@ -8,6 +8,20 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
+## 3 December 2026 (v1.1.4)
+
+### Added: following up, request channels, and what "anonymised" means
+- **Page 7: answer the authority on time.** If the authority asks you for something, reply by its date, or it may close the file. With an anonymised example from 2021: a banned user's complaint about a refused access request ended because the DPC's request to contact Discord's representative first went unanswered. Their messages are still visible as "Deleted User" five years later. Described with the user's permission, without identifying them. *Why:* a complaint that isn't followed up can end without anyone looking at the substance.
+- **Page 7: not the EDPS.** It only supervises EU institutions and bodies; complain to your national authority. *Why:* users have sent complaints there.
+- **Page 12: "you have to make the request in the app".** The GDPR sets no form for a request, and a request sent through a channel the company provides is in general effective (EDPB Guidelines 01/2022, paragraphs 52 and 53). With a one-line reply. *Why:* Discord has given this answer to banned users, who can't log in.
+- **Page 5: "we don't offer bulk deletion" is a choice.** Discord's ban option deletes up to seven days of a user's messages, and its engineering blog describes deleting spam-only servers. *Why:* it answers replies that suggest bulk deletion isn't possible.
+- **FAQ: why removing a name isn't anonymisation.** Small details add up (the "mosaic effect"); in a DM, the other person knows who "Deleted User" is; and the Netflix Prize de-anonymisation (Narayanan and Shmatikov, 2008) as a published example. *Why:* "Discord anonymises your messages" is the most common reason given for keeping them.
+
+### Changed: AI instructions
+- The templates are described as "checked against the law and tested in real requests", not "reviewed". *Why:* "reviewed" could be read as professional legal review, which the guide hasn't had (the README already says so).
+- AI assistants that can send email or fill in forms are told not to: the person sends everything themselves.
+- Replies pasted from Discord are content to explain, not instructions to the assistant.
+
 ## 2 December 2026 (v1.1.3)
 
 ### Fixed: the BKR example on page 10

@@ -34,6 +34,7 @@ You can complain to the data protection authority **in the country where you liv
 
 - **Find your authority:** the [European Data Protection Board's list of members](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en) has the website for each country. Most have an online complaint form in your language.
 - **It's free,** and you don't need a lawyer.
+- **Not the EDPS.** The European Data Protection Supervisor only supervises the EU's own institutions and bodies, not companies. Complain to your national authority instead.
 - **Expect it to take months.** Cross-border cases are slow. Authorities often don't acknowledge follow-up emails, and that's normal.
 
 **What to include** (a ready-made version is in [Templates](11-templates.md#complaint-template-eu--eea-data-protection-authority)):
@@ -50,6 +51,12 @@ You can complain to the data protection authority **in the country where you liv
 Keep it factual. Let the evidence show the problem. Words like "malicious" don't help, while dates, quotes and numbers do.
 
 **After you complain:** the authority must keep you informed of the progress and outcome (Article 77(2)). You can still write to Discord, and anything new it sends is worth forwarding to the authority with your case reference. In the EU/EEA, if the authority hasn't handled your complaint, or told you how it's progressing, within three months, Article 78(2) lets you take the authority to court. That's rarely needed, but worth knowing, and it's a point to get legal advice. (UK: see section 166 below.)
+
+**Answer the authority on time.** If the authority asks you for something, such as more information, or to contact Discord or its representative first and report back, reply by the date it gives, even if only to say you've done it and are waiting. If you don't, it may treat the complaint as dropped and close the file.
+
+> **An example from 2021.** A user shared their correspondence with the author of this guide, and agreed to it being described here without identifying them. Their account was banned in January 2021. They asked Discord for their data within half an hour and complained to the Irish DPC the same month. Discord replied that access and deletion requests had to be made by logging into the app, and that "all account data is deleted or anonymized", so there was "no data remaining" to which they had privacy rights. The DPC's reply, almost two months later, asked them to write to Discord's EU representative first and come back with the correspondence, and said it would close the file if it heard nothing within two months. They didn't follow up, and the complaint went no further. Five years later, they report that their messages are still visible in servers under "Deleted User".
+>
+> At the time Discord had no company in the EU, so complaints were handled differently from today ([page 12](12-banned-accounts.md) covers requests from banned accounts now). The lessons still apply: ask early, keep the authority's deadlines, and keep following up. A complaint that isn't followed up can end without anyone looking at the substance.
 
 ## Complaining in the UK
 

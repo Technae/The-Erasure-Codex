@@ -4,7 +4,7 @@
 
 Discord has no button for bulk deleting your message history. If you live in the EU, the EEA or the UK, you have a legal right to ask for it to be erased anyway. This guide explains how that works in practice: what to send, what Discord will reply, how to check what was really deleted, and what to do when the replies stop making sense.
 
-> **Last reviewed: November 2026.** Discord's handling changes, so check the [discussion](https://github.com/victornpb/undiscord/discussions/429) and recent experience reports for anything newer.
+> **Last reviewed: December 2026.** Discord's handling changes, so check the [discussion](https://github.com/victornpb/undiscord/discussions/429) and recent experience reports for anything newer.
 >
 > **Independent project. Not legal advice.** Discord is a trademark of Discord Inc. This guide isn't affiliated with or endorsed by Discord. This is written by users, from real requests and Discord's real replies. Where the law is uncertain, the guide says so. If your situation is unusual, ask a lawyer or a data protection organisation.
 
