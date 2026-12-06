@@ -24,7 +24,7 @@ Since 19 June 2026, UK Article 12(4) requires the company to mention both of tho
 
 **What it means:** this is the standard first response. It's not accurate as a full answer: Discord's privacy team *does* process bulk deletions from a CSV, and the line at the end is pointing at that process. The reply cites no exception under Article 17(3) and doesn't mention your right to complain.
 
-"We don't offer" also describes a choice, not a technical limit. Discord's own tools already delete messages in bulk: banning someone from a server can delete up to the last seven days of their messages there ([Discord's developer documentation](https://discord.com/developers/docs/resources/guild#create-guild-ban)), and Discord's engineering blog describes working with its Safety team to find servers that existed only to spam messages and delete them ([How Discord Indexes Trillions of Messages](https://discord.com/blog/how-discord-indexes-trillions-of-messages), 2025). That doesn't decide your request, which stands under Article 17 either way, but it's worth knowing if a reply suggests bulk deletion isn't possible.
+"We don't offer" also describes a choice, not a technical limit. Discord's own tools already delete messages in bulk: banning someone from a server can delete up to the last seven days of their messages there ([Discord's developer documentation](https://discord.com/developers/docs/resources/guild#create-guild-ban)), and Discord's engineering blog describes working with its Safety team to find servers that existed only to spam messages and delete them ([How Discord Indexes Trillions of Messages](https://discord.com/blog/how-discord-indexes-trillions-of-messages), 2025). The limits on deleting old messages are a choice too. In January 2017, Discord limited bots' bulk delete to messages less than two weeks old, citing database performance, and said a way to clear a whole channel's messages was planned. In March 2018 it said it had no plans, and the promise was removed from its developer documentation ([discord-api-docs issue #208](https://github.com/discord/discord-api-docs/issues/208)). That's about bots clearing channels, not your own erasure rights, but it's why server bots can't clear old messages either, and the reason Discord gave was technical, not other users' interests. None of this decides your request, which stands under Article 17 either way, but it's worth knowing if a reply suggests bulk deletion isn't possible.
 
 **Reply:**
 
@@ -160,7 +160,7 @@ A follow-up ticket doesn't start a new deadline either: the deadline still runs 
 
 If a month passes with no reply and no notice of an extension, Discord has missed the deadline. See [Step 7](07-deadlines-and-complaints.md).
 
-For silence, vague answers and refusals without reasons in general, and when to stop chasing and complain, see [When Discord doesn't really answer](13-no-real-answer.md).
+For silence, vague answers and refusals without reasons in general, and when to stop chasing and complain, see [When Discord doesn't really answer](13-no-real-answer.md). Before you reply to anything, check it against the [six things a reply should do](13-no-real-answer.md#six-things-to-check-in-discords-reply).
 
 ## General tips
 

@@ -74,13 +74,13 @@ Under Discord's current practice, leaving is what makes messages deletable. Leav
 Leaving isn't required to make a request, and you shouldn't have to do it. If you stay, you're asking Discord to apply the law rather than its rule, so expect a longer fight (Steps 5 and 7). Many people do both: leave what they don't need, and ask for everything.
 
 **3. Do you want to delete your account?**
-Deleting your account does **not** delete your messages. Discord says it anonymises them: your name is replaced with "Deleted User", and your email and IP addresses are removed. The messages stay visible. Once your account is gone, or "pending deletion", you can't make requests through it. **Make your erasure request first, and keep your account until you've checked the result.**
+Deleting your account does **not** delete your messages. Discord says it anonymises them: your name is replaced with "Deleted User", and your email and IP addresses are removed. The messages stay visible, and relabelling them isn't the same as making them anonymous ([FAQ](08-faq.md)). Once your account is gone, or "pending deletion", you can't make requests through it. **Make your erasure request first, and keep your account until you've checked the result.**
 
 **4. Do you own any servers?**
 As owner you can delete channels, or the whole server, and that removes your messages in them. It also removes everyone else's. Think about the other members, and give them a chance to save anything they need, before you do that.
 
 **5. What else do you want erased?**
-Your data package also contains analytics and other "activity" data, sometimes going back many years. You can object to and ask for erasure of that too (see [Step 4](04-send-the-request.md)). You can also limit future collection in **User Settings → Data & Privacy**.
+Your data package also contains analytics and other "activity" data, sometimes going back many years. You can object to and ask for erasure of that too (see [Step 4](04-send-the-request.md)). The settings in **User Settings → Data & Privacy** limit how Discord uses it, not whether it's collected ([FAQ](08-faq.md)).
 
 **6. Are you sure you won't want them back?**
 Erasure can't be undone. Keep your data package somewhere safe: it may be the only copy of your messages you'll have.
