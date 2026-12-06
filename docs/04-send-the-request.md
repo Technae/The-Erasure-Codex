@@ -196,6 +196,7 @@ Article 9(2) you rely on.
 ## Tips
 
 - **Ask for your messages, not "all your data".** Broad wording like "delete all my personal data" can be read as a request to delete your account. At least one user has reported an agent deleting their whole account partway through a message request without being asked. Keep the line saying you want to keep your account.
+- **Make the request unmistakable.** Keep the article in the subject line and say what you're asking for in the first sentence, as the templates do. A request that reads like a support question or an appeal can be routed to the wrong queue. An automatic reply isn't an answer, and the deadline keeps running.
 - **Write in plain, calm language.** You don't need legal jargon beyond the article numbers, and threats don't help. A clear, polite request makes any later complaint much stronger.
 - **Don't send ID documents** unless Discord gives a real reason to doubt who you are. Sending from your registered email is normally enough.
 - **One request, one thread.** If you want to add something later, reply in the same thread rather than starting a new ticket, so your deadline and history stay together.

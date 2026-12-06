@@ -8,6 +8,30 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
+## 5 December 2026 (v1.1.5)
+
+### Added: three FAQ entries on anonymisation, Article 11 and partial erasure
+- **FAQ: "Isn't 'Deleted User' anonymous?"** How account deletion works, as the r/discordapp FAQ and a moderator describe it (the account is renamed but keeps its user ID; only the author shown on each message changes), and why that's at best pseudonymisation: the one-to-one DM, Discord keeping the original account, what people write, and the three tests in WP216. Who has to prove it (Article 24(1), Article 5(2), Recital 74), and the case Discord might cite (*EDPS v SRB*, C-413/23 P). Some of the earlier answer moved here from "Does deleting my account delete my messages?". *Why:* "Discord anonymises deleted accounts" is the most common reason given for keeping messages.
+- **FAQ: "Doesn't Article 11 mean Discord can't act after I delete my account?"** It covers information Discord doesn't have, Discord must demonstrate it can't identify you, and you can give it information that does (Article 11(2), Article 12(2), Recital 57). With the tip to make requests before deleting your account. *Why:* the obvious next argument after "the messages are anonymous".
+- **FAQ: "Isn't erasure all or nothing?"** Article 17(1) covers "personal data concerning him or her"; the grounds work item by item; regulators grant and refuse erasure for particular items (EDPB-commissioned case digest; *Google Spain*). It says plainly that no court has ruled on chat platforms, and why the right doesn't depend on such a ruling. *Why:* a common objection, including from people who know the GDPR well.
+- **Page 10:** rows for Article 4(5) and Recital 26, Article 11 and Recital 57, Article 21(2), and Article 24(1) and Recital 74; entries for WP216, C-319/22 and *EDPS v SRB*.
+
+### Added: checking replies, and practical tips
+- **Page 13: six things to check in Discord's reply**, replacing the four-point quick check, with how to keep a record, and a note that an unhelpful reply isn't the end of the road: a missed procedural duty is easier to show than whether Discord should erase the messages. Linked from pages 5 and 7. *Why:* readers who get a bad reply often give up at exactly the point where they have something clear to complain about.
+- **Page 5:** Discord limited bots' bulk delete to messages under two weeks old in 2017, citing database performance, and dropped a planned way to clear whole channels in 2018 (discord-api-docs issue #208). *Why:* it shows the limit was a technical choice, and explains why server bots can't clear old messages either.
+- **Page 4:** make the request unmistakable (subject line and first sentence); an automatic reply isn't an answer.
+- **Page 2:** moderation records may not be in your data package; attachments are links, which can stop working (EDPB access guidelines, paragraphs 150–151).
+- **FAQ: locked out by two-factor authentication.** Discord can't remove 2FA without backup codes, but your rights don't depend on logging in: write from the registered address. Marked as untested. *Why:* a common situation, and the account itself can't be recovered.
+- **FAQ: logging bots.** The bot's developer may hold copies and may be a controller you can write to.
+
+### Changed: the Data & Privacy settings
+- **FAQ and page 1:** the settings limit how Discord uses your data, not whether it's collected. Discord's own help article says the signals "continue to be sent" when the setting is off, and points to privacy@discord.com to object. A setting isn't a formal Article 21 objection (CNIL, SAN-2022-020). *Why:* the guide said the settings limit "future collection", which Discord's own article doesn't support.
+- **FAQ: Ads and Quests.** An Article 21(2) objection to direct marketing, with a line to copy. Discord's sponsored-content toggles are described as an opt-out for certain US states. *Why:* in the EU, EEA and UK the objection right is stronger than a toggle.
+
+### Changed: wording
+- **README:** "This guide is long and GDPR is complex, so an AI assistant can take you through just the parts that apply to you."
+- **AI instructions:** where to send people who are told deleted users are anonymous, that Discord can't identify them, or that erasure is all or nothing.
+
 ## 3 December 2026 (v1.1.4)
 
 ### Added: following up, request channels, and what "anonymised" means

@@ -6,7 +6,7 @@
 
 Under **Article 12(3)**, Discord must tell you what it has done about your request **within one month** of receiving it. It can extend that by up to two more months for complex requests, but **only if it tells you so, with reasons, within the first month**.
 
-If the month ends and you have neither an answer nor a notice of extension, the deadline has been missed. If Discord refuses part of your request, Article 12(4) requires it to tell you why and that you can complain. A template that does neither isn't a valid answer. Not sure whether a reply counts? See [When Discord doesn't really answer](13-no-real-answer.md).
+If the month ends and you have neither an answer nor a notice of extension, the deadline has been missed. If Discord refuses part of your request, Article 12(4) requires it to tell you why and that you can complain. A template that does neither isn't a valid answer. Not sure whether a reply counts? Check it against the [six things a reply should do](13-no-real-answer.md#six-things-to-check-in-discords-reply).
 
 Counting: a month runs from the day Discord received your request to the same date the following month. If that falls on a weekend or public holiday, it moves to the next working day. If the following month has no matching date, the deadline is its last day: a request received on 31 August is due by 30 September.
 

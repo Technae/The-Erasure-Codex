@@ -21,6 +21,8 @@ Things to know:
 - **Messages in servers you've left are still included.** The "Servers" folder only lists servers you're in now, but the "Messages" folder covers everything you've sent. Some users have reported packages that seem to be missing messages, so treat it as very good rather than perfect.
 - **If you can't get into your account**, Discord's help page says to contact privacy@discord.com.
 - **The package isn't everything Discord holds.** Discord's [data package article](https://support.discord.com/hc/en-us/articles/360004957991) says it leaves out support and Trust & Safety correspondence, and that a message you delete "is no longer stored in Discord", so it won't be in the package. But Discord's [retention article](https://support.discord.com/hc/en-us/articles/5431812448791) says public posts may be kept for 180 days to two years after deletion, for example to train safety models. If you want everything, use the [general access request](11-templates.md#access-request-everything-discord-holds-about-you-general-dsar).
+- **Moderation records may not be in it either:** warnings, flags, and the reasons for them. If you want them, ask for them by name in an access request.
+- **Attachments are listed as links, not included as files.** In our experience those links can stop working, so download anything you want to keep while you can. The EDPB's [access guidelines](https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf) say the copy you receive should be in a permanent form that you can download (paragraphs 150–151), so if attachments matter to you, it's fair to ask Discord for them in that form.
 
 ## What's inside
 

@@ -21,14 +21,22 @@ Article 12 sets out what Discord owes you once you've made a request:
 - **Clear.** It must use "clear and plain language" (Article 12(1)).
 - **If it refuses any part: reasons and your options.** It must tell you why, and that you can complain to a supervisory authority and seek a judicial remedy (Article 12(4)). In the UK, it must mention complaining to Discord under section 164A and to the ICO ([page 10](10-legal-reference.md)).
 
-A quick check for any reply:
+## Six things to check in Discord's reply
 
-1. Does it say what happened to the messages you asked about?
-2. If some won't be erased, does it say which ones, and why?
-3. Is the "why" a legal reason, such as an exception under Article 17(3) or a justification under Article 21(1) (for example, legal claims), rather than a description of how Discord works?
-4. If it refuses anything, does it tell you that you can complain to a data protection authority?
+Check every reply against these. The first five are duties under Article 12; the sixth checks that Discord did what it said.
 
-If the answer to any of these is no, the reply is incomplete. Your request is still open, and the deadline still runs from the day Discord received it.
+1. **A real reply within one month** of Discord receiving your request (Article 12(3)). An automatic acknowledgement, a template about features, or a ticket marked "solved" with no answer doesn't count.
+2. **If Discord needs more time, it tells you within that month, with reasons** (Article 12(3)). It can extend by up to two months, and only for complex or numerous requests.
+3. **If it refuses anything, even part of your request, it gives reasons** (Article 12(4)): which messages it's keeping, and the legal ground it relies on, such as an exception under Article 17(3) or a justification under Article 21(1), rather than a description of how Discord works.
+4. **If it refuses anything, it tells you that you can complain to a data protection authority and seek a judicial remedy** (Article 12(4); the UK wording is on [page 10](10-legal-reference.md)).
+5. **It answers your request:** it says what it has done with the messages you listed, instead of describing features or linking help articles (Article 12(3)).
+6. **What it says happened, happened.** If it says messages were erased, check with a newer data package and in the app ([page 6](06-check-the-result.md)).
+
+If a reply misses any of these, it's incomplete. Your request is still open, and the deadline still runs from the day Discord received it.
+
+> **A bad reply isn't the end of the road.** If Discord's reply misses any of these, write it down: these are procedural duties, and a missed one is much easier to show than the question of whether Discord should delete your messages. You don't have to win that argument to complain that the procedure wasn't followed.
+
+**Keeping a record:** save every email as an original message ("download message" or "show original"), save the ticket page as a PDF with the date, note each deadline (one month from when Discord received your request), and for each reply, note which of the six it missed. [Putting it in your complaint](#putting-it-in-your-complaint) shows how to describe each one.
 
 ## Five kinds of non-answer
 
