@@ -82,7 +82,7 @@ Kind regards,
 
 ## Template: UK
 
-The UK version follows the same structure, but cites the **UK GDPR**, says you're in the UK, and uses the UK complaint routes that amended Article 12(4) requires (a complaint to Discord under section 164A and to the Information Commissioner).
+The UK version follows the same structure, but cites the **UK GDPR**, says you're in the UK, and uses the UK complaint routes that amended Article 12(4) requires (a complaint to Discord under section 164A and to the Information Commission).
 
 ```
 Subject: Erasure request under Article 17 UK GDPR – [your username]
@@ -121,7 +121,7 @@ request.
 
 If you do not take action on any part of this request, please give me
 your reasons and tell me how I can complain (to you under section 164A
-of the Data Protection Act 2018, and to the Information Commissioner)
+of the Data Protection Act 2018, and to the Information Commission)
 and seek a judicial remedy, as Article 12(4) requires.
 
 To help me understand and, if necessary, challenge your decision, please
@@ -153,8 +153,8 @@ Kind regards,
 - [ ] The email says you want to **keep your account** (the templates include this line; don't remove it)
 - [ ] You've filled in **why you object** in your own words (see below), or removed the objection paragraph if you don't want to object
 - [ ] The CSV is **attached as a file**, not sent as a link (if it's too big, see [How big is too big?](03-build-the-csv.md#what-to-include))
-- [ ] The numbers in the email match the CSV (the `summary` command gives you both)
-- [ ] You've saved a copy of the email, the CSV, and its hash (`sha256sum messages_to_delete.csv`)
+- [ ] The numbers in the email match the CSV you're attaching (the `check` command gives you both)
+- [ ] You've saved a copy of the email, the exact CSV you sent, and its hash (`sha256sum messages_to_delete.csv`). You'll need the CSV to check the result
 - [ ] You've written down today's date. **The one-month deadline starts when Discord receives your request.**
 
 ## Why you object, in your own words
@@ -175,7 +175,7 @@ Keep it general: "they include details about my health" is enough, without descr
 
 If some of your messages reveal your health, sex life or sexual orientation, religious or philosophical beliefs, political opinions, or racial or ethnic origin, these are **special categories of data** under Article 9. Discord needs a specific condition under Article 9(2) to keep them, on top of a legal basis. Discord's own template replies also offer to help remove messages containing "sensitive personal data".
 
-You can make that part of your request stand on its own. Make a second CSV with just those messages (copy their rows from your main CSV, keeping the header line) and add this paragraph after the objection:
+You can make that part of your request stand on its own. Make a second CSV with just those messages (copy their rows from your main CSV in a text editor, not a spreadsheet, keeping the header line, and run `check` on it: see [Leaving some messages out](03-build-the-csv.md#what-to-include)) and add this paragraph after the objection:
 
 ```
 Some of these messages contain special categories of personal data

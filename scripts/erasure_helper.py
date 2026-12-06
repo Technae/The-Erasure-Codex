@@ -9,6 +9,7 @@ extracted package folder. Uses only the Python standard library.
 Commands
   summary  PACKAGE                 Count your messages per channel type.
   csv      PACKAGE -o OUT.csv      Write channel_id,message_id for every message.
+  check    PACKAGE CSV [CSV ...]   Check a CSV against the package before you send it.
   compare  OLD_PACKAGE NEW_PACKAGE Show what is no longer in the newer export.
 
 Run "python3 erasure_helper.py COMMAND --help" for the options of each command.
@@ -419,6 +420,46 @@ def load_id_set(path):
     return ids
 
 
+def read_request_csv(paths):
+    """Read the channel_id,message_id CSV(s) sent to Discord.
+
+    Returns (pairs, rows, bad): the set of (channel_id, message_id) pairs,
+    the number of data rows read, and a list of "file:line" places where a
+    row isn't two digit-only IDs. A header line is allowed as the first line
+    of each file. Spreadsheets can turn long IDs into rounded numbers or
+    scientific notation, so a bad row usually means the file was edited in
+    one."""
+    pairs, rows, bad = set(), 0, []
+    for path in paths:
+        with open(path, encoding="utf-8-sig", newline="") as fh:
+            for line_no, row in enumerate(csv.reader(fh), 1):
+                cells = [c.strip() for c in row]
+                if not any(cells):
+                    continue
+                if len(cells) >= 2 and is_id(cells[0]) and is_id(cells[1]) \
+                        and not any(cells[2:]):
+                    pairs.add((cells[0], cells[1]))
+                    rows += 1
+                elif line_no == 1 and not any(is_id(c) for c in cells):
+                    continue                    # header line
+                else:
+                    bad.append(f"{os.path.basename(path)}:{line_no}")
+    return pairs, rows, bad
+
+
+def stop_on_bad_rows(bad):
+    if bad:
+        shown = ", ".join(bad[:5]) + (" …" if len(bad) > 5 else "")
+        sys.exit(f"error: {len(bad)} rows aren't a channel ID and a message ID "
+                 f"made of digits ({shown}). If you edited the file in a "
+                 "spreadsheet, it may have changed the IDs: use a copy made "
+                 "with the csv command, or edit it in a text editor")
+
+
+def package_pairs(pkg):
+    return {(cid, mid) for cid, _ctype, ids in pkg.channels() for mid in ids}
+
+
 def cmd_summary(args):
     with Package(args.package) as pkg:
         per_type, chans = Counter(), Counter()
@@ -492,9 +533,42 @@ def cmd_csv(args):
           f"{', '.join(written)}")
 
 
+def cmd_check(args):
+    requested, rows, bad = read_request_csv(args.csv)
+    stop_on_bad_rows(bad)
+    with Package(args.package) as pkg:
+        in_pkg = package_pairs(pkg)
+        pkg.report_problems(args.allow_incomplete)
+    found = requested & in_pkg
+    missing = requested - in_pkg
+    print(f"Rows in the CSV:          {rows}")
+    if rows != len(requested):
+        print(f"Repeated rows:            {rows - len(requested)}")
+    print(f"Messages to put in email: {len(requested)}")
+    print(f"Channels to put in email: {len({c for c, _m in requested})}")
+    print(f"Found in the package:     {len(found)}")
+    print(f"Not in the package:       {len(missing)}")
+    if missing:
+        sys.exit(f"error: {len(missing)} rows don't match any message in "
+                 f"{args.package}. Check that the CSV was made from this "
+                 "package. If you edited it in a spreadsheet, it may have "
+                 "changed the IDs: make it again with the csv command")
+    print("OK: every row is one of your messages in this package.")
+
+
 def cmd_compare(args):
+    if args.remaining and not args.requested:
+        sys.exit("error: --remaining needs --requested FILE: the CSV you sent "
+                 "with your request, so the file lists only messages you asked "
+                 "to erase. If you sent it in parts, give --requested once for "
+                 "each part")
+    requested = None
+    if args.requested:
+        requested, _rows, bad = read_request_csv(args.requested)
+        stop_on_bad_rows(bad)
     outputs = [o for o in (args.report, args.remaining) if o]
-    check_outputs(outputs, [args.old, args.new], args.force)
+    check_outputs(outputs, [args.old, args.new], args.force,
+                  inputs=args.requested or ())
 
     with Package(args.old) as old, Package(args.new) as new:
         names = old.channel_names()
@@ -532,20 +606,40 @@ def cmd_compare(args):
     if moved:
         warn(f"{len(moved)} message IDs appear under a different channel in each "
              "export, so they're counted as both 'no longer in export' and 'new'")
+    still_requested = None
+    if requested is not None:
+        req_old = requested & old_all
+        still_requested = requested & new_all
+        req_gone = req_old - new_all
+        not_in_old = requested - old_all
+        print()
+        print(f"Messages in your request:                 {len(requested)}")
+        print(f"  no longer in export:                    {len(req_gone)}")
+        print(f"  still in newer export:                  {len(still_requested)}")
+        if req_old:
+            print(f"Share of requested messages no longer exported: "
+                  f"{len(req_gone) / len(req_old):.1%}")
+        if not_in_old:
+            warn(f"{len(not_in_old)} rows of your request aren't in the older "
+                 "export. Check that you compared the package the CSV was made "
+                 "from. If the CSV was edited in a spreadsheet, it may have "
+                 "changed the IDs")
     print("Note: this shows what Discord's export no longer includes.")
     print("It can't show whether every copy, including backups, has been erased.")
 
     with Outputs() as outs:
-        write_compare_files(args, outs, old_by_chan, new_by_chan, names, types, both)
+        write_compare_files(args, outs, old_by_chan, new_by_chan, names, types,
+                            still_requested)
         outs.commit()
     if args.report:
         print(f"Per-channel report written to {args.report} "
               "(it contains channel names, so don't share it publicly)")
     if args.remaining:
-        print(f"IDs present in both exports written to {args.remaining}")
+        print(f"Requested messages still in the newer export written to "
+              f"{args.remaining}")
 
 
-def write_compare_files(args, outs, old_by_chan, new_by_chan, names, types, both):
+def write_compare_files(args, outs, old_by_chan, new_by_chan, names, types, remaining):
     """Write the optional --report and --remaining files (via Outputs)."""
     if args.report:
         w = csv.writer(outs.open(args.report), lineterminator="\n")
@@ -558,7 +652,7 @@ def write_compare_files(args, outs, old_by_chan, new_by_chan, names, types, both
     if args.remaining:
         w = csv.writer(outs.open(args.remaining), lineterminator="\n")
         w.writerow(["channel_id", "message_id"])
-        for cid, mid in sorted(both, key=lambda p: (len(p[0]), p[0], len(p[1]), p[1])):
+        for cid, mid in sorted(remaining, key=lambda p: (len(p[0]), p[0], len(p[1]), p[1])):
             w.writerow([cid, mid])
 
 
@@ -593,14 +687,24 @@ def main():
                         "leaving them out (a warning says how many)")
     c.set_defaults(func=cmd_csv)
 
+    k = sub.add_parser("check", help="check a CSV against the package before sending it")
+    k.add_argument("package", help="the data package .zip, or the extracted folder")
+    k.add_argument("csv", nargs="+", help="the CSV file(s) you will send")
+    k.add_argument("--allow-incomplete", action="store_true",
+                   help="check even if some message records can't be read")
+    k.set_defaults(func=cmd_check)
+
     m = sub.add_parser("compare", help="compare an older and a newer package")
     m.add_argument("old", help="the older package (.zip or folder)")
     m.add_argument("new", help="the newer package (.zip or folder)")
     m.add_argument("--report", metavar="FILE",
                    help="write a per-channel CSV report to FILE")
+    m.add_argument("--requested", metavar="FILE", action="append",
+                   help="the CSV you sent with your request (repeat for each part); "
+                        "adds counts for the messages you asked to erase")
     m.add_argument("--remaining", metavar="FILE",
-                   help="write the IDs present in both exports to FILE, ready for a "
-                        "follow-up request")
+                   help="write the messages from --requested that are still in the "
+                        "newer export to FILE, ready for a follow-up request")
     m.add_argument("--force", action="store_true",
                    help="overwrite output files that already exist")
     m.add_argument("--allow-incomplete", action="store_true",

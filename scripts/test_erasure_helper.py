@@ -352,8 +352,15 @@ class HelperTests(unittest.TestCase):
 
     # --- comparison -------------------------------------------------------
 
+    def write(self, name, text):
+        with open(self.p(name), "w", newline="") as fh:
+            fh.write(text)
+        return self.p(name)
+
     def test_compare_counts_and_outputs(self):
-        code, out, _ = run("compare", self.old, self.new,
+        code, _, _ = run("csv", self.old, "-o", self.p("sent.csv"))
+        self.assertEqual(code, 0)
+        code, out, _ = run("compare", self.old, self.new, "--requested", self.p("sent.csv"),
                            "--report", self.p("r.csv"), "--remaining", self.p("rem.csv"))
         self.assertEqual(code, 0)
         self.assertIn("No longer in export (in old, not in new): 3", out)
@@ -363,6 +370,86 @@ class HelperTests(unittest.TestCase):
                          [[DM, "1001"], [DM, "1002"], [DM, "1003"]])
         report = {r[0]: r for r in read_rows(self.p("r.csv"))[1:]}
         self.assertEqual(report[SERVER][5], "2")   # no_longer_in_export
+
+    def test_remaining_needs_requested(self):
+        code, _, err = run("compare", self.old, self.new, "--remaining", self.p("rem.csv"))
+        self.assertNotEqual(code, 0)
+        self.assertIn("--requested", err)
+        self.assertFalse(os.path.exists(self.p("rem.csv")))
+
+    def test_remaining_lists_only_requested_messages(self):
+        # Asked for one DM message and the server; kept the rest of the DM.
+        sent = self.write("sent.csv", f"channel_id,message_id\n{DM},1001\n"
+                                      f"{SERVER},2001\n{SERVER},2002\n")
+        code, out, _ = run("compare", self.old, self.new, "--requested", sent,
+                           "--remaining", self.p("rem.csv"))
+        self.assertEqual(code, 0)
+        self.assertEqual(read_rows(self.p("rem.csv"))[1:], [[DM, "1001"]])
+        self.assertIn("Messages in your request:                 3", out)
+        self.assertIn("  no longer in export:                    2", out)
+        self.assertIn("  still in newer export:                  1", out)
+        self.assertIn("Share of requested messages no longer exported: 66.7%", out)
+
+    def test_requested_in_parts(self):
+        a = self.write("a.csv", f"channel_id,message_id\n{DM},1001\n")
+        b = self.write("b.csv", f"channel_id,message_id\n{DM},1002\n")
+        code, _, _ = run("compare", self.old, self.new, "--requested", a,
+                         "--requested", b, "--remaining", self.p("rem.csv"))
+        self.assertEqual(code, 0)
+        self.assertEqual(read_rows(self.p("rem.csv"))[1:], [[DM, "1001"], [DM, "1002"]])
+
+    def test_spreadsheet_damage_stops_compare(self):
+        sent = self.write("sent.csv", f"channel_id,message_id\n{DM},1.00E+17\n")
+        code, _, err = run("compare", self.old, self.new, "--requested", sent,
+                           "--remaining", self.p("rem.csv"))
+        self.assertNotEqual(code, 0)
+        self.assertIn("spreadsheet", err)
+        self.assertFalse(os.path.exists(self.p("rem.csv")))
+
+    def test_requested_rows_missing_from_old_export_warn(self):
+        sent = self.write("sent.csv", f"{DM},1001\n{DM},1000000000000000\n")
+        code, _, err = run("compare", self.old, self.new, "--requested", sent)
+        self.assertEqual(code, 0)
+        self.assertIn("1 rows of your request aren't in the older export", err)
+
+    def test_requested_file_is_never_overwritten(self):
+        sent = self.write("sent.csv", f"{DM},1001\n")
+        code, _, err = run("compare", self.old, self.new, "--requested", sent,
+                           "--remaining", sent, "--force")
+        self.assertNotEqual(code, 0)
+        self.assertIn("also an input file", err)
+        self.assertEqual(read_bytes(sent), f"{DM},1001\n".encode())
+
+    def test_check_ok(self):
+        code, _, _ = run("csv", self.old, "-o", self.p("sent.csv"), "--exclude",
+                         self.write("keep.txt", GROUP + "\n"))
+        self.assertEqual(code, 0)
+        code, out, _ = run("check", self.old, self.p("sent.csv"))
+        self.assertEqual(code, 0)
+        self.assertIn("Messages to put in email: 5", out)
+        self.assertIn("Channels to put in email: 2", out)
+        self.assertIn("OK", out)
+
+    def test_check_accepts_other_header_and_parts(self):
+        a = self.write("a.csv", f"channelid,messageid\n{DM},1001\n")
+        b = self.write("b.csv", f"channel_id,message_id\n{SERVER},2001\n")
+        code, out, _ = run("check", self.old, a, b)
+        self.assertEqual(code, 0)
+        self.assertIn("Messages to put in email: 2", out)
+
+    def test_check_catches_rounded_ids(self):
+        # A spreadsheet keeps 15 significant digits: the rest become zeros.
+        sent = self.write("sent.csv", f"channel_id,message_id\n{DM},1001\n"
+                                      f"{DM},1000000000000000\n")
+        code, _, err = run("check", self.old, sent)
+        self.assertNotEqual(code, 0)
+        self.assertIn("1 rows don't match any message", err)
+
+    def test_check_catches_scientific_notation(self):
+        sent = self.write("sent.csv", "channel_id,message_id\n2.22222E+17,1001\n")
+        code, _, err = run("check", self.old, sent)
+        self.assertNotEqual(code, 0)
+        self.assertIn("sent.csv:2", err)
 
     def test_compare_uses_channel_and_message_pairs(self):
         a = make_zip(self.p("a.zip"), json_files({DM: (1, ["9"])}))
@@ -417,7 +504,8 @@ class HelperTests(unittest.TestCase):
         self.assertIn("inside the package folder", err)
 
     def test_refuses_same_report_and_remaining(self):
-        code, _, err = run("compare", self.old, self.new,
+        sent = self.write("sent.csv", f"{DM},1001\n")
+        code, _, err = run("compare", self.old, self.new, "--requested", sent,
                            "--report", self.p("same.csv"), "--remaining", self.p("same.csv"))
         self.assertNotEqual(code, 0)
         self.assertIn("more than one output", err)
