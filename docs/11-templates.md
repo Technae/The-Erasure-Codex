@@ -10,7 +10,7 @@ Fill in the parts in square brackets, and delete anything that doesn't apply to 
 
 ```
 tell me how I can complain (to you under section 164A of the Data
-Protection Act 2018, and to the Information Commissioner) and seek a
+Protection Act 2018, and to the Information Commission) and seek a
 judicial remedy, as Article 12(4) UK GDPR requires
 ```
 
@@ -59,18 +59,19 @@ Earlier tickets: [ticket numbers], from [date of first request].
 On [date] I asked Discord to erase the [number] messages listed in the
 attached CSV file (channel_id, message_id). Comparing my data packages
 of [date] and [date], [number] of them have not been erased. The replies
-I received said that messages in spaces I "have access to" are excluded,
-and that access permissions are "managed dynamically". Being able to
-access a channel is not an exception under Article 17(3), and "managed
-dynamically" is not a reason under Article 12(4).
+I received said that messages in spaces I "have access to" are excluded.
+Being able to access a channel is not an exception under Article 17(3).
+[If Discord told you this: You also said that access permissions are
+"managed dynamically", which is not a reason under Article 12(4).]
 
 Discord's stated reason is that other users rely on these messages for
 context. But Discord lets me delete each of the same messages myself,
-one at a time, which affects other users in exactly the same way, and
-it has already erased messages in bulk from servers that other members
-can still read. Please explain why conversation context justifies
-refusing my request, but not individual deletion or the erasure you have
-already carried out.
+one at a time, which affects other users in exactly the same way. Please
+explain why conversation context justifies refusing my request, but not
+individual deletion. [If Discord erased some of your messages from
+servers you'd left: You have also already erased messages of mine in
+bulk from servers that other members can still read, so please explain
+why context did not prevent that.]
 
 Please either:
 1. erase the remaining messages, which are listed in the attached file;
@@ -120,12 +121,17 @@ erased. For those messages, please tell me:
    and the legal basis under Article 6 for each purpose, which Discord
    must in any case tell me (Article 13(1)(c));
 2. if the legal basis is legitimate interests, what those interests are
-   (Article 13(1)(d)), how Discord balanced them against mine, and
-   whether a written assessment exists;
+   (Article 13(1)(d));
 3. how long Discord will keep them, or the criteria used to decide
    (Article 15(1)(d));
-4. the recipients or categories of recipients (Article 15(1)(c));
-5. what Discord means by a space I "have access to", and how that
+4. the recipients or categories of recipients (Article 15(1)(c)).
+
+To help me understand Discord's decision, I would also be grateful for
+answers to two further questions, which go beyond what Article 15 lists:
+
+5. how Discord balanced its interests against mine, and whether a
+   written assessment exists;
+6. what Discord means by a space I "have access to", and how that
    criterion was applied to my request.
 
 Please respond within one month, as Article 12(3) requires.
@@ -133,6 +139,8 @@ Please respond within one month, as Article 12(3) requires.
 Kind regards,
 [name or username]
 ```
+
+Items 1 to 4 are what Articles 15 and 13 entitle you to. Items 5 and 6 are requests: if Discord answers 1 to 4 but not 5 and 6, that isn't the same failure, so don't present it as one in a complaint.
 
 ---
 
@@ -227,7 +235,8 @@ For each category of personal data, please tell me:
   d) where data was not collected from me, its source;
   e) whether any decision about me is based solely on automated
      processing, including profiling, with legal or similarly
-     significant effects (Article 22), and if so meaningful information
+     significant effects (Article 22) [UK, decisions taken on or after
+     5 February 2026: (Article 22A UK GDPR)], and if so meaningful information
      about the logic involved and its significance and envisaged
      consequences (Article 15(1)(h)).
 
@@ -264,7 +273,7 @@ Kind regards,
 
 ## Complaint template: EU / EEA data protection authority
 
-Most authorities have an online form. Paste the text below into its main box, adjusting it to your case, and attach your evidence. Find your authority in the [EDPB's list of members](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en). You can write in your own language: if the case is cross-border, the authority coordinates with the others.
+Most authorities have an online form. Paste the text below into its main box, adjusting it to your case, and attach your evidence. Points marked **[Only if true: …]** apply only if that happened to you: delete them otherwise, and delete the labels. Find your authority in the [EDPB's list of members](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en). You can write in your own language: if the case is cross-border, the authority coordinates with the others.
 
 ```
 Complaint under Article 77 GDPR
@@ -294,15 +303,16 @@ Discord's replies exactly. For example:
 - [date]: request to the Data Protection Officer; no reply by [date]]
 
 3. Why I believe Discord has infringed the GDPR
-- Article 12(3): no response [or no complete response] within one month,
-  and no notice of an extension.
-- Article 12(4): no reasons given for not erasing [number] messages, and
-  no information about my right to complain.
-- Articles 17 and 12(4): Discord has not explained whether it considers
-  the Article 17(1) grounds inapplicable or, if a ground applies, which
-  exception under Article 17(3) or justification under Article 21(1) it
-  relies on. Instead, it has relied on an undefined "accessible space"
-  criterion, without explaining how that criterion fits the GDPR or why
+- [Only if true: no reply in time] Article 12(3): no response [or no
+  complete response] within one month, and no notice of an extension.
+- [Only if true: no reasons] Article 12(4): no reasons given for not
+  erasing [number] messages, and no information about my right to
+  complain.
+- [Only if true: no position given] Articles 17 and 12(4): Discord has
+  not explained whether it considers the Article 17(1) grounds
+  inapplicable or, if a ground applies, which exception under Article
+  17(3) or justification under Article 21(1) it relies on. Instead, it
+  has relied on an undefined "accessible space" criterion, without explaining how that criterion fits the GDPR or why
   keeping the messages is necessary for the purposes concerned. Its
   privacy policy only says that users can delete their own messages "if
   you still have access to the space where you posted it"; it doesn't
@@ -310,15 +320,16 @@ Discord's replies exactly. For example:
 - Article 12(2) and Recital 59: no practical way to exercise the right
   at scale. Discord offers no way to delete messages in bulk, only one
   at a time. It requires users to build their own CSV from a data
-  package that can take weeks to arrive, and tells them bulk deletion
-  is "not offered". [Describe your burden: e.g. "It took me
+  package that can take weeks to arrive[, and told me that bulk deletion
+  is "not offered"]. [Describe your burden: e.g. "It took me
   [number] emails over [number] weeks, and I had to follow a community
   guide to find out how the process works. Deleting the remaining
   [number] messages by hand would take [estimate] hours."]
-- Inconsistent justification: Discord says other users rely on these
+- [Only if true: Discord erased your messages from servers you'd left]
+  Inconsistent justification: Discord says other users rely on these
   messages for context, but lets me delete each of them myself, and has
-  already erased messages in bulk from servers other members can still
-  read. Context therefore can't explain the refusal.
+  already erased messages of mine in bulk from servers other members
+  can still read. Context therefore can't explain the refusal.
 - EDPB material: the EDPB-commissioned one-stop-shop case digest on
   erasure says controllers must facilitate erasure without cumbersome
   procedures, and the EDPB's Guidelines 03/2022 say the steps to exercise
@@ -403,9 +414,9 @@ You can't force an authority to open an inquiry, and how amicable resolution wor
 Discord has to *facilitate* your rights (Article 12(2)), and the GDPR expects requests to be easy to make and to act on, including electronically (Recital 59). An EDPB-commissioned case digest says cumbersome procedures fall short of this, and the EDPB's guidelines on deceptive design say the steps needed to exercise a right should be as few as possible. If getting your messages deleted means requesting a data package, waiting weeks, running a script, writing emails that cite law, decoding templates and following a guide like this one, just to *maybe* succeed, that burden is part of the problem. The fact that a community had to write this guide at all says something.
 
 A regulator can only act on what it can see, so record it as you go:
-- **How many messages** you'd have to delete by hand: the "still present" figure from [Step 6](06-check-the-result.md)
+- **How many messages** you'd have to delete by hand: the "still in newer export" figure for your request from [Step 6](06-check-the-result.md) (`compare --requested`), not the whole account
 - **How long one deletion takes:** time yourself deleting a few hundred messages in one sitting, and note any slowdowns, errors or rate limits. A short screen recording with personal details hidden is even better
-- **The total:** messages × seconds per message, in hours. Present it as a minimum, since real deletion is slower than a timed test
+- **The total:** messages × seconds per message, in hours. Present it as an estimate, and say how you timed it. If your sample was quick or in one easy channel, say that you'd expect the rest to take longer
 - **Every step you took:** data package request, waiting time, building the CSV, each email and reply, with dates
 - **Discord's refusal:** the exact words it used to decline bulk processing
 - **What Discord did process:** for example, the messages it removed in bulk from spaces you'd left. That shows a bulk process exists
@@ -428,13 +439,15 @@ Protection Act 2018.
 My account: [username], user ID [user ID], registered email [address].
 
 On [date] I asked you to erase my messages under Article 17 UK GDPR.
-[Number] of them have not been erased, and you have not given a reason
-under Article 12(4) or identified an exception under Article 17(3).
-[You did not respond within one month, as Article 12(3) requires.]
+[Number] of them have not been erased. [If true: You have not given your
+reasons under Article 12(4): whether you consider that no Article 17(1)
+ground applies, or which exception under Article 17(3) you rely on.]
+[If true: You did not respond within one month, as Article 12(3)
+requires.]
 
 Please acknowledge this complaint within 30 days, as section 164A
 requires, and tell me the outcome. If it is not resolved, I will
-complain to the Information Commissioner's Office.
+complain to the Information Commission (the ICO).
 
 Kind regards,
 [name or username]

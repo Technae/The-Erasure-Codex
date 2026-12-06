@@ -16,7 +16,7 @@ For the specific templates Discord sends and how to reply to each, see [page 5](
 
 Article 12 sets out what Discord owes you once you've made a request:
 
-- **On time.** Within one month of receiving your request, Discord must tell you what it has done about it (Article 12(3)). It can take up to two more months for complex requests, but only if it tells you so, with reasons, within the first month.
+- **On time.** Within one month of receiving your request, Discord must tell you what it has done about it (Article 12(3)). It can take up to two more months where that's necessary given the complexity and number of your requests (in the UK, their complexity or their number, Article 12A), but only if it tells you so, with reasons, within the first month.
 - **About your request.** It must say what action it has taken on *your* request (Article 12(3)), not just describe Discord's features or policies.
 - **Clear.** It must use "clear and plain language" (Article 12(1)).
 - **If it refuses any part: reasons and your options.** It must tell you why, and that you can complain to a supervisory authority and seek a judicial remedy (Article 12(4)). In the UK, it must mention complaining to Discord under section 164A and to the ICO ([page 10](10-legal-reference.md)).
@@ -25,14 +25,14 @@ Article 12 sets out what Discord owes you once you've made a request:
 
 Check every reply against these. The first five are duties under Article 12; the sixth checks that Discord did what it said.
 
-1. **A real reply within one month** of Discord receiving your request (Article 12(3)). An automatic acknowledgement, a template about features, or a ticket marked "solved" with no answer doesn't count.
-2. **If Discord needs more time, it tells you within that month, with reasons** (Article 12(3)). It can extend by up to two months, and only for complex or numerous requests.
-3. **If it refuses anything, even part of your request, it gives reasons** (Article 12(4)): which messages it's keeping, and the legal ground it relies on, such as an exception under Article 17(3) or a justification under Article 21(1), rather than a description of how Discord works.
+1. **A real reply within one month** of Discord receiving your request (Article 12(3)). An automatic acknowledgement, a help link, or a ticket marked "solved" with no answer isn't a response. A template that declines what you asked for is different: that's a refusal, so check it against points 3 and 4.
+2. **If Discord needs more time, it tells you within that month, with reasons** (Article 12(3)). It can extend by up to two months where that's necessary given the complexity and number of your requests (UK: their complexity or their number, Article 12A).
+3. **If it refuses anything, even part of your request, it gives its reasons** (Article 12(4)): reasons about your request, not a description of how Discord works. To understand them and challenge them, you can ask which messages or groups of messages it's keeping, for what purposes and on what legal basis, and which exception or justification it relies on, such as Article 17(3) or Article 21(1). The [request template](04-send-the-request.md#template-eu--eea) asks for exactly that.
 4. **If it refuses anything, it tells you that you can complain to a data protection authority and seek a judicial remedy** (Article 12(4); the UK wording is on [page 10](10-legal-reference.md)).
 5. **It answers your request:** it says what it has done with the messages you listed, instead of describing features or linking help articles (Article 12(3)).
 6. **What it says happened, happened.** If it says messages were erased, check with a newer data package and in the app ([page 6](06-check-the-result.md)).
 
-If a reply misses any of these, it's incomplete. Your request is still open, and the deadline still runs from the day Discord received it.
+If a reply misses any of these, it's incomplete. An incomplete answer doesn't restart or extend the deadline, which still counts from the day Discord received your request. Once that has passed, you can complain that Discord didn't respond properly in time.
 
 > **A bad reply isn't the end of the road.** If Discord's reply misses any of these, write it down: these are procedural duties, and a missed one is much easier to show than the question of whether Discord should delete your messages. You don't have to win that argument to complain that the procedure wasn't followed.
 
@@ -52,7 +52,7 @@ If a reply misses any of these, it's incomplete. Your request is still open, and
 
 **What it looks like:** a standard message about features ("we don't offer the ability to delete your messages in bulk right now"), tips for deleting messages one at a time, or links to help articles, without saying what happened to your request.
 
-**What it means:** a reply isn't automatically an answer. If it doesn't say what Discord did with your request, it doesn't meet Article 12(3). Not having a feature isn't a legal reason to refuse: your rights don't depend on Discord having a button for them.
+**What it means:** a reply isn't automatically an answer. If it doesn't say what Discord did with your request, it doesn't meet Article 12(3). Not having a feature isn't a legal reason to refuse: your rights don't depend on Discord having a button for them. If the template does decline what you asked for, treat it as a refusal without adequate reasons ([4](#4-a-refusal-without-reasons)). That's usually the stronger complaint, and harder for Discord to dispute than "no answer at all".
 
 **What to do:** find the template on [page 5](05-replies-decoded.md) and use its reply. Keep it short, and restate what you asked for.
 

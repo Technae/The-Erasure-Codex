@@ -13,11 +13,15 @@ A small, dependency-free Python 3 script for working with a Discord data package
 |---|---|
 | `python3 erasure_helper.py summary package.zip` | Count your messages by channel type |
 | `python3 erasure_helper.py csv package.zip -o messages_to_delete.csv` | Write the `channel_id,message_id` CSV Discord asks for |
-| `python3 erasure_helper.py compare old.zip new.zip` | Show how many messages are no longer in the newer export |
+| `python3 erasure_helper.py check package.zip messages_to_delete.csv` | Check a CSV before you send it: every row must be one of your messages in the package. Prints the numbers for your email |
+| `python3 erasure_helper.py compare old.zip new.zip --requested messages_to_delete.csv` | Show how many messages are no longer in the newer export, overall and for your request |
 
 Options for `summary`: `--allow-incomplete`.
 Options for `csv`: `--exclude FILE`, `--only FILE` (channel IDs, one per line), `--split N` (messages per file, plus the header), `--no-header`, `--force`, `--allow-incomplete`.
-Options for `compare`: `--report FILE` (per-channel counts, includes channel names, keep private), `--remaining FILE` (IDs in both exports, ready to resend), `--force`, `--allow-incomplete`.
+Options for `check`: `--allow-incomplete`; give every part if you split the CSV.
+Options for `compare`: `--requested FILE` (the CSV you sent; repeat for each part), `--report FILE` (per-channel counts, includes channel names, keep private), `--remaining FILE` (messages from `--requested` still in the newer export, ready to resend; needs `--requested`), `--force`, `--allow-incomplete`.
+
+A CSV row must be two digit-only IDs. Spreadsheets can round long IDs or turn them into scientific notation, so `check` and `compare --requested` stop on rows like that, and `check` also reports rows that aren't in the package.
 
 The comparison counts `(channel_id, message_id)` pairs. It shows what Discord's export no longer includes, not whether every copy has been erased.
 

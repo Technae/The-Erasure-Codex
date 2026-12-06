@@ -4,7 +4,7 @@
 
 ## The deadline
 
-Under **Article 12(3)**, Discord must tell you what it has done about your request **within one month** of receiving it. It can extend that by up to two more months for complex requests, but **only if it tells you so, with reasons, within the first month**.
+Under **Article 12(3)**, Discord must tell you what it has done about your request **within one month** of receiving it. It can extend that by up to two more months where that's necessary given the complexity and number of your requests (in the UK, their complexity or their number, Article 12A), but **only if it tells you so, with reasons, within the first month**.
 
 If the month ends and you have neither an answer nor a notice of extension, the deadline has been missed. If Discord refuses part of your request, Article 12(4) requires it to tell you why and that you can complain. A template that does neither isn't a valid answer. Not sure whether a reply counts? Check it against the [six things a reply should do](13-no-real-answer.md#six-things-to-check-in-discords-reply).
 
@@ -64,7 +64,7 @@ The process changed on **19 June 2026**. Under section 164A of the Data Protecti
 
 1. Write to Discord (reply in the same thread) saying clearly that it's **a data protection complaint under section 164A of the Data Protection Act 2018**, and what you're complaining about.
 2. Discord must **acknowledge it within 30 days**, investigate, and tell you the outcome without undue delay.
-3. If you're not satisfied with the outcome, or Discord doesn't respond, complain to the **Information Commissioner's Office (ICO)**: [ico.org.uk/make-a-complaint](https://ico.org.uk/make-a-complaint/data-protection-complaints/). Include the same evidence as above, plus your section 164A complaint and Discord's response. The ICO's guidance asks you to complain within three months of your last meaningful contact with the company. That's the ICO's expectation, not a legal time limit, but it's worth keeping to.
+3. If you're not satisfied with the outcome, or Discord doesn't respond, complain to the **Information Commission**, still known as the ICO: [ico.org.uk/make-a-complaint](https://ico.org.uk/make-a-complaint/data-protection-complaints/). Include the same evidence as above, plus your section 164A complaint and Discord's response. The ICO's guidance asks you to complain within three months of your last meaningful contact with the company. That's the ICO's expectation, not a legal time limit, but it's worth keeping to.
 4. If the ICO doesn't take appropriate steps on your complaint, or doesn't tell you how it's progressing within three months (and every three months after that while it's unresolved), section 166 of the Data Protection Act 2018 lets you apply to the tribunal for an order requiring it to.
 
 ## Other options

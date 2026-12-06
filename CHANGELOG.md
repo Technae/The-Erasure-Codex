@@ -4,9 +4,51 @@ Notable changes to The Erasure Codex, newest first, with the reason for each. Sm
 
 Entries before 5 November 2026 were written up afterwards from the working notes, so they're grouped by day rather than by commit.
 
-**If you used an older version:** check the entries after the date you sent your request. The most important one for anyone with a request still open is on 4 November: the request templates now say you want to keep your account.
+**If you used an older version:** check the entries after the date you sent your request. The most important one for anyone with a request still open is on 4 November: the request templates now say you want to keep your account. If you left any messages out of your request, also read 6 December: before v1.1.6, the follow-up file from `compare --remaining` listed everything still in both packages, including messages you chose to keep.
 
 ---
+
+## 6 December 2026 (v1.1.6)
+
+### Fixed: follow-ups for partial requests, and spreadsheets
+- **Helper script, `compare`:** new `--requested` option for the CSV you sent. `--remaining` now needs it, and lists only messages from your request that are still in the newer export. The script also counts your request on its own. *Why:* `remaining.csv` used to list every message in both packages. If you had left some conversations out, a follow-up built from it asked Discord to erase messages you chose to keep, and its counts described your whole account rather than your request. An outside review found this.
+- **Helper script, new `check` command:** checks the CSV you're about to send against your package, and prints the numbers of messages and channels for your email. *Why:* the guide said to take those numbers from `summary`, which counts the whole package, so they could disagree with a filtered or edited CSV.
+- **Pages 3, 4 and 12: don't edit the CSV in a spreadsheet.** Discord IDs are 17 to 19 digits, and Excel keeps 15 significant digits, so saving can change IDs in every row. Use a text editor, or import the columns as Text, and run `check` afterwards. `check` and `compare --requested` stop on rows that aren't two digit-only IDs.
+- **Page 6 and the templates:** follow-ups, and the manual-deletion estimate on page 11, use the figures for your request. The estimate is presented as an estimate, not a minimum.
+
+### Changed: claims the evidence doesn't fully support, after a second outside review
+- **Case study and page 3:** what was deleted matched Discord's stated exclusion for spaces the user could still access; nothing suggests content played a part, but only Discord knows how its process decides. (Previously: "What decided deletion was access, not content.")
+- **Page 6:** a message you can't see in the app isn't proof that it's gone from Discord's systems, and you can't see it either way in a channel you've left.
+- **FAQ, "Deleted User":** that Discord keeps the original account doesn't alone prove it can link each message to it; it's for Discord to show that it can't.
+- **Page 12:** "a banned or deleted account has no access" is Discord's criterion as it would apply if access means being able to open a space. It hasn't been tested, and Discord hasn't defined access. The template asks Discord to explain if it disagrees.
+- **Templates (page 11):**
+  - the complaint template marks points that depend on your case as **[Only if true: …]**, including no reply in time, no reasons, and bulk erasure from servers you'd left;
+  - DPO template 1 and the UK section 164A complaint do the same;
+  - DPO template 2 separates what Articles 15 and 13 entitle you to (items 1–4) from two further questions (the balancing test and the meaning of "access").
+- **Pages 5 and 9:** "which exception?" becomes "which ground or exception, and why"; a reply that cites no article isn't automatically without reasons.
+- **FAQ and page 10:** Article 19 (telling recipients about erasure, and telling you who they are if you ask) and Article 17(2) added. *Why:* relevant to copies held by logging bots and others.
+- **AI instructions:**
+  - don't collect the username, user ID or email: use placeholders the person fills in themselves;
+  - ask for pasted replies with identifiers removed;
+  - follow-ups list only what the person asked for;
+  - keep complaint points only if the person's correspondence shows them;
+  - the templates are "checked against the law" (no longer "tested in real requests");
+  - if the person wants a summary, translation or critique instead of a request, help with that.
+
+### Added: UK changes
+- **UK automated decisions (page 12, page 10, templates, AI instructions):** since 5 February 2026 the UK GDPR replaces Article 22 with Articles 22A to 22D (Data (Use and Access) Act 2025, section 80). A decision is solely automated if there is "no meaningful human involvement"; solely automated significant decisions need safeguards (information, representations, human intervention, contesting it, Article 22C); Article 15(1)(h) now refers to those decisions. Decisions taken before 5 February 2026 stay under the old Article 22 (S.I. 2026/82, regulation 5), so the access templates have a dated UK line. *Why:* the guide described the old Article 22 for UK users too.
+- **The UK regulator (templates and pages 4, 5, 7, 10, 11, 12):** the Information Commission replaced the Information Commissioner on 30 September 2026. It's still known as the ICO, and the complaint route is the same. *Why:* the UK GDPR's complaint wording, which the templates quote, now names the Commission.
+- **Page 10:** UK access requests cover what a "reasonable and proportionate search" finds (Article 15(1A)).
+
+### Changed: precision, after an outside review
+- **Page 13:** Article 12(4) requires reasons and complaint information; the list of messages kept, purposes, legal basis and exception is what you're entitled to ask for to understand them, as the request template does. A template that declines your request is a refusal to assess under Article 12(4), not "no answer", and that's usually the stronger complaint. An incomplete answer doesn't restart or extend the deadline; once it has passed, you can complain. *Why:* the earlier wording overstated what Article 12(4) itself says.
+- **Pages 7 and 13:** extensions are for where they're necessary given the complexity and number of requests (UK, Article 12A: their complexity or their number), not only "complex requests".
+- **FAQ, Article 11:** it doesn't help Discord if it still holds a usable link to your old account; "Discord keeps the original account" is attributed to the r/discordapp description, since Discord hasn't confirmed it.
+- **FAQ, ads and Quests:** the Article 21(2) objection applies to the extent Discord uses your data to choose or personalise sponsored content; some Quests are contextual.
+- **FAQ, evidence:** reporting content doesn't automatically exempt it from erasure; Article 17(3) covers legal obligations and legal claims where necessary.
+- **Page 10, Recital 59:** Discord does accept email requests and bulk CSVs; the problem is that its process leaves out spaces you can still access.
+- **FAQ, outside the EU:** residence is the guide's practical test; Article 3 is broader.
+- **AI instructions:** the EU deadline pause is described as EDPB guidance on access requests, likely but not settled for erasure (as on page 7); for under-18s, "a parent, guardian or another trusted adult, where that's safe and appropriate".
 
 ## 5 December 2026 (v1.1.5)
 

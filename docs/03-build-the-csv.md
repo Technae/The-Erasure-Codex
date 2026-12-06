@@ -44,6 +44,14 @@ python3 erasure_helper.py csv package.zip -o messages_to_delete.csv
 
 On Windows, use `python` or `py` instead of `python3` if that's what works.
 
+**5. Check it before you send it:**
+
+```bash
+python3 erasure_helper.py check package.zip messages_to_delete.csv
+```
+
+It confirms that every row is one of your messages in that package, and prints the numbers of messages and channels to put in your email. If you split the CSV, list every part. Run it again after any change to the file, and keep the exact file you send: you'll need it to check the result ([Step 6](06-check-the-result.md)).
+
 ### Useful options
 
 | Option | What it does |
@@ -85,7 +93,7 @@ for d in c*/; do
 done > ../../messages_to_delete.csv
 ```
 
-Older packages use `messages/` and `messages.csv` instead, so the script in Option A is easier for those.
+Older packages use `messages/` and `messages.csv` instead, so the script in Option A is easier for those. Unlike Option A, this doesn't stop if a record has no ID or a channel can't be read, so run the helper's `check` command on the result if you can.
 
 ## Option D: other tools
 
@@ -93,7 +101,9 @@ Community tools that read data packages exist, such as [undiscord-package-util](
 
 ## What to include
 
-**Everything you want erased.** Don't pre-filter for "messages with personal information" unless you want to. Discord's templates sometimes say the CSV is for messages containing personally identifiable information, but in practice it filters by access, not content (see the [case study](09-case-study.md)), and all of your messages relate to you.
+**Everything you want erased.** Don't pre-filter for "messages with personal information" unless you want to. Discord's templates sometimes say the CSV is for messages containing personally identifiable information, but in the [case study](09-case-study.md) what was deleted matched access, not content, and all of your messages relate to you.
+
+**Leaving some messages out.** To keep whole conversations, use `--exclude` (or `--only`) when you write the CSV. To leave out single messages, delete their rows **in a text editor**, keeping the header line. Avoid spreadsheets such as Excel: Discord IDs are 17 to 19 digits long, and Excel keeps only 15 significant digits of a number, turning the rest into zeros ([Microsoft](https://support.microsoft.com/en-us/office/keep-leading-zeros-and-large-numbers-1bf7b935-36e1-4985-842f-5dfa51f85fe7)). Saving the file can then change IDs in every row, not just the ones you edited. If you must use a spreadsheet, import both columns as Text. Either way, run `check` on the file afterwards.
 
 **How big is too big?** Hundreds of thousands of lines are fine for Discord's process, but your email provider may limit attachment size (often around 20–25 MB). A CSV of 760,000 messages is about 30 MB, and Gmail turns attachments over 25 MB into Google Drive links automatically.
 

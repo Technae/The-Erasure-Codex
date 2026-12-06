@@ -30,7 +30,7 @@ The user sent four CSVs between 7 and 25 February. The first went through Discor
 
 So in the same week, the same team told the user in one ticket that bulk deletion wasn't offered, and confirmed a bulk deletion in another. One reason the support-form request went faster may be that the CSV was attached rather than linked. That's the user's experience, not something Discord has explained.
 
-**So bulk deletion exists:** Discord removed 121,948 messages from CSVs, with no sign of a per-message review for personal data. What decided deletion was access, not content.
+**So bulk deletion exists:** Discord removed 121,948 messages from CSVs, with no sign of a per-message review for personal data. What was deleted matched the exclusion Discord stated, for spaces the user could still access. Nothing in the result suggests content played a part, but only Discord knows exactly how its process decides.
 
 On 10 March, asked to define "access", Discord replied that it was "unable to provide further internal details, as access permissions are managed dynamically".
 
@@ -86,7 +86,7 @@ From reports in Undiscord #429 (user reports, not verified):
 
 1. **Don't stop at the first reply.** In the same week, the same team said bulk deletion wasn't offered in one ticket and confirmed a bulk deletion in another.
 2. **Check, don't trust.** "Submitted for deletion" covered messages that were never deleted.
-3. **Ask the same question every time:** which exception? Months of unanswered questions are themselves the evidence.
+3. **Ask the same question every time:** if Discord is keeping messages, on what ground or exception, and why does it apply to them? Months of unanswered questions are themselves evidence.
 4. **Keep everything,** with dates and hashes, from the start.
 5. **Attach the CSV as a file,** not a link to a file host ([Build the CSV](03-build-the-csv.md#what-to-include)).
 

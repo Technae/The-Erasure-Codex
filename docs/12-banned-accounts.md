@@ -19,6 +19,8 @@ The steps are the same for both. Where something applies only to deleted or only
 
 Many people in ban-appeal communities report bans they believe were automated mistakes. If that's you, you can also ask Discord, as part of the access request, whether the decision was automated. Article 15(1)(h) gives you a right to information only about decisions of the kind Article 22 covers: based solely on automated processing, with legal or similarly significant effects. The template asks that question, and separately how automated tools were used. Discord's [Information About Local Privacy Laws](https://discord.com/terms/local-laws) page used to say "We do not conduct any automated decision-making". Since its update of 23 November 2026, it says instead: "To the extent we may conduct any automated decision making in some contexts, you can contact us to challenge or appeal the decision." Its [privacy policy](https://discord.com/privacy) says Discord builds "systems and models that can be automated to more swiftly detect, categorize, and take action against prohibited content or conduct". Not every automated system makes the kind of decision Article 22 covers, but if your ban looks automated, it's fair to quote both, ask how your case was decided, and use the route the local-laws page now offers to challenge it. That information can help an appeal too. But the appeal itself is a separate process, outside this guide.
 
+**UK users:** since 5 February 2026, the UK GDPR has new rules on automated decisions (Articles 22A to 22D) instead of Article 22. A decision is solely automated if there was "no meaningful human involvement" in taking it, and significant if it has a legal or similarly significant effect. If a decision like that was made about you, Discord must have safeguards that give you information about it and let you make representations, obtain human intervention and contest it (Article 22C). Decisions taken before 5 February 2026 stay under the old Article 22, so note the date of your ban. The template below has a UK line for this ([legal reference](10-legal-reference.md)).
+
 ## Deleted accounts: can Discord still identify you?
 
 Discord's data package tool only works from a logged-in account, and deleting an account cancels any package request that's still pending. That's a limit of Discord's app, not of the law. Discord's policies can't override the GDPR, and its own [Terms of Service](https://discord.com/terms) say so: under "More important stuff", they say you have "certain rights that, by law, can't be limited by these terms", and that Discord doesn't intend to restrict them.
@@ -46,9 +48,9 @@ The [case study](09-case-study.md) includes an access request for an account Dis
 
 ## Why your request should be straightforward
 
-Discord's stated practice is to delete messages in spaces you "no longer have access to", and to keep messages in spaces you can still open. A deleted or banned account can't open anything. So by Discord's own criterion, every ordinary message from your account should be processed.
+Discord's stated practice is to delete messages in spaces you "no longer have access to", and to keep messages in spaces you can still open. A deleted or banned account can't log in to open anything. If "access" means being able to open a space, Discord's own criterion should cover every ordinary message from your account.
 
-So if you want your ordinary messages erased, Discord's own rule supports your request. If Discord refuses anyway, ask it to explain why, since its usual reason doesn't apply to you. If you'd like to help others know what to expect, you can share your result in an [experience report](https://github.com/Technae/The-Erasure-Codex/issues/new/choose).
+That hasn't been tested, though. Discord hasn't said what "access" means, a banned account may still be listed as a member of its servers and DMs, and a deleted account also raises the question of whether Discord can identify you (above). The case study's request for a deleted account got no answer at all. So point to Discord's own criterion, and if Discord refuses anyway, ask it to explain how its usual reason applies to you. If you'd like to help others know what to expect, you can share your result in an [experience report](https://github.com/Technae/The-Erasure-Codex/issues/new/choose).
 
 ## Before you start
 
@@ -123,10 +125,13 @@ Please provide:
 4. [Banned accounts, optional: whether the decision to disable my
    account was based solely on automated processing, including
    profiling, with legal or similarly significant effects for me
-   (Article 22); if so, the information Article 15(1)(h) requires,
-   including meaningful information about the logic involved and the
-   significance and envisaged consequences. If not, please say briefly
-   how automated tools were used in reaching the decision.]
+   (Article 22) [UK, decisions taken on or after 5 February 2026:
+   (Articles 22A and 22C UK GDPR)]; if so, the information Article
+   15(1)(h) requires, including meaningful information about the logic
+   involved and the significance and envisaged consequences [UK: and
+   how I can make representations about the decision, obtain human
+   intervention and contest it (Article 22C(2))]. If not, please say
+   briefly how automated tools were used in reaching the decision.]
 
 Please keep my personal data until you have answered this request. A
 controller should not erase or modify personal data in response to an
@@ -144,7 +149,7 @@ Kind regards,
 
 ## Step 2: Ask for your ordinary messages to be erased
 
-Once you have your data package, build the CSV as usual ([Build the CSV](03-build-the-csv.md)). If you're banned and know which channels your ban relates to, leave those channels out with the script's `--exclude` option. That makes it clear you're not asking for those to be erased. `--exclude` works on whole channels. To leave out only particular messages in a channel you otherwise want included, delete those rows from the CSV in a spreadsheet or text editor before sending it, keeping the header line.
+Once you have your data package, build the CSV as usual ([Build the CSV](03-build-the-csv.md)). If you're banned and know which channels your ban relates to, leave those channels out with the script's `--exclude` option. That makes it clear you're not asking for those to be erased. `--exclude` works on whole channels. To leave out only particular messages in a channel you otherwise want included, delete those rows from the CSV in a text editor before sending it, keeping the header line. Don't use a spreadsheet, which can change the IDs ([Build the CSV](03-build-the-csv.md#what-to-include)), and run `check` on the file afterwards.
 
 ```
 Subject: Erasure request under Article 17 GDPR – [banned/deleted]
@@ -181,8 +186,9 @@ account as part of handling this request.]
 
 Your replies to other users say that you process deletion for spaces a
 user no longer has access to. Because my account is [disabled/deleted],
-I no longer have access to any space on Discord, so on your own
-criterion all of these messages should be processed.
+I can no longer log in to open any space on Discord, so on that
+criterion all of these messages should be processed. If you consider
+that I still have access to any of them, please explain how.
 
 If you do not take action on any part of this request, please give me
 your reasons and tell me that I can complain to a supervisory authority
@@ -203,7 +209,7 @@ UK users: replace the paragraph that begins "If you do not take action" with:
 ```
 If you do not take action on any part of this request, please give me
 your reasons and tell me how I can complain (to you under section 164A
-of the Data Protection Act 2018, and to the Information Commissioner)
+of the Data Protection Act 2018, and to the Information Commission)
 and seek a judicial remedy, as Article 12(4) UK GDPR requires. To help
 me understand your decision, please also identify the messages you are
 keeping, the purposes and legal basis for keeping them, and any

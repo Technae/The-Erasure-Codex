@@ -10,7 +10,7 @@ Always reply **in the same email thread**, keeping the quoted text and the `[XXX
 
 ```
 tell me how I can complain (to you under section 164A of the Data
-Protection Act 2018, and to the Information Commissioner) and seek a
+Protection Act 2018, and to the Information Commission) and seek a
 judicial remedy, as Article 12(4) UK GDPR requires
 ```
 
@@ -85,7 +85,7 @@ mean by spaces I "have access to", since that is not a ground for refusal
 in the GDPR.
 ```
 
-The helper script's `compare … --remaining remaining.csv` option writes that file for you.
+The helper script's `compare … --requested … --remaining remaining.csv` options write that file for you, listing only messages you asked to erase ([Step 6](06-check-the-result.md#compare-with-the-helper-script)).
 
 ---
 
@@ -165,7 +165,7 @@ For silence, vague answers and refusals without reasons in general, and when to 
 ## General tips
 
 - **Answer what they said, briefly.** Long replies get templated answers too.
-- **Repeat the key question every time:** which exception do you rely on, and why does it apply to these messages? A refusal without real reasons (Article 12(4)) is the strongest thing you can show a regulator.
+- **Repeat the key question every time:** if Discord is keeping these messages, does it say that no Article 17(1) ground applies, or which exception or justification does it rely on, and why does it apply to these messages? A refusal without real reasons (Article 12(4)) is the strongest thing you can show a regulator. A reply that cites no article isn't automatically without reasons, though: judge the reasons it does give.
 - **Save every reply,** with its date. Use your email client's "download message" or "show original" option to keep a full copy.
 - **Stay calm.** Your messages may end up in front of a regulator, so write as if they'll read them.
 
