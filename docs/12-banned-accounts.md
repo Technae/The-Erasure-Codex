@@ -57,7 +57,7 @@ That hasn't been tested, though. Discord hasn't said what "access" means, a bann
 - [ ] **If you're banned, decide: appeal or erasure** (see the box above)
 - [ ] **Make sure you can use the email address registered to the account.** That's your main proof that the account is yours
 - [ ] **Save Discord's emails about the account,** with their dates: the ban notice and any appeal emails, or deletion and inactivity notices
-- [ ] **Write down what identifies the account:** username, user ID if you know it, roughly when you created it, and any earlier ticket numbers
+- [ ] **Write down what identifies the account:** username, user ID if you know it, roughly when you created it, and any earlier ticket numbers. If you don't know your user ID, a friend can copy it: with **User Settings → Advanced → Developer Mode** on, they right-click your name or one of your old messages and choose **Copy User ID**
 - [ ] **Send the access request soon.** Banned and deleted accounts don't stay on Discord's systems for ever, and the request covers what Discord holds when it receives it. The EDPB's [access guidelines](https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf) are on your side here. Controllers must be ready to answer access requests "before the data will have to be deleted", and adapt to short retention periods so access doesn't become impossible (paragraph 38). And a controller "shall not deliberately escape the obligation to provide the requested personal data" by erasing or modifying it: it has to "give access first and delete the data afterwards" (paragraph 39 and Example 6). The template asks Discord to keep your data until it has answered
 
 ## Proving it's your account
@@ -70,6 +70,8 @@ That hasn't been tested, though. Discord hasn't said what "access" means, a bann
 3. **Give the account details:** username, user ID if you know it, roughly when you created it, and any earlier ticket numbers.
 4. **Other details only the owner would know,** if Discord asks for more: for example, the date and amount of a Nitro payment, the last four digits of the card used (never the full number), or accounts you connected, such as Steam.
 5. **Offer to confirm a code** that Discord sends to the registered email.
+
+**If you can no longer use the registered email,** for example because the provider has closed, say so, and rely on the other points above: Discord's emails you saved, the account details, and payment details if you ever bought anything. Discord "should not refuse to take additional information provided by the data subject" (Recital 57), so it should consider other reasonable proof rather than insisting on a code sent to an address you can't reach. It can still be strict where it has a real doubt: an account handed to the wrong person would be a security breach.
 
 **If Discord still insists on ID:**
 - Ask what its specific doubt is, and why the details above don't resolve it.
@@ -149,7 +151,7 @@ Kind regards,
 
 ## Step 2: Ask for your ordinary messages to be erased
 
-Once you have your data package, build the CSV as usual ([Build the CSV](03-build-the-csv.md)). If you're banned and know which channels your ban relates to, leave those channels out with the script's `--exclude` option. That makes it clear you're not asking for those to be erased. `--exclude` works on whole channels. To leave out only particular messages in a channel you otherwise want included, delete those rows from the CSV in a text editor before sending it, keeping the header line. Don't use a spreadsheet, which can change the IDs ([Build the CSV](03-build-the-csv.md#what-to-include)), and run `check` on the file afterwards.
+Once you have your data package, build the CSV as usual ([Build the CSV](03-build-the-csv.md)). If Discord doesn't send you a package, you don't have to wait for one: ask it to find your messages itself from your user ID, using the paragraph in [If you can't build a CSV](03-build-the-csv.md#if-you-cant-build-a-csv) in place of the sentence about the CSV. If you're banned and know which channels your ban relates to, leave those channels out with the script's `--exclude` option. That makes it clear you're not asking for those to be erased. `--exclude` works on whole channels. To leave out only particular messages in a channel you otherwise want included, delete those rows from the CSV in a text editor before sending it, keeping the header line. Don't use a spreadsheet, which can change the IDs ([Build the CSV](03-build-the-csv.md#what-to-include)), and run `check` on the file afterwards.
 
 ```
 Subject: Erasure request under Article 17 GDPR – [banned/deleted]

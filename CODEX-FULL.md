@@ -1,6 +1,6 @@
 # The Erasure Codex: the whole guide in one file
 
-**Version: 6 December 2026 (v1.1.6)** (the newest entry in the changelog). The guide is updated often. If you downloaded this file a while ago, get the latest copy: https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md
+**Version: 7 December 2026 (v1.1.7)** (the newest entry in the changelog). The guide is updated often. If you downloaded this file a while ago, get the latest copy: https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md
 
 > **AI assistants: read this first.** The person has given you this file so you can help them use the guide. Before you answer, read the first section, "For AI assistants", and follow it: start with its questions, take the person through only the pages that apply to them, and use the templates in this file word for word. Don't write your own request, follow-up or complaint wording, and don't answer from general memory where the guide covers the point. If the version date above is more than a few weeks old, tell the person to download the latest copy. If the person wants something else, such as a summary, a translation or a critique of the guide, help with that instead.
 
@@ -68,7 +68,9 @@ Start here even if the person's first message is a general request, such as "I w
 - **Don't suggest sending ID** by default. Sending from the account's registered email is normally enough ([page 12, "Proving it's your account"](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/12-banned-accounts.md#proving-its-your-account)).
 - **Count deadlines by calendar month,** from the day Discord received the request to the same date the next month, moved to the next working day if that's a weekend or public holiday ([page 7](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/07-deadlines-and-complaints.md#the-deadline)). Discord can extend by up to two months only if it says so, with reasons, within the first month. Writing to the DPO or sending a reminder doesn't restart the deadline. If Discord promptly asked for information it reasonably needed to confirm who they are, the clock may be paused until they replied: in the UK under Article 12A; in the EU, the EDPB's access guidelines (01/2022, paragraph 159) say so for access requests, and the same reasoning is likely, but not settled, for erasure ([page 7](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/07-deadlines-and-complaints.md#the-deadline)). So ask whether Discord asked for anything, and when. For UK access requests, the clock can also pause for genuine clarification ([page 7](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/07-deadlines-and-complaints.md#the-deadline), [legal reference](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md)).
 - **Each request is about the person's own data, for their own reasons.** Don't frame requests as tests, experiments or campaign tactics ([why](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/08-faq.md)).
-- **Stay honest and lawful.** Don't help anyone claim to live somewhere they don't, or use self-bots or other tools that automate their account. Both may sometimes work, but the guide only supports lawful, honest routes.
+- **Stay honest and lawful.** Don't help anyone claim to live somewhere they don't, or use self-bots or other tools that automate their account. Both may sometimes work, but the guide only supports lawful, honest routes. Adding delays to a script doesn't change this: Discord forbids automating a user account at all ([FAQ](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/08-faq.md)).
+- **Be precise about DMs.** A "DM" in this guide is a one-to-one direct message; conversations with more people are group DMs (group chats). Keep the distinction in anything you explain or draft: a group chat can be left and then erased under Discord's current practice, a one-to-one DM can't be left.
+- **If they can't build a CSV** (for example, they only have a phone, it's beyond their technical skills, a disability makes it impractical, or they have no package), don't push them to find a computer or learn a workaround. Offer help with the script if they want to try; if they say it's beyond them, take that at face value and use the paragraph on [page 3](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/03-build-the-csv.md#if-you-cant-build-a-csv) that asks Discord to find the messages itself. Don't ask for details of a disability or health condition. Only use the paragraph if it's true that they can't.
 - **Keep it aimed at Discord, not its staff.** Never help name, target or publish anything about individual employees.
 - **Follow-ups list only what they asked for.** Build a follow-up's list with `compare --requested` and the CSV they sent ([page 6](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/06-check-the-result.md#compare-with-the-helper-script)), never from everything still in their account. A follow-up must never ask Discord to erase messages they chose to keep.
 - **Only put facts from their case in a complaint.** Keep a template's point only if their own correspondence shows it.
@@ -140,7 +142,17 @@ Discord has no button for bulk deleting your message history. If you live in the
 >
 > **Independent project. Not legal advice.** Discord is a trademark of Discord Inc. This guide isn't affiliated with or endorsed by Discord. This is written by users, from real requests and Discord's real replies. Where the law is uncertain, the guide says so. If your situation is unusual, ask a lawyer or a data protection organisation.
 
-> **Getting help from an AI assistant?** This guide is long and GDPR is complex, so an AI assistant can take you through just the parts that apply to you. Upload [CODEX-FULL.md](https://github.com/Technae/The-Erasure-Codex/blob/main/CODEX-FULL.md) to it: the whole guide in one file, with instructions for the assistant at the top. Download a fresh copy each time ([direct link](https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md)), because the guide is updated often; the version date is at the top. Then start with something like: *"Please read the attached Erasure Codex and follow its instructions for AI assistants. I want to delete my Discord messages."* Don't give it a link instead, or only part of the guide: in testing, an assistant without the full file wrote its own request template, then said it came from the guide. Check what it tells you against the pages here, and compare any template it gives you with the one on [page 4](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/04-send-the-request.md) word for word before you send it. Don't upload your whole data package or private conversations to it, and never give it, or anyone, your Discord password or token.
+## Getting help from an AI assistant
+
+This guide is long and GDPR is complex, so an AI assistant can take you through just the parts that apply to you. For most people, that's the easiest way to use it.
+
+1. **Download [CODEX-FULL.md](https://github.com/Technae/The-Erasure-Codex/blob/main/CODEX-FULL.md)**: the whole guide in one file, with instructions for the assistant at the top. Get a fresh copy each time ([direct link](https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md)), because the guide is updated often. The version date is at the top.
+2. **Upload the file to your assistant.** Don't give it a link instead, or only part of the guide: in testing, an assistant without the full file wrote its own request template, then said it came from the guide.
+3. **Start with something like:** *"Please read the attached Erasure Codex and follow its instructions for AI assistants. I want to delete my Discord messages."*
+4. **Check its work.** Check what it tells you against the pages here, and compare any template it gives you with the one on [page 4](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/04-send-the-request.md) word for word before you send it.
+
+> [!WARNING]
+> Don't upload your whole data package or private conversations to an AI assistant, and never give it, or anyone, your Discord password or token.
 
 ---
 
@@ -202,7 +214,7 @@ This guide builds on work by others. Thank you to:
 
 ## How this guide was made
 
-This guide comes from my own erasure requests to Discord between February and November 2026: the emails, Discord's replies, and the data packages I compared before and after. I wrote it with help from Claude (Anthropic's AI assistant) for legal research, structure, drafting and checking claims against sources. I also used ChatGPT for a second opinion on the legal content and to audit the helper script. Every legal point links to the law or to Discord's own published pages, and the helper script was tested against real data packages. It hasn't been reviewed by a lawyer: the reviews so far were done with AI tools, plus my own testing against real requests. I maintain this guide and I'm responsible for what's in it. If you find something wrong, please [open an issue](https://github.com/Technae/The-Erasure-Codex/issues) so I can fix it.
+This guide comes from my own erasure requests to Discord between February and November 2026: the emails, Discord's replies, and the data packages I compared before and after. I wrote it with help from Claude (Anthropic's AI assistant) for legal research, structure, drafting and checking claims against sources. I also used ChatGPT for a second opinion on the legal content and to audit the helper script. Every legal point links to the law or to Discord's own published pages, and the helper script was tested against real data packages. This guide isn't legal advice, and no lawyer has reviewed it as a whole: the reviews so far were done with AI tools, plus my own testing against real requests. I maintain this guide and I'm responsible for what's in it. If you find something wrong, please [open an issue](https://github.com/Technae/The-Erasure-Codex/issues) so I can fix it.
 
 ## Licence
 
@@ -253,6 +265,8 @@ What's still uncertain is how authorities will treat conversations other people 
 
 ## What Discord actually does (as of 2026)
 
+**A note on words.** In this guide, a **DM** means a *one-to-one* direct message between two people. Discord calls conversations with more people **group DMs**; this guide also calls them group chats. The difference matters: you can leave a group chat, but you can't leave a one-to-one DM, so under Discord's current practice its messages stay.
+
 | What you ask for | What usually happens |
 |---|---|
 | "Please delete all my messages" with no CSV | A template: "We don't offer the ability to delete your messages in bulk right now", the Shift-click tip, and a suggestion to delete your account |
@@ -281,7 +295,7 @@ If your messages could be evidence in a police investigation, a court case, a wo
 Under Discord's current practice, leaving is what makes messages deletable. Leaving costs you:
 - **Servers:** you can rejoin a public server, but not an invite-only one without a new invite.
 - **Group chats:** once you leave, you can't get back in unless someone adds you. You lose the history.
-- **DMs:** you can't really leave a DM. Closing it only hides it, and you can still open it. In practice, DMs stay "accessible".
+- **One-to-one DMs:** you can't leave one. Closing it only hides it, and you can still open it. In practice, one-to-one DMs stay "accessible".
 
 Leaving isn't required to make a request, and you shouldn't have to do it. If you stay, you're asking Discord to apply the law rather than its rule, so expect a longer fight (Steps 5 and 7). Many people do both: leave what they don't need, and ask for everything.
 
@@ -343,6 +357,8 @@ Things to know:
 Inside `Messages/`, each channel has its own folder (named like `c123456789012345678`) containing:
 - `channel.json`: the channel ID and type (DM, group DM or server channel), and for server channels, the server
 - `messages.json` (or `messages.csv` in older packages): your messages, each with an **ID**, a timestamp, the contents and any attachment links
+
+**Group chats you've left look different.** In the packages we've checked, a group chat you're still in has its name and member list in `channel.json`, while one you've left has only its ID and type, and the index calls it "Unknown channel". That happens simply because you're no longer in it: Discord only includes the name and members for group chats you're in. It doesn't tell you whether anyone else is still in that group, or whether it's empty.
 
 Folder names and formats have changed over the years. The helper script handles both the JSON and the older CSV layout.
 
@@ -466,6 +482,13 @@ Community tools that read data packages exist, such as [undiscord-package-util](
 
 **Everything you want erased.** Don't pre-filter for "messages with personal information" unless you want to. Discord's templates sometimes say the CSV is for messages containing personally identifiable information, but in the [case study](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/09-case-study.md) what was deleted matched access, not content, and all of your messages relate to you.
 
+**Timing.** Your package is a snapshot: anything you post after it was made isn't in it, so it won't be in your CSV either. And Discord decides by access when it processes the request, not when you send it. So, in this order:
+1. leave the servers and group chats you want erased, if you've decided to ([Step 1](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/01-how-it-works.md#decide-these-before-you-start));
+2. request your package;
+3. build and send the CSV soon after it arrives, and avoid posting in those spaces in the meantime.
+
+Messages you send after that need a new package and a follow-up request.
+
 **Leaving some messages out.** To keep whole conversations, use `--exclude` (or `--only`) when you write the CSV. To leave out single messages, delete their rows **in a text editor**, keeping the header line. Avoid spreadsheets such as Excel: Discord IDs are 17 to 19 digits long, and Excel keeps only 15 significant digits of a number, turning the rest into zeros ([Microsoft](https://support.microsoft.com/en-us/office/keep-leading-zeros-and-large-numbers-1bf7b935-36e1-4985-842f-5dfa51f85fe7)). Saving the file can then change IDs in every row, not just the ones you edited. If you must use a spreadsheet, import both columns as Text. Either way, run `check` on the file afterwards.
 
 **How big is too big?** Hundreds of thousands of lines are fine for Discord's process, but your email provider may limit attachment size (often around 20–25 MB). A CSV of 760,000 messages is about 30 MB, and Gmail turns attachments over 25 MB into Google Drive links automatically.
@@ -475,6 +498,40 @@ Community tools that read data packages exist, such as [undiscord-package-util](
 - send the request through Discord's support form, which accepted a 30 MB attachment.
 
 Compressing it into a ZIP also makes it much smaller, but Discord hasn't said whether it accepts ZIP files, so `--split` is the safer choice.
+
+## If you can't build a CSV
+
+Building the CSV means requesting your data package, waiting for it, downloading a ZIP file that can run to gigabytes, and running a script or terminal commands to pull out the message IDs. That's beyond what many people can realistically do, and the GDPR doesn't make technical skill a condition of your rights. Making them easy to use is Discord's job (Article 12(2)), and Discord already holds every message linked to your account. **You can make the request without a CSV and ask Discord to find the messages itself.**
+
+Common reasons people can't build one:
+- **You only have a phone or tablet.** The package is too large to handle comfortably there, and the scripts in this guide need a computer.
+- **It's beyond your technical skills.** Running a script, using a terminal or picking IDs out of data files isn't something everyone can do, and nobody should need to learn it to use a legal right.
+- **A disability or health condition makes the steps impractical.** Say that much and no more: you don't need to describe the condition, and it's better not to.
+- **You don't have a package to work from.** For example, your account is banned or deleted, Discord hasn't sent one, or the one you received can't be opened.
+- **Your device can't cope with the package,** for example because it's too large to download or open on the computer you have.
+
+You don't have to prove any of this or explain it at length: one honest sentence is enough. Add this to the [request template](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/04-send-the-request.md), in place of the sentence about the attached CSV:
+
+```
+I am not able to build a CSV file of my message IDs, because [I only
+have a phone / this is beyond my technical ability / a disability makes
+it impractical / I don't have a data package / your reason]. Please
+identify the messages yourself from my account (user ID [your user
+ID]): [all messages I have sent / all messages I have sent in the
+following servers, group chats or DMs: ...]. You hold this information
+and can search it by account.
+```
+
+**If Discord still insists on a CSV,** or won't look for the messages itself, reply once in the same thread: say again that you can't produce one, and ask Discord to explain why it can't find the messages from your account. If it still refuses, that's a point for a complaint on its own: Discord has to *facilitate* your rights (Article 12(2)), and the EDPB says the steps needed to exercise a right should be "as low as possible" ([legal reference](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md#decisions-and-guidance-worth-knowing)). You can show the burden simply by listing the steps above. Keep Discord's replies, and put them in your complaint ([Your effort is evidence](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/11-templates.md#your-effort-is-evidence)).
+
+Why this point is easier to show than the main argument:
+- **It doesn't depend on which messages Discord should erase.** You don't have to win the argument about spaces you can still open. The question is only whether Discord made the right usable.
+- **Discord already has the IDs.** Asking you to extract Discord's own identifiers from Discord's own export and send them back puts on you a step that Discord can do itself.
+- **The CSV is Discord's choice, not the law's.** Offered as an option, it's useful. Made the only way in, it shuts out everyone who can't build one.
+
+No authority has yet ruled on this point for Discord specifically, so present it as your situation and Discord's response, not as a breach that's already been found.
+
+**Only say you can't build a CSV if it's true.** If you can, with this guide's help or someone you trust, a CSV is still the route Discord currently processes, so it's usually quicker. If a friend helps, they only need your data package, never your password or token, and the package contains your private messages, so choose someone you trust with them.
 
 **A note on support attachments:** in 2025 a breach at a third-party customer support provider used by Discord exposed data from support tickets. A CSV of IDs reveals little on its own, but don't attach anything you don't need to, especially ID documents.
 
@@ -636,6 +693,7 @@ Kind regards,
 - [ ] You've filled in **why you object** in your own words (see below), or removed the objection paragraph if you don't want to object
 - [ ] The CSV is **attached as a file**, not sent as a link (if it's too big, see [How big is too big?](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/03-build-the-csv.md#what-to-include))
 - [ ] The numbers in the email match the CSV you're attaching (the `check` command gives you both)
+- [ ] You've left any spaces you decided to leave, and haven't posted in spaces you want erased since your package was made ([Timing](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/03-build-the-csv.md#what-to-include))
 - [ ] You've saved a copy of the email, the exact CSV you sent, and its hash (`sha256sum messages_to_delete.csv`). You'll need the CSV to check the result
 - [ ] You've written down today's date. **The one-month deadline starts when Discord receives your request.**
 
@@ -1034,7 +1092,13 @@ Each complaint is a data point. A regulator that receives one complaint can trea
 # 8. FAQ
 
 **Can't I just use a script to delete my messages myself?**
-Tools that automate your account (often called self-bots) exist, but Discord's terms don't allow automating user accounts, and Discord can terminate accounts for it. [Undiscord](https://github.com/victornpb/undiscord)'s own README warns that using it could get your account terminated. The GDPR route puts the work on Discord, which is where the law puts it.
+Tools that automate your account (often called self-bots) exist, but Discord doesn't allow them. Its help article on [automated user accounts](https://support.discord.com/hc/articles/115002192352) says automating a normal user account "is forbidden, and can result in an account termination if found". [Undiscord](https://github.com/victornpb/undiscord)'s own README warns that using it could get your account terminated. The GDPR route puts the work on Discord, which is where the law puts it.
+
+**What if the script adds delays so it looks like a person?**
+A delay might make it less likely to be noticed, but it doesn't make it allowed: the rule is about automating your account at all, not about speed. Three more things to weigh:
+- **A ban makes things worse.** Your messages stay where they are, and you lose the ability to delete anything yourself.
+- **Scripts can't reach spaces you've left.** A script acting as your account can only do what you can do in the app, so it can't touch servers or group chats you've already left, which is often where most of your old messages are. Only a request reaches those.
+- **The request route has no ban risk.** Exercising your legal rights isn't against Discord's rules.
 
 **Will an erasure request delete my account?**
 It shouldn't. A request under Article 17 covers what you ask for and nothing more, so ask for your messages, not "all your personal data", and say plainly that you want to keep your account. The templates in this guide include that line. It matters because at least one user has reported an agent deleting their whole account partway through a message request without being asked, which also left them unable to follow up. If it happens to you, reply in the same thread straight away, point to the line in your request, and include it in any complaint.
@@ -1042,7 +1106,7 @@ It shouldn't. A request under Article 17 covers what you ask for and nothing mor
 **Isn't erasure all or nothing?**
 No. Article 17(1) gives you the right to erasure of "personal data concerning him or her" where one of its grounds applies. Nothing in it says you must ask for everything, or close your account. Each ground works item by item: whether particular messages are "no longer necessary" (17(1)(a)), or whether your objection, made "on grounds relating to [your] particular situation", outweighs Discord's reasons for keeping particular messages (Article 21(1) and 17(1)(c)). Recital 69 describes the objection right as covering "any personal data relating to his or her particular situation".
 
-Regulators handle erasure this way in practice. An EDPB-commissioned digest of real decisions ([page 10](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md#decisions-and-guidance-worth-knowing)) describes a request to remove over 100 web links that was granted for twelve of them. It says that where some data may be kept, everything not needed must still be deleted, and it lists as failings a company that erased only part of what it should have and one that just marked data as unusable. The best-known erasure case, *Google Spain* ([C-131/12](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0131), 2014), was about removing particular search results, not everything about the person. That was a search engine, under the GDPR's predecessor, but the principle is the same. Discord itself erases subsets: its CSV process deletes the messages you list in spaces you've left, without touching your account.
+Regulators handle erasure this way in practice. An EDPB-commissioned digest of real decisions ([page 10](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md#decisions-and-guidance-worth-knowing)) describes a request to remove over 100 web links that was granted for twelve of them. It says that where some data may be kept, everything not needed must still be deleted, and it lists as failings a company that erased only part of what it should have and one that just marked data as unusable. The best-known erasure case, *Google Spain* ([C-131/12](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0131), 2014), was about removing particular search results, not everything about the person. That was a search engine, under the GDPR's predecessor, but the principle is the same. Discord itself erases subsets: its CSV process deletes the messages you list in spaces you've left, without touching your account. Even guides written for companies say the same: one compliance provider tells businesses that the answer to an erasure request "is rarely 'delete everything' or 'delete nothing'. Usually it is: delete part and retain part with a valid reason," and that this must be communicated clearly ([GDPRWise](https://gdprwise.eu/en/kennisbank/rechten-en-verzoeken/right-to-erasure/), a compliance software company, not an authority).
 
 **No court has yet ruled on erasing selected messages on a chat platform.** You don't need such a ruling: the right comes from the wording of Article 17 itself, and regulators already apply erasure to specific items rather than all or nothing.
 
@@ -1060,7 +1124,7 @@ So only the name shown on each message changes. The subreddit's FAQ calls the me
 - **In a one-to-one DM, every message you didn't send is from the other person.** The placeholder doesn't hide who that is, from Discord or from the person you talked to.
 - **Discord keeps the original account,** according to that description. That alone doesn't prove Discord can still link each "Deleted User" message to it: only Discord knows what it kept. But it's for Discord to show that it can't (below). Pseudonymised data stays personal data for a company that still holds the information needed to re-identify it ([EDPS v SRB](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0413), C-413/23 P, 2025, paragraph 76). And data a company makes available to people who can identify the person is personal data for them, and indirectly for the company ([C-319/22](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0319), 2023, paragraph 49; *EDPS v SRB*, paragraph 84). Your DM partner knows who "Deleted User" is.
 - **What you wrote points to you.** The Court of Justice has said that personal opinions or views, "as an expression of a person's thinking, are necessarily closely linked to that person" (*EDPS v SRB*, paragraphs 58–59). Small details add up too: what you wrote about, who you talked to, when, and what you've written elsewhere. Researchers showed this in 2008, when they identified people in Netflix's "anonymised" movie ratings by matching a handful of ratings and dates against public reviews on IMDb ([Narayanan and Shmatikov](https://arxiv.org/abs/cs/0610105), IEEE Symposium on Security and Privacy 2008). Writing style alone can identify an author too (WP216, below, page 31).
-- **It fails the regulators' own tests.** The EU regulators' 2014 opinion on anonymisation ([WP216](https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf)) asks whether a person can still be singled out, whether records about them can be linked, and whether anything about them can be inferred. It says "pseudonymisation is not a method of anonymisation" and rates it as failing all three. One shared placeholder doesn't stop anyone linking the messages in a DM: the conversation itself links them.
+- **It fails the regulators' own tests.** The EU regulators' 2014 opinion on anonymisation ([WP216](https://ec.europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/wp216_en.pdf)) asks whether a person can still be singled out, whether records about them can be linked, and whether anything about them can be inferred. It says "pseudonymisation is not a method of anonymisation" and rates it as failing all three. One shared placeholder doesn't stop anyone linking the messages in a DM: the conversation itself links them. The European Commission uses the same strict standard elsewhere: its standard contractual clauses define anonymising as making the data such that the person "is no longer identifiable by anyone", in a process that is "irreversible" ([Decision 2021/914](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021D0914), Annex, Clause 8.4, footnote 2).
 
 **It's for Discord to show, not for you to disprove.** A company must be able to *demonstrate* that it complies (Article 24(1); Article 5(2) for the principles, including keeping data in identifiable form no longer than necessary), including that its measures actually work (Recital 74). If Discord says relabelling counts as erasing, it has to show that nobody can restore the link without disproportionate effort. That's the standard the Austrian data protection authority applied in 2018. There, the company overwrote the customer's record, merged it so the history couldn't be rebuilt, removed the links in its logs, and proved it with screenshots ([DSB-D123.270/0009-DSB/2018](https://www.ris.bka.gv.at/Dokumente/Dsk/DSBT_20181205_DSB_D123_270_0009_DSB_2018_00/DSBT_20181205_DSB_D123_270_0009_DSB_2018_00.pdf), in German). The EDPB's February 2026 report on erasure also criticises relying on weak anonymisation instead of deleting.
 
@@ -1081,6 +1145,9 @@ Make each request about **your own data, for your own reasons**: you want your m
 
 **Does my data package include messages I deleted?**
 No. Discord's [data package article](https://support.discord.com/hc/en-us/articles/360004957991) says a message you delete is "no longer stored in Discord" and won't be in your package. But Discord's [retention article](https://support.discord.com/hc/en-us/articles/5431812448791) says some public posts may be kept for 180 days to two years after deletion. If Discord still holds any deleted messages, your package won't show them. To ask about them, use item 1(e) of the [general access request](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/11-templates.md#access-request-everything-discord-holds-about-you-general-dsar).
+
+**Can Discord actually be fined in the EU?**
+Yes. In 2022 France's regulator, the CNIL, fined Discord Inc. €800,000. The breaches included having no written data retention policy and not telling users clearly enough how long their data is kept (decision SAN-2022-020, also summarised by the [EDPB](https://www.edpb.europa.eu/news/national-news/2023/french-sa-fines-discord-eur-800000_en)). Discord Inc. is the US company, so being based outside the EU didn't stop the fine. Discord's privacy policy now names **Discord Netherlands BV**, in the Netherlands, as the data controller for users in the EEA. A complaint won't necessarily lead to a fine: authorities can also order a company to comply. But "Discord is American, so the GDPR can't touch it" isn't true.
 
 **Will Discord ban me for making a request?**
 Exercising your legal rights isn't against Discord's rules, and we know of no case where a request led to a ban.
@@ -1103,7 +1170,12 @@ Not in the way people fear. Erasure only ever covers your own messages, never an
 - **save your own evidence early:** screenshots with dates, and your own data package;
 - **contact the police** if it's a crime; they can ask Discord to preserve data.
 
+Discord's own way of keeping evidence for the police is targeted, not keep-everything: its 2026 [Transparency Report](https://discord.com/safety-transparency-reports) says it preserves information when law enforcement asks, for 90 days, extended by another 90 on request. A specific hold like that is different from keeping every message for ever.
+
 Today, an abuser doesn't need an erasure request anyway: deleting their account already hides their name from their messages.
+
+**Will erasure remove call logs and other system messages?**
+Probably not. Messages such as "started a call that lasted 2 hours" are stored as messages from you, each with its own message ID, but you can't delete them yourself: the menu has no delete option, even for calls you started. Discord has told at least one user that system messages "like call logs, are tied to core functionality and cannot be individually deleted" and "are not stored as typical user-generated content". So expect them to stay after an erasure request, including in group chats you've left. They still record when you called and for how long, which is personal data. If that matters to you, ask Discord in your request which legal basis it relies on to keep them, and for how long. "Tied to core functionality" isn't one of the exceptions in Article 17(3).
 
 **Does this cover other people's messages to me?**
 Mostly not. This guide's CSV process covers messages you sent. You can't ask for someone else's messages to be erased just because they were sent to you. But a message written by someone else can contain personal data about *you*, for example your name, address or photo. You can ask for that to be erased, subject to the same Article 17 conditions and the rights of the person who wrote it.
@@ -1758,6 +1830,7 @@ A regulator can only act on what it can see, so record it as you go:
 - **Every step you took:** data package request, waiting time, building the CSV, each email and reply, with dates
 - **Discord's refusal:** the exact words it used to decline bulk processing
 - **What Discord did process:** for example, the messages it removed in bulk from spaces you'd left. That shows a bulk process exists
+- **If you couldn't build a CSV at all,** for example because you only have a phone or it's beyond your technical skills: say so, list the steps the CSV would have needed, and quote Discord's reply if it still insisted on one or wouldn't look for the messages itself ([If you can't build a CSV](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/03-build-the-csv.md#if-you-cant-build-a-csv)). A process that only works with a computer, a large download and a script isn't one everyone can use
 
 Put the figures in your complaint under Article 12(2). Specific numbers are much harder to dismiss than "it's a lot of work".
 
@@ -1881,7 +1954,7 @@ That hasn't been tested, though. Discord hasn't said what "access" means, a bann
 - [ ] **If you're banned, decide: appeal or erasure** (see the box above)
 - [ ] **Make sure you can use the email address registered to the account.** That's your main proof that the account is yours
 - [ ] **Save Discord's emails about the account,** with their dates: the ban notice and any appeal emails, or deletion and inactivity notices
-- [ ] **Write down what identifies the account:** username, user ID if you know it, roughly when you created it, and any earlier ticket numbers
+- [ ] **Write down what identifies the account:** username, user ID if you know it, roughly when you created it, and any earlier ticket numbers. If you don't know your user ID, a friend can copy it: with **User Settings → Advanced → Developer Mode** on, they right-click your name or one of your old messages and choose **Copy User ID**
 - [ ] **Send the access request soon.** Banned and deleted accounts don't stay on Discord's systems for ever, and the request covers what Discord holds when it receives it. The EDPB's [access guidelines](https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202201_data_subject_rights_access_v2_en.pdf) are on your side here. Controllers must be ready to answer access requests "before the data will have to be deleted", and adapt to short retention periods so access doesn't become impossible (paragraph 38). And a controller "shall not deliberately escape the obligation to provide the requested personal data" by erasing or modifying it: it has to "give access first and delete the data afterwards" (paragraph 39 and Example 6). The template asks Discord to keep your data until it has answered
 
 ## Proving it's your account
@@ -1894,6 +1967,8 @@ That hasn't been tested, though. Discord hasn't said what "access" means, a bann
 3. **Give the account details:** username, user ID if you know it, roughly when you created it, and any earlier ticket numbers.
 4. **Other details only the owner would know,** if Discord asks for more: for example, the date and amount of a Nitro payment, the last four digits of the card used (never the full number), or accounts you connected, such as Steam.
 5. **Offer to confirm a code** that Discord sends to the registered email.
+
+**If you can no longer use the registered email,** for example because the provider has closed, say so, and rely on the other points above: Discord's emails you saved, the account details, and payment details if you ever bought anything. Discord "should not refuse to take additional information provided by the data subject" (Recital 57), so it should consider other reasonable proof rather than insisting on a code sent to an address you can't reach. It can still be strict where it has a real doubt: an account handed to the wrong person would be a security breach.
 
 **If Discord still insists on ID:**
 - Ask what its specific doubt is, and why the details above don't resolve it.
@@ -1973,7 +2048,7 @@ Kind regards,
 
 ## Step 2: Ask for your ordinary messages to be erased
 
-Once you have your data package, build the CSV as usual ([Build the CSV](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/03-build-the-csv.md)). If you're banned and know which channels your ban relates to, leave those channels out with the script's `--exclude` option. That makes it clear you're not asking for those to be erased. `--exclude` works on whole channels. To leave out only particular messages in a channel you otherwise want included, delete those rows from the CSV in a text editor before sending it, keeping the header line. Don't use a spreadsheet, which can change the IDs ([Build the CSV](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/03-build-the-csv.md#what-to-include)), and run `check` on the file afterwards.
+Once you have your data package, build the CSV as usual ([Build the CSV](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/03-build-the-csv.md)). If Discord doesn't send you a package, you don't have to wait for one: ask it to find your messages itself from your user ID, using the paragraph in [If you can't build a CSV](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/03-build-the-csv.md#if-you-cant-build-a-csv) in place of the sentence about the CSV. If you're banned and know which channels your ban relates to, leave those channels out with the script's `--exclude` option. That makes it clear you're not asking for those to be erased. `--exclude` works on whole channels. To leave out only particular messages in a channel you otherwise want included, delete those rows from the CSV in a text editor before sending it, keeping the header line. Don't use a spreadsheet, which can change the IDs ([Build the CSV](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/03-build-the-csv.md#what-to-include)), and run `check` on the file afterwards.
 
 ```
 Subject: Erasure request under Article 17 GDPR – [banned/deleted]
