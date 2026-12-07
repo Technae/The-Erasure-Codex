@@ -41,6 +41,8 @@ What's still uncertain is how authorities will treat conversations other people 
 
 ## What Discord actually does (as of 2026)
 
+**A note on words.** In this guide, a **DM** means a *one-to-one* direct message between two people. Discord calls conversations with more people **group DMs**; this guide also calls them group chats. The difference matters: you can leave a group chat, but you can't leave a one-to-one DM, so under Discord's current practice its messages stay.
+
 | What you ask for | What usually happens |
 |---|---|
 | "Please delete all my messages" with no CSV | A template: "We don't offer the ability to delete your messages in bulk right now", the Shift-click tip, and a suggestion to delete your account |
@@ -69,7 +71,7 @@ If your messages could be evidence in a police investigation, a court case, a wo
 Under Discord's current practice, leaving is what makes messages deletable. Leaving costs you:
 - **Servers:** you can rejoin a public server, but not an invite-only one without a new invite.
 - **Group chats:** once you leave, you can't get back in unless someone adds you. You lose the history.
-- **DMs:** you can't really leave a DM. Closing it only hides it, and you can still open it. In practice, DMs stay "accessible".
+- **One-to-one DMs:** you can't leave one. Closing it only hides it, and you can still open it. In practice, one-to-one DMs stay "accessible".
 
 Leaving isn't required to make a request, and you shouldn't have to do it. If you stay, you're asking Discord to apply the law rather than its rule, so expect a longer fight (Steps 5 and 7). Many people do both: leave what they don't need, and ask for everything.
 

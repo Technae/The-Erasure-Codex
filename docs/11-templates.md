@@ -420,6 +420,7 @@ A regulator can only act on what it can see, so record it as you go:
 - **Every step you took:** data package request, waiting time, building the CSV, each email and reply, with dates
 - **Discord's refusal:** the exact words it used to decline bulk processing
 - **What Discord did process:** for example, the messages it removed in bulk from spaces you'd left. That shows a bulk process exists
+- **If you couldn't build a CSV at all,** for example because you only have a phone or it's beyond your technical skills: say so, list the steps the CSV would have needed, and quote Discord's reply if it still insisted on one or wouldn't look for the messages itself ([If you can't build a CSV](03-build-the-csv.md#if-you-cant-build-a-csv)). A process that only works with a computer, a large download and a script isn't one everyone can use
 
 Put the figures in your complaint under Article 12(2). Specific numbers are much harder to dismiss than "it's a lot of work".
 

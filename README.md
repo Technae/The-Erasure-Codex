@@ -8,7 +8,17 @@ Discord has no button for bulk deleting your message history. If you live in the
 >
 > **Independent project. Not legal advice.** Discord is a trademark of Discord Inc. This guide isn't affiliated with or endorsed by Discord. This is written by users, from real requests and Discord's real replies. Where the law is uncertain, the guide says so. If your situation is unusual, ask a lawyer or a data protection organisation.
 
-> **Getting help from an AI assistant?** This guide is long and GDPR is complex, so an AI assistant can take you through just the parts that apply to you. Upload [CODEX-FULL.md](CODEX-FULL.md) to it: the whole guide in one file, with instructions for the assistant at the top. Download a fresh copy each time ([direct link](https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md)), because the guide is updated often; the version date is at the top. Then start with something like: *"Please read the attached Erasure Codex and follow its instructions for AI assistants. I want to delete my Discord messages."* Don't give it a link instead, or only part of the guide: in testing, an assistant without the full file wrote its own request template, then said it came from the guide. Check what it tells you against the pages here, and compare any template it gives you with the one on [page 4](docs/04-send-the-request.md) word for word before you send it. Don't upload your whole data package or private conversations to it, and never give it, or anyone, your Discord password or token.
+## Getting help from an AI assistant
+
+This guide is long and GDPR is complex, so an AI assistant can take you through just the parts that apply to you. For most people, that's the easiest way to use it.
+
+1. **Download [CODEX-FULL.md](CODEX-FULL.md)**: the whole guide in one file, with instructions for the assistant at the top. Get a fresh copy each time ([direct link](https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md)), because the guide is updated often. The version date is at the top.
+2. **Upload the file to your assistant.** Don't give it a link instead, or only part of the guide: in testing, an assistant without the full file wrote its own request template, then said it came from the guide.
+3. **Start with something like:** *"Please read the attached Erasure Codex and follow its instructions for AI assistants. I want to delete my Discord messages."*
+4. **Check its work.** Check what it tells you against the pages here, and compare any template it gives you with the one on [page 4](docs/04-send-the-request.md) word for word before you send it.
+
+> [!WARNING]
+> Don't upload your whole data package or private conversations to an AI assistant, and never give it, or anyone, your Discord password or token.
 
 ---
 
@@ -70,7 +80,7 @@ This guide builds on work by others. Thank you to:
 
 ## How this guide was made
 
-This guide comes from my own erasure requests to Discord between February and November 2026: the emails, Discord's replies, and the data packages I compared before and after. I wrote it with help from Claude (Anthropic's AI assistant) for legal research, structure, drafting and checking claims against sources. I also used ChatGPT for a second opinion on the legal content and to audit the helper script. Every legal point links to the law or to Discord's own published pages, and the helper script was tested against real data packages. It hasn't been reviewed by a lawyer: the reviews so far were done with AI tools, plus my own testing against real requests. I maintain this guide and I'm responsible for what's in it. If you find something wrong, please [open an issue](https://github.com/Technae/The-Erasure-Codex/issues) so I can fix it.
+This guide comes from my own erasure requests to Discord between February and November 2026: the emails, Discord's replies, and the data packages I compared before and after. I wrote it with help from Claude (Anthropic's AI assistant) for legal research, structure, drafting and checking claims against sources. I also used ChatGPT for a second opinion on the legal content and to audit the helper script. Every legal point links to the law or to Discord's own published pages, and the helper script was tested against real data packages. This guide isn't legal advice, and no lawyer has reviewed it as a whole: the reviews so far were done with AI tools, plus my own testing against real requests. I maintain this guide and I'm responsible for what's in it. If you find something wrong, please [open an issue](https://github.com/Technae/The-Erasure-Codex/issues) so I can fix it.
 
 ## Licence
 

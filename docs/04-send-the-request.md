@@ -154,6 +154,7 @@ Kind regards,
 - [ ] You've filled in **why you object** in your own words (see below), or removed the objection paragraph if you don't want to object
 - [ ] The CSV is **attached as a file**, not sent as a link (if it's too big, see [How big is too big?](03-build-the-csv.md#what-to-include))
 - [ ] The numbers in the email match the CSV you're attaching (the `check` command gives you both)
+- [ ] You've left any spaces you decided to leave, and haven't posted in spaces you want erased since your package was made ([Timing](03-build-the-csv.md#what-to-include))
 - [ ] You've saved a copy of the email, the exact CSV you sent, and its hash (`sha256sum messages_to_delete.csv`). You'll need the CSV to check the result
 - [ ] You've written down today's date. **The one-month deadline starts when Discord receives your request.**
 

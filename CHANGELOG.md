@@ -8,6 +8,25 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
+## 7 December 2026 (v1.1.7)
+
+### Added
+- **Page 3: "If you can't build a CSV".** If you genuinely can't, say so and ask Discord to find your messages itself from your user ID. The section lists common reasons (only a phone or tablet, beyond your technical skills, a disability, no package, a device that can't cope), gives a request paragraph, says what to do if Discord insists, and explains why it's a complaint point under Article 12(2) on its own that doesn't depend on the main argument. Page 11 ("Your effort is evidence"), page 12 and the AI instructions point to it. *Why:* the CSV route needs a computer, a large download and a script, which is beyond many users, and the GDPR doesn't make technical skill a condition of your rights.
+- **Page 3: timing.** Leave the spaces you've decided to leave, then request your package, then send the CSV soon after it arrives: messages posted after the package was made aren't in it. Also in the page 4 checklist.
+- **Page 2: group chats you've left show as "Unknown channel"** in the package, with no name or members, because Discord only includes those for group chats you're in. It doesn't tell you whether anyone else is still there.
+- **FAQ: scripts with delays.** Discord's help article on automated user accounts says automating a normal account "is forbidden, and can result in an account termination if found"; a delay doesn't change that, and scripts can't reach spaces you've left. The existing script answer now quotes the article.
+- **FAQ: call logs and other system messages.** Discord says they can't be individually deleted; expect them to stay, and ask for the legal basis if it matters to you.
+- **FAQ: "Can Discord actually be fined in the EU?"** The CNIL fined Discord Inc. €800,000 in 2022; Discord Netherlands BV is the controller for EEA users.
+- **FAQ, evidence:** Discord's own preservation for law enforcement is targeted (90 days, extendable by 90 on request), per its 2026 Transparency Report.
+- **FAQ, "Deleted User":** the Commission's standard contractual clauses define anonymisation as "no longer identifiable by anyone" and "irreversible".
+- **FAQ, all or nothing:** a compliance provider's guide for businesses says the answer to an erasure request is rarely all or nothing. Labelled as a company, not an authority.
+- **Page 12:** how a friend can copy your user ID if you don't know it; what to do if you can no longer use the registered email (other proof, including payment details, and Recital 57); asking Discord to find your messages from your user ID if no package arrives.
+
+### Changed
+- **README: "Getting help from an AI assistant" is now its own section**, with numbered steps and the privacy warning in a warning box. *Why:* it was a greyed-out quote, easy to skip, and for most readers an assistant is the practical way through the guide. The wording and caveats are unchanged.
+- **README: disclaimer** now reads "This guide isn't legal advice, and no lawyer has reviewed it as a whole." *Why:* more precise than "hasn't been reviewed by a lawyer".
+- **Page 1: "DM" defined once** as a one-to-one direct message, with Discord's term "group DMs" for conversations with more people. The AI instructions keep the distinction. *Why:* the access rule treats the two differently.
+
 ## 6 December 2026 (v1.1.6)
 
 ### Fixed: follow-ups for partial requests, and spreadsheets

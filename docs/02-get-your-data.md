@@ -37,6 +37,8 @@ Inside `Messages/`, each channel has its own folder (named like `c12345678901234
 - `channel.json`: the channel ID and type (DM, group DM or server channel), and for server channels, the server
 - `messages.json` (or `messages.csv` in older packages): your messages, each with an **ID**, a timestamp, the contents and any attachment links
 
+**Group chats you've left look different.** In the packages we've checked, a group chat you're still in has its name and member list in `channel.json`, while one you've left has only its ID and type, and the index calls it "Unknown channel". That happens simply because you're no longer in it: Discord only includes the name and members for group chats you're in. It doesn't tell you whether anyone else is still in that group, or whether it's empty.
+
 Folder names and formats have changed over the years. The helper script handles both the JSON and the older CSV layout.
 
 ## Keep it as evidence
