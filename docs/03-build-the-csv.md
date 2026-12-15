@@ -10,7 +10,15 @@ channel_id,message_id
 111111111111111111,100000000000000001
 ```
 
-You don't need to write it by hand. Use the helper script, or one of the alternatives below.
+**What's a CSV?** A plain text file of "comma-separated values". Discord's has two columns, the channel ID on the left and the message ID on the right, with a comma between them, one message per line, under the header `channel_id,message_id`. You can open it in any text editor. Discord's replies sometimes link an empty Google Sheets template with the same two headers. It doesn't fill anything in, so you still need the IDs from your data package.
+
+![A CSV file of message IDs opened in a text editor](images/csv-example-text-editor.png)
+
+*An example with made-up IDs, opened in a text editor. Your own file will hold your real IDs. Avoid editing it in a spreadsheet: see "Leaving some messages out" below.*
+
+You don't need to write it by hand. Use the helper script, or one of the alternatives below. All of them need a computer: you download your data package, install Python if you don't have it, and run a script.
+
+> **Can't do that?** If you only have a phone, or downloading the package, installing Python or running a script is beyond you, you can still make a request without a CSV and ask Discord to find your messages itself. Go straight to [If you can't build a CSV](#if-you-cant-build-a-csv).
 
 ## Option A: the helper script (recommended)
 

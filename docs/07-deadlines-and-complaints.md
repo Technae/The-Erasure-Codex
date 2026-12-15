@@ -30,6 +30,8 @@ However frustrating the replies get, aim your complaint at Discord as a company,
 
 ## Complaining in the EU / EEA
 
+> **A refusal, or no answer at all, isn't the end.** It's the point where you can complain to your data protection authority, and Discord's replies become your evidence. Complaining is free, and it's the main way to have a refusal reviewed without going to court. Regulators have acted on Discord before: France's CNIL fined it €800,000 in 2022, and during that procedure Discord adopted a written data retention policy it hadn't had before (CNIL decision SAN-2022-020, paragraphs 31 and 35).
+
 You can complain to the data protection authority **in the country where you live** (or where you work, or where the infringement took place), even though Discord's EU company is in the Netherlands. In a cross-border case, the authorities involved coordinate under the GDPR's cooperation procedure, and the one you complain to isn't necessarily the one that leads. You don't need to work out which one leads yourself.
 
 - **Find your authority:** the [European Data Protection Board's list of members](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en) has the website for each country. Most have an online complaint form in your language.

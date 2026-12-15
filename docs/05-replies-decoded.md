@@ -24,7 +24,11 @@ Since 19 June 2026, UK Article 12(4) requires the company to mention both of tho
 
 **What it means:** this is the standard first response. It's not accurate as a full answer: Discord's privacy team *does* process bulk deletions from a CSV, and the line at the end is pointing at that process. The reply cites no exception under Article 17(3) and doesn't mention your right to complain.
 
-"We don't offer" also describes a choice, not a technical limit. Discord's own tools already delete messages in bulk: banning someone from a server can delete up to the last seven days of their messages there ([Discord's developer documentation](https://discord.com/developers/docs/resources/guild#create-guild-ban)), and Discord's engineering blog describes working with its Safety team to find servers that existed only to spam messages and delete them ([How Discord Indexes Trillions of Messages](https://discord.com/blog/how-discord-indexes-trillions-of-messages), 2025). The limits on deleting old messages are a choice too. In January 2017, Discord limited bots' bulk delete to messages less than two weeks old, citing database performance, and said a way to clear a whole channel's messages was planned. In March 2018 it said it had no plans, and the promise was removed from its developer documentation ([discord-api-docs issue #208](https://github.com/discord/discord-api-docs/issues/208)). That's about bots clearing channels, not your own erasure rights, but it's why server bots can't clear old messages either, and the reason Discord gave was technical, not other users' interests. None of this decides your request, which stands under Article 17 either way, but it's worth knowing if a reply suggests bulk deletion isn't possible.
+"We don't offer" also describes a choice, not a technical limit. Discord's own tools already delete messages in bulk: banning someone from a server can delete up to the last seven days of their messages there ([Discord's developer documentation](https://discord.com/developers/docs/resources/guild#create-guild-ban)), and Discord's engineering blog describes working with its Safety team to find servers that existed only to spam messages and delete them ([How Discord Indexes Trillions of Messages](https://discord.com/blog/how-discord-indexes-trillions-of-messages), 2025). The limits on deleting old messages are a choice too. In January 2017, Discord limited bots' bulk delete to messages less than two weeks old, citing database performance, and said a way to clear a whole channel's messages was planned. In March 2018 it said it had no plans, and the promise was removed from its developer documentation ([discord-api-docs issue #208](https://github.com/discord/discord-api-docs/issues/208)). That's about bots clearing channels, not your own erasure rights, but it's why server bots can't clear old messages either, and the reason Discord gave was technical, not other users' interests. Discord's own Terms of Service also reserve the right to "permanently delete your content for any reason", including where it "negatively impacts the experience or interests of other Discord users" ([Terms of Service](https://discord.com/terms), effective 15 December 2026). And when Discord shows your messages on the web, its help page says turning the setting off "is not a bulk "remove my history" action" ([Discoverable Content on the Web](https://support.discord.com/hc/en-us/articles/44302319454359)): Discord's own description of the missing feature.
+
+Other services show it can be done. Telegram, which also keeps messages on its servers, lets you delete a whole one-to-one chat history "on both ends", or all the messages from a range of dates, at any time ([Telegram FAQ](https://telegram.org/faq#q-can-i-delete-my-messages), checked December 2026). Slack lets workspace owners set how long messages and files are kept, after which they're deleted automatically ([Slack Help Center](https://slack.com/help/articles/203457187-Customize-data-retention-in-Slack)). The EDPB says platforms should use "automation as well as other functionalities" to make rights easy to exercise ([Guidelines 03/2022](10-legal-reference.md#decisions-and-guidance-worth-knowing), paragraph 142).
+
+None of this decides your request, which stands under Article 17 either way, but it's worth knowing if a reply suggests bulk deletion isn't possible.
 
 **Reply:**
 
@@ -155,6 +159,25 @@ Article 12(3) runs from that date.
 A follow-up ticket doesn't start a new deadline either: the deadline still runs from your original request.
 
 ---
+
+## If a reply looks automated
+
+Many replies look like templates, and some people suspect a bot sent them. You can't usually tell, and you don't need to prove it. If you think a decision about your request may have been made by automated means, you can add this to your reply. It's optional, and it isn't an accusation: it only asks for a person to look at your request if no one has.
+
+```
+If this reply was produced or decided by automated means, please have
+a person review my request (Article 22(3) GDPR, and the route in your
+article "Information About Local Privacy Laws" to challenge or appeal
+automated decisions). Either way, please give me your reasons and tell
+me that I can complain to a supervisory authority and seek a judicial
+remedy, as Article 12(4) requires.
+```
+
+**UK users:** write *"(Articles 22A to 22D UK GDPR, and the route in your article …)"* instead, and use the UK wording for Article 12(4) above.
+
+**Why this line works:** Discord's [Information About Local Privacy Laws](https://discord.com/terms/local-laws) page (last updated 23 November 2026) says: "To the extent we may conduct any automated decision making in some contexts, you can contact us to challenge or appeal the decision." The GDPR's own right to human intervention (Article 22(3)) applies only to decisions based *solely* on automated processing with legal or similarly significant effects, and whether refusing a rights request counts as one hasn't been tested. In the UK, the ICO's final guidance (9 December 2026) says that "merely checking that the system operated as intended does not, on its own, count as human intervention" ([ICO](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/automated-decision-making/)).
+
+**The stronger point doesn't depend on any of that.** Whoever or whatever wrote the reply, a refusal must give reasons and tell you that you can complain (Article 12(4)). Keep that in every reply, and don't claim in a complaint that a reply was automated unless you know it was.
 
 ## Nothing at all
 

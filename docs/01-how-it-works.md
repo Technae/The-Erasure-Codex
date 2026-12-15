@@ -33,7 +33,7 @@ What's still uncertain is how authorities will treat conversations other people 
 
 **The delete-button argument.** Discord's stated reason for keeping your messages is that other users rely on them, and that removing them would leave conversations "missing important context". But Discord already lets you delete any of those same messages yourself, one at a time, and that disrupts the conversation in exactly the same way. Discord's own CSV process also removes messages in bulk from servers you've left, where other members can still read the conversation. So conversation context can't explain why Discord refuses to process the messages you can still open. This doesn't prove Discord must build a bulk-delete tool. It does show that its justification is inconsistent, and that a refusal needs a better legal explanation than the one it gives.
 
-**Discord's own wording.** Discord's [Information About Local Privacy Laws](https://discord.com/terms/local-laws) page (last updated 29 August 2025) says your rights "may be limited by law", for example where fulfilling a request "would adversely affect other individuals". That's a general statement, not an exception in itself. For erasure, a limit has to rest on something specific: an Article 17(3) exception, the Article 21 test, or a national law restriction (below). If Discord relies on it, ask which.
+**Discord's own wording.** Discord's [Information About Local Privacy Laws](https://discord.com/terms/local-laws) page (last updated 23 November 2026) says your rights "may be limited by law", for example where fulfilling a request "would adversely affect other individuals". That's a general statement, not an exception in itself. For erasure, a limit has to rest on something specific: an Article 17(3) exception, the Article 21 test, or a national law restriction (below). If Discord relies on it, ask which.
 
 **National rules.** The GDPR applies across the EU and EEA, but countries can add limited restrictions, for example to protect freedom of expression (Articles 23 and 85). This guide doesn't cover them country by country. If one might apply to you, your data protection authority can tell you.
 
@@ -91,6 +91,7 @@ Erasure can't be undone. Keep your data package somewhere safe: it may be the on
 
 - Access to the **email address registered to your account**. Requests from other addresses get bounced or ignored.
 - About an hour, spread over a few weeks, to request your data package, wait for it, build the CSV and send the request.
+- **A computer, to build the CSV:** you'll download your data package and run a small script. If you only have a phone, or that's beyond you, you can still make a request without a CSV ([If you can't build a CSV](03-build-the-csv.md#if-you-cant-build-a-csv)). Don't let the CSV stop you from asking.
 - Patience. Expect templates, and expect to reply more than once.
 
 [← Contents](../README.md) · [Next: Get your data package →](02-get-your-data.md)

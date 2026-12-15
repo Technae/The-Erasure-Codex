@@ -7,6 +7,8 @@ Discord has no button for bulk deleting your message history. If you live in the
 > **Last reviewed: December 2026.** Discord's handling changes, so check the [discussion](https://github.com/victornpb/undiscord/discussions/429) and recent experience reports for anything newer.
 >
 > **Independent project. Not legal advice.** Discord is a trademark of Discord Inc. This guide isn't affiliated with or endorsed by Discord. This is written by users, from real requests and Discord's real replies. Where the law is uncertain, the guide says so. If your situation is unusual, ask a lawyer or a data protection organisation.
+>
+> **Free and non-commercial.** No ads, donations, sponsors or paid parts, now or later. The hope is that this guide becomes unnecessary: if Discord gives users a proper way to erase their messages, it will have done its job.
 
 ## Getting help from an AI assistant
 
@@ -16,6 +18,8 @@ This guide is long and GDPR is complex, so an AI assistant can take you through 
 2. **Upload the file to your assistant.** Don't give it a link instead, or only part of the guide: in testing, an assistant without the full file wrote its own request template, then said it came from the guide.
 3. **Start with something like:** *"Please read the attached Erasure Codex and follow its instructions for AI assistants. I want to delete my Discord messages."*
 4. **Check its work.** Check what it tells you against the pages here, and compare any template it gives you with the one on [page 4](docs/04-send-the-request.md) word for word before you send it.
+
+**Not in English?** The guide is only in English, but you can ask the assistant to take you through it in your own language. Short notes in Dutch, German, French, Italian, Spanish, Polish, Portuguese and Romanian are on the [languages page](docs/languages.md).
 
 > [!WARNING]
 > Don't upload your whole data package or private conversations to an AI assistant, and never give it, or anyone, your Discord password or token.
@@ -29,7 +33,7 @@ This guide is long and GDPR is complex, so an AI assistant can take you through 
 3. **Email privacy@discord.com from your account's email address**, citing Article 17, with the CSV attached. ([Step 4](docs/04-send-the-request.md))
 4. **Expect a template first.** Discord's first reply usually says bulk deletion isn't offered. It does have a CSV process, so keep going. ([Step 5](docs/05-replies-decoded.md))
 5. **Check the result** by comparing an old and a new data package. A confirmation email isn't proof. ([Step 6](docs/06-check-the-result.md))
-6. **Optionally escalate to Discord's Data Protection Officer, then complain to your data protection authority** if Discord refuses without adequate reasons or doesn't answer within the deadline. It's free. ([Step 7](docs/07-deadlines-and-complaints.md), [templates](docs/11-templates.md))
+6. **If Discord refuses without adequate reasons, or doesn't answer within the deadline, complain to your data protection authority.** A refusal or silence isn't the end of the road: it's the point where you can complain, and Discord's replies become your evidence. It's free, and you can find your authority in the [EDPB's list of members](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en). Writing to Discord's Data Protection Officer first is optional. ([Step 7](docs/07-deadlines-and-complaints.md), [templates](docs/11-templates.md))
 
 ## What to expect
 
@@ -63,6 +67,8 @@ If all this seems like a lot of work just to use a legal right, that's worth not
 | 12 | [Deleted or banned accounts](docs/12-banned-accounts.md) | Getting your data and erasing your ordinary messages when your account is deleted or banned |
 | 13 | [When Discord doesn't really answer](docs/13-no-real-answer.md) | Silence, templates, vague answers and refusals without reasons: what each means, and when to stop chasing and complain |
 
+Short notes for readers in other languages (Dutch, German, French, Italian, Spanish, Polish, Portuguese and Romanian) are on the [languages page](docs/languages.md).
+
 The helper script is in [`scripts/`](scripts/). It uses plain Python, reads your package without changing it, and doesn't connect to anything.
 
 ## Help keep this accurate
@@ -80,7 +86,7 @@ This guide builds on work by others. Thank you to:
 
 ## How this guide was made
 
-This guide comes from my own erasure requests to Discord between February and November 2026: the emails, Discord's replies, and the data packages I compared before and after. I wrote it with help from Claude (Anthropic's AI assistant) for legal research, structure, drafting and checking claims against sources. I also used ChatGPT for a second opinion on the legal content and to audit the helper script. Every legal point links to the law or to Discord's own published pages, and the helper script was tested against real data packages. This guide isn't legal advice, and no lawyer has reviewed it as a whole: the reviews so far were done with AI tools, plus my own testing against real requests. I maintain this guide and I'm responsible for what's in it. If you find something wrong, please [open an issue](https://github.com/Technae/The-Erasure-Codex/issues) so I can fix it.
+This guide comes from my own erasure requests to Discord between February and November 2026: the emails, Discord's replies, and the data packages I compared before and after. I wrote it with help from Claude (Anthropic's AI assistant) for legal research, structure, drafting and checking claims against sources. I also used ChatGPT for a second opinion on the legal content and to audit the helper script, and Gemini (Google's AI assistant) to help find specific legal documents and other sources online. Every legal point links to the law or to Discord's own published pages, and the helper script was tested against real data packages. This guide isn't legal advice, and no lawyer has reviewed it as a whole: the reviews so far were done with AI tools, plus my own testing against real requests. I maintain this guide and I'm responsible for what's in it. If you find something wrong, please [open an issue](https://github.com/Technae/The-Erasure-Codex/issues) so I can fix it.
 
 ## Licence
 

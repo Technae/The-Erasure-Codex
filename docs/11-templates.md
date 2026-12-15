@@ -269,6 +269,8 @@ Kind regards,
 [name or username]
 ```
 
+**Optional, if you think a reply was automated:** add the human-review line from [page 5](05-replies-decoded.md#if-a-reply-looks-automated) to any of these templates. It asks for a person to review your request without claiming that a bot answered it.
+
 ---
 
 ## Complaint template: EU / EEA data protection authority
@@ -297,6 +299,8 @@ Discord's replies exactly. For example:
 - [date]: reply: "We don't offer the ability to delete your messages in
   bulk right now"
 - [date]: CSV of [number] messages sent
+  [or, if you couldn't build one: request asking Discord to find the
+  messages from my account, because [your reason]]
 - [date]: confirmation that the IDs were "submitted for deletion",
   excluding spaces I can still access
 - [date]: data package shows [number] messages still present
@@ -325,6 +329,15 @@ Discord's replies exactly. For example:
   [number] emails over [number] weeks, and I had to follow a community
   guide to find out how the process works. Deleting the remaining
   [number] messages by hand would take [estimate] hours."]
+- [Only if true: you couldn't build a CSV] Article 12(2): I told Discord
+  that I could not build a CSV file of message IDs, because [your
+  reason], and asked it to find the messages from my account itself.
+  Discord holds every message linked to my account and its user ID.
+  It [refused / insisted on a CSV / did not answer] ([date], attached).
+  Building the CSV requires requesting a data package, downloading a
+  file that can run to gigabytes, and running a script on a computer.
+  Making that the only way to exercise the right excludes users who
+  cannot do it.
 - [Only if true: Discord erased your messages from servers you'd left]
   Inconsistent justification: Discord says other users rely on these
   messages for context, but lets me delete each of them myself, and has
@@ -405,7 +418,7 @@ If that is not achievable, I ask the authority, or the lead supervisory
 authority, to consider whether these issues warrant an inquiry.
 ```
 
-You can't force an authority to open an inquiry, and how amicable resolution works varies between countries. (In Ireland, for example, a complaint resolved amicably is treated as withdrawn.) The EDPB-commissioned case digest on erasure notes that the Irish DPC uses amicable resolution widely, that starting it often prompts the company to comply, and that the author considers trying it first, where suitable, to be best practice for authorities. So expect it to be offered. Stating your position helps the authority understand that deleting your messages alone doesn't address your complaint. The authority still decides what to investigate and what to do.
+You can't force an authority to open an inquiry, and how amicable resolution works varies between countries. (In Ireland, for example, a complaint resolved amicably is treated as withdrawn.) The EDPB-commissioned case digest on erasure notes that the Irish DPC uses amicable resolution widely, that starting it often prompts the company to comply, and that the author considers trying it first, where suitable, to be best practice for authorities. So expect it to be offered. The EDPB's own guidelines on amicable settlements say an authority can still investigate after a settlement, including one that covers only part of a complaint, and that authorities should tell the complainant this before a settlement is reached ([Guidelines 06/2022](10-legal-reference.md#decisions-and-guidance-worth-knowing), paragraph 15). Stating your position helps the authority understand that deleting your messages alone doesn't address your complaint. The authority still decides what to investigate and what to do.
 
 ---
 
