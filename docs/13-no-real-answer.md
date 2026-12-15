@@ -2,7 +2,7 @@
 
 [← Deleted or banned accounts](12-banned-accounts.md) · [Contents](../README.md)
 
-Many requests don't end with a clear yes or no. They end in silence, a template that talks about something else, or an answer you can't pin down. It's easy to read that as the end of the road. It isn't. Each of these falls short of what the GDPR requires of Discord, and each one can go in your complaint.
+Many requests don't end with a clear yes or no. They end in silence, a template that talks about something else, or an answer you can't pin down. It's easy to read that as the end of the road. It isn't. Each of these falls short of what the GDPR requires of Discord, and each one can go in your complaint. When chasing stops working, a complaint to your data protection authority is the main free way to have the refusal reviewed.
 
 This page helps you:
 
@@ -54,7 +54,7 @@ If a reply misses any of these, it's incomplete. An incomplete answer doesn't re
 
 **What it means:** a reply isn't automatically an answer. If it doesn't say what Discord did with your request, it doesn't meet Article 12(3). Not having a feature isn't a legal reason to refuse: your rights don't depend on Discord having a button for them. If the template does decline what you asked for, treat it as a refusal without adequate reasons ([4](#4-a-refusal-without-reasons)). That's usually the stronger complaint, and harder for Discord to dispute than "no answer at all".
 
-**What to do:** find the template on [page 5](05-replies-decoded.md) and use its reply. Keep it short, and restate what you asked for.
+**What to do:** find the template on [page 5](05-replies-decoded.md) and use its reply. Keep it short, and restate what you asked for. If you think the reply was automated, you can also ask for a person to review your request ([page 5](05-replies-decoded.md#if-a-reply-looks-automated)).
 
 ### 3. An answer you can't pin down
 

@@ -200,6 +200,7 @@ Article 9(2) you rely on.
 - **Make the request unmistakable.** Keep the article in the subject line and say what you're asking for in the first sentence, as the templates do. A request that reads like a support question or an appeal can be routed to the wrong queue. An automatic reply isn't an answer, and the deadline keeps running.
 - **Write in plain, calm language.** You don't need legal jargon beyond the article numbers, and threats don't help. A clear, polite request makes any later complaint much stronger.
 - **Don't send ID documents** unless Discord gives a real reason to doubt who you are. Sending from your registered email is normally enough.
+- **Know where you'd complain.** If Discord refuses without reasons or doesn't answer within a month, the next step is your data protection authority. Find yours in the [EDPB's list of members](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en) ([Step 7](07-deadlines-and-complaints.md)).
 - **One request, one thread.** If you want to add something later, reply in the same thread rather than starting a new ticket, so your deadline and history stay together.
 
 [← Build the CSV](03-build-the-csv.md) · [Contents](../README.md) · [Next: Discord's replies, decoded →](05-replies-decoded.md)

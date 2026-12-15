@@ -8,6 +8,29 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
+## 15 December 2026 (v1.1.8)
+
+### Added
+- **Page 7 and the README: a refusal or silence isn't the end.** Both now say plainly that complaining to your data protection authority is the next step after a refusal or no answer, that it's free and the main way to have a refusal reviewed without going to court, and that Discord's replies are your evidence. Page 7 notes that the CNIL fined Discord in 2022 and that Discord adopted a written retention policy during that procedure. Page 4's tips and the README link the EDPB's list of authorities. *Why:* many people treat Discord's refusal or silence as the last step.
+- **Page 5: "If a reply looks automated".** An optional line asking for a person to review your request if it was decided by automated means (Article 22(3); UK Articles 22A to 22D), citing Discord's own "Information About Local Privacy Laws" page, which since 23 November 2026 offers a way to "challenge or appeal" automated decisions. It's worded as a request, not an accusation, and keeps the Article 12(4) point, which applies whoever wrote the reply. Linked from page 11 and page 13. *Why:* it covers the case where a reply was automated without the reader having to prove it.
+- **Languages page.** Short notes in Dutch, German, French, Italian, Spanish, Polish, Portuguese and Romanian, linked from the README. The AI instructions now ask assistants to answer in the reader's language. The guide itself stays in English. *Why:* most EU readers don't have English as their first language, and a short page avoids translating the legal detail.
+- **Page 3: "What's a CSV?"** A plain explanation of the file, with an example image (made-up IDs) in a text editor, and a note that Discord's own template is empty. *Why:* many readers have never used the format.
+- **Page 5: "bulk deletion is a choice"** now adds Discord's Terms of Service (it may "permanently delete your content for any reason"), its own phrase that turning off the web setting "is not a bulk "remove my history" action", and examples from Telegram (delete a one-to-one chat "on both ends", or a date range) and Slack (automatic deletion by retention setting), plus EDPB Guidelines 03/2022 paragraph 142.
+- **FAQ: Discord's web features** are now described as two: Channel Summaries (since 16 November 2026, no dedicated opt-out) and Channel Messages (from mid-December 2026, off by default in the EU, EEA and UK). Both settings only work going forward.
+- **FAQ: "Isn't erasure all or nothing?"** notes that the Dutch authority's own sample erasure letter asks you to name the data to erase. **"Deleted User"** adds the EDPB's description of erasure (Guidelines 03/2022, paragraphs 160 and 163). **Logging bots** quotes Discord's own guidance for moderators.
+- **Legal reference:** EDPB Guidelines 03/2022 paragraph numbers (81, 84, 131, 142, 146, 160); EDPB Guidelines 06/2022 on amicable settlements (paragraphs 14, 15, 24, also cited in the amicable-resolution note on page 11); the Dutch government's answer to parliamentary questions (3 June 2026) that GDPR rights should be usable regardless of legal knowledge and means.
+- **Page 12:** Discord's statements about machine-learning moderation and its DSA report; for UK readers, the ICO's final guidance on automated decisions (9 December 2026), including that restrictions on "visibility, access or participation" may be significant.
+
+### Changed
+- **UK automated decisions (pages 10 and 12):** the ICO's final guidance was published on 9 December 2026; the guide now links it instead of saying it's due.
+- **Page 12, lost registered email:** split by request type. For erasure, other good proof should be enough; for a copy of your data, expect Discord to be more careful, because sending data to the wrong person would be a breach.
+- **Dates of Discord's documents:** the Terms of Service and privacy policy cited are the versions effective 15 December 2026; the "Information About Local Privacy Laws" page was last updated 23 November 2026. The quoted wording was checked against them and hasn't changed.
+- **Credits:** Gemini is credited for help finding legal documents and other sources.
+- **AI instructions, first questions:** "Are you comfortable running a small script?" becomes "Can you build the CSV yourself?". The assistant first tells the person that a CSV isn't the only way, then asks about each step (a computer, downloading the package, installing Python, running a script), and uses the page 3 route if any step is beyond them. If Discord then refuses, it helps them reply once and complain. *Why:* people who can't build a CSV were likely to give up before asking.
+- **Pages 1 and 3:** say up front that building the CSV needs a computer, and that you can make a request without one. *Why:* the same reason, for people reading the guide themselves.
+- **README:** says the guide is free and non-commercial, and that the aim is for it to become unnecessary once Discord offers a proper way to erase messages.
+- **Complaint template (page 11):** a new **[Only if true]** point for when you couldn't build a CSV, asked Discord to find the messages itself, and it refused, insisted or didn't answer; and a matching line in the timeline.
+
 ## 7 December 2026 (v1.1.7)
 
 ### Added
