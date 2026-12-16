@@ -8,6 +8,20 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
+## 16 December 2026 (v1.1.9)
+
+### Added
+- **Page 14: "Which right do I use?"** A table matching what you want (erasure, access, a copy to take elsewhere, correction, objection, withdrawing consent, challenging an automated decision, finding out who your erased data was passed to, a question for the Data Protection Officer) to the GDPR right that covers it and the option on Discord's support form, as it appeared on 15 December 2026. *Why:* Discord's form doesn't list every right, and its only access option leads to a data package, so naming the right makes a request harder to misread.
+- **Page 15: "Assessing a company's GDPR compliance".** Part 1 is a checklist for assessing any company from the outside, with worked assessments of common issues such as "anonymised" data that is really pseudonymised. Part 2 applies it to Discord as of 16 December 2026: each result with its evidence and date. *Why:* to set out what can be shown from public evidence, and what only a regulator can decide. The results are documented findings, not a regulator's decision.
+- **Page 7: "Optional: appeal a refusal".** Discord's "Information About Local Privacy Laws" page says you may be able to appeal a refusal by replying to the same ticket or writing to privacy@discord.com. The section explains that this is optional, doesn't extend the deadline, and can run alongside a complaint.
+- **FAQ, "Isn't 'Deleted User' anonymous?", and the legal reference:** the EDPB's draft guidelines on pseudonymisation (01/2025) and anonymisation (02/2026), both versions for public consultation. They say pseudonymised data only becomes anonymous if the conditions for anonymity are met, even after the re-identification information is erased; that the people who could identify someone include their friends and contacts; that companies shouldn't call data "anonymous" if people are still identifiable; and that if you can show which pseudonym your data is stored under, your rights apply. The FAQ now also quotes Discord's own account deletion article ("Your account will be anonymized across all servers and messages").
+- **AI instructions:** routes to pages 14 and 15, and a rule to present the Discord assessment as dated findings, not as a regulator's decision or a claim that Discord broke the law.
+
+### Changed
+- **Languages page:** notes in Danish, Finnish, Irish, Norwegian and Swedish added, and authorities named where one country dominates a language. Each note says whether a native speaker has checked it: Danish, Dutch, Finnish, French, German, Irish, Polish, Portuguese, Spanish and Swedish have been checked; Italian, Norwegian and Romanian not yet. Corrections are welcome through the issue tracker. In each note, the words for "the authority in your country" now link to the EDPB's list of authorities in that language (English for Norwegian, which the EDPB site doesn't offer).
+- **Links to the EDPB's list of members** (README, pages 4, 7 and 11, languages page) now use the page's current address.
+- **Page 10, Article 12(3):** now says plainly that within one month the company must do one of three things (say what it has done, refuse with reasons and complaint information, or extend the deadline by up to two months, telling you why), and that this is Discord's deadline. **Article 12(4):** "As of 15 December 2026, none of Discord's support templates collected for this guide mention your right to complain or go to court."
+
 ## 15 December 2026 (v1.1.8)
 
 ### Added

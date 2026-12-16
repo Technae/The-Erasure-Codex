@@ -275,7 +275,7 @@ Kind regards,
 
 ## Complaint template: EU / EEA data protection authority
 
-Most authorities have an online form. Paste the text below into its main box, adjusting it to your case, and attach your evidence. Points marked **[Only if true: …]** apply only if that happened to you: delete them otherwise, and delete the labels. Find your authority in the [EDPB's list of members](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en). You can write in your own language: if the case is cross-border, the authority coordinates with the others.
+Most authorities have an online form. Paste the text below into its main box, adjusting it to your case, and attach your evidence. Points marked **[Only if true: …]** apply only if that happened to you: delete them otherwise, and delete the labels. Find your authority in the [EDPB's list of members](https://www.edpb.europa.eu/about-edpb/our-members_en). You can write in your own language: if the case is cross-border, the authority coordinates with the others.
 
 ```
 Complaint under Article 77 GDPR

@@ -26,6 +26,12 @@ Keep a simple log:
 
 Writing to Discord's Data Protection Officer (`dpo@discord.com`) is optional, not a required step before you complain. It doesn't restart or extend the deadline on your original request: that still runs from when Discord received it. Only a genuinely new request (for example, an access request you hadn't made before) has its own one-month period. So far, mail to the DPO has only drawn support templates, but even silence is useful: an unanswered message to the person responsible for data protection adds to the evidence that Discord missed its deadline under Article 12(3). [Templates](11-templates.md) has ready-to-use DPO emails.
 
+## Optional: appeal a refusal
+
+Discord's help article [Information About Local Privacy Laws](https://discord.com/terms/local-laws) says that, depending on where you live, you "may have the right to appeal our decision to deny your request", and that you can do it by replying to the same ticket or writing to `privacy@discord.com`. As of 16 December 2026, none of the refusals collected for this guide mention this.
+
+Like writing to the DPO, it's optional. In the EU/EEA you don't have to appeal before you complain, an appeal doesn't extend Discord's deadline, and you can appeal and complain at the same time. If you appeal, keep it short: say you're appealing the refusal of your request under Article 17 (or whichever right you used), repeat what you asked for, and ask for the legal ground if the refusal didn't give one. Whatever Discord answers, or doesn't, add it to your complaint. In the UK, the section 164A complaint described [below](#complaining-in-the-uk) covers the same ground.
+
 However frustrating the replies get, aim your complaint at Discord as a company, not at the individual staff who sent them. Name the company in your complaint, not the agent who signed a template; the regulator deals with Discord, not its employees.
 
 ## Complaining in the EU / EEA
@@ -34,7 +40,7 @@ However frustrating the replies get, aim your complaint at Discord as a company,
 
 You can complain to the data protection authority **in the country where you live** (or where you work, or where the infringement took place), even though Discord's EU company is in the Netherlands. In a cross-border case, the authorities involved coordinate under the GDPR's cooperation procedure, and the one you complain to isn't necessarily the one that leads. You don't need to work out which one leads yourself.
 
-- **Find your authority:** the [European Data Protection Board's list of members](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en) has the website for each country. Most have an online complaint form in your language.
+- **Find your authority:** the [European Data Protection Board's list of members](https://www.edpb.europa.eu/about-edpb/our-members_en) has the website for each country. Most have an online complaint form in your language.
 - **It's free,** and you don't need a lawyer.
 - **Not the EDPS.** The European Data Protection Supervisor only supervises the EU's own institutions and bodies, not companies. Complain to your national authority instead.
 - **Expect it to take months.** Cross-border cases are slow. Authorities often don't acknowledge follow-up emails, and that's normal.

@@ -19,7 +19,7 @@ This guide is long and GDPR is complex, so an AI assistant can take you through 
 3. **Start with something like:** *"Please read the attached Erasure Codex and follow its instructions for AI assistants. I want to delete my Discord messages."*
 4. **Check its work.** Check what it tells you against the pages here, and compare any template it gives you with the one on [page 4](docs/04-send-the-request.md) word for word before you send it.
 
-**Not in English?** The guide is only in English, but you can ask the assistant to take you through it in your own language. Short notes in Dutch, German, French, Italian, Spanish, Polish, Portuguese and Romanian are on the [languages page](docs/languages.md).
+**Not in English?** The guide is only in English, but you can ask the assistant to take you through it in your own language. Short notes in Danish, Dutch, Finnish, French, German, Irish, Italian, Norwegian, Polish, Portuguese, Romanian, Spanish and Swedish are on the [languages page](docs/languages.md).
 
 > [!WARNING]
 > Don't upload your whole data package or private conversations to an AI assistant, and never give it, or anyone, your Discord password or token.
@@ -33,7 +33,7 @@ This guide is long and GDPR is complex, so an AI assistant can take you through 
 3. **Email privacy@discord.com from your account's email address**, citing Article 17, with the CSV attached. ([Step 4](docs/04-send-the-request.md))
 4. **Expect a template first.** Discord's first reply usually says bulk deletion isn't offered. It does have a CSV process, so keep going. ([Step 5](docs/05-replies-decoded.md))
 5. **Check the result** by comparing an old and a new data package. A confirmation email isn't proof. ([Step 6](docs/06-check-the-result.md))
-6. **If Discord refuses without adequate reasons, or doesn't answer within the deadline, complain to your data protection authority.** A refusal or silence isn't the end of the road: it's the point where you can complain, and Discord's replies become your evidence. It's free, and you can find your authority in the [EDPB's list of members](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en). Writing to Discord's Data Protection Officer first is optional. ([Step 7](docs/07-deadlines-and-complaints.md), [templates](docs/11-templates.md))
+6. **If Discord refuses without adequate reasons, or doesn't answer within the deadline, complain to your data protection authority.** A refusal or silence isn't the end of the road: it's the point where you can complain, and Discord's replies become your evidence. It's free, and you can find your authority in the [EDPB's list of members](https://www.edpb.europa.eu/about-edpb/our-members_en). Writing to Discord's Data Protection Officer first is optional. ([Step 7](docs/07-deadlines-and-complaints.md), [templates](docs/11-templates.md))
 
 ## What to expect
 
@@ -66,8 +66,10 @@ If all this seems like a lot of work just to use a legal right, that's worth not
 | 11 | [Templates](docs/11-templates.md) | Writing to Discord's Data Protection Officer, a full access request, and complaining to an authority (EU and UK) |
 | 12 | [Deleted or banned accounts](docs/12-banned-accounts.md) | Getting your data and erasing your ordinary messages when your account is deleted or banned |
 | 13 | [When Discord doesn't really answer](docs/13-no-real-answer.md) | Silence, templates, vague answers and refusals without reasons: what each means, and when to stop chasing and complain |
+| 14 | [Which right do I use?](docs/14-which-right.md) | Matching what you want to the right GDPR right, and to the option on Discord's support form |
+| 15 | [Assessing a company's GDPR compliance](docs/15-gdpr-assessment.md) | A checklist for any company, and Discord assessed against it as of 16 December 2026 |
 
-Short notes for readers in other languages (Dutch, German, French, Italian, Spanish, Polish, Portuguese and Romanian) are on the [languages page](docs/languages.md).
+Short notes for readers in other languages (Danish, Dutch, Finnish, French, German, Irish, Italian, Norwegian, Polish, Portuguese, Romanian, Spanish and Swedish) are on the [languages page](docs/languages.md).
 
 The helper script is in [`scripts/`](scripts/). It uses plain Python, reads your package without changing it, and doesn't connect to anything.
 
