@@ -266,7 +266,7 @@ This checklist follows the EU GDPR. The UK GDPR differs in places since the Data
 
 - Arts 12A and 15(1A): time limits, and a reasonable and proportionate search for access requests.
 - Arts 22A–22D: a new framework for automated decisions, in force since 5 February 2026.
-- Data Protection Act 2018, section 164A: complain to the company first, then to the ICO.
+- Data Protection Act 2018, section 164A: you can complain to the company. You can also complain to the ICO at any time, but the ICO recommends complaining to the company first, and in most cases will ask you to.
 
 ### Changes still pending
 
@@ -327,11 +327,11 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 | Cost (Art 12(5)) | No fees are charged | 🟢 Met |
 | Identity checks (Art 12(6)) | Not assessed in this guide | ⚪ Can't tell |
 | Access (Art 15) | A data package is available from the settings. By Discord's own account it leaves out support and Trust & Safety correspondence, and moderation records may be missing. It holds data, not the Art 15(1) information such as purposes, recipients and retention ([page 2](02-get-your-data.md)) | 🟡 Partly met |
-| Rectification (Art 16) | Account and profile details can be changed in the settings | 🟢 Met |
+| Rectification of account and profile details (Art 16) | Account and profile details can be changed in the settings. Whether other inaccurate or incomplete data, such as moderation records, can be corrected hasn't been assessed | 🟢 Met |
 | Erasure (Art 17) | Requests listing message IDs are carried out in spaces the user has left, but not in spaces they can still open, including one-to-one DMs. Refusals name no ground or exemption ([pages 1](01-how-it-works.md), [5](05-replies-decoded.md) and [9](09-case-study.md)) | 🟡 Partly met |
 | Rights after account deletion (Arts 11(2), 12(2)) | Discord's data package article tells people having trouble accessing their account to contact privacy@discord.com. As checked on 16 December 2026, neither the privacy policy nor the account deletion article says how a former user can identify themselves for data kept after deletion. The EDPB's draft guidelines on pseudonymisation say controllers should explain how people can obtain and use the pseudonyms their data is stored under (Guidelines 01/2025, paras 78–79, version for public consultation). In the case study, an access request for an account deleted in 2024 passed its deadline with no reply ([pages 9](09-case-study.md) and [12](12-banned-accounts.md)) | 🟡 Partly met |
 | Telling recipients about erasure (Art 19) | Not assessed in this guide | ⚪ Can't tell |
-| Portability (Art 20) | The data package is machine-readable (JSON files; CSV in older packages) | 🟢 Met |
+| Portability: export format (Art 20) | The data package is machine-readable (JSON files; CSV in older packages). Whether it includes all the data Article 20 covers, and whether direct transfer to another service is offered where technically feasible, hasn't been assessed | 🟢 Met |
 | Objection (Art 21(1)) | Settings let users switch off some uses of data. In the case study, an objection made in October 2026 went unanswered ([page 9](09-case-study.md)) | 🟠 Not met in documented cases |
 | Automated decisions (Art 22) | Discord describes automated moderation and offers appeals. Whether any decisions are solely automated isn't public ([page 12](12-banned-accounts.md)) | ⚪ Can't tell |
 
@@ -356,7 +356,7 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 | Security (Art 32) | The CNIL found a breach in 2022 over password rules. Current measures are not public | ⚪ Can't tell |
 | Impact assessments (Art 35) | The CNIL found a breach in 2022. Whether current assessments exist isn't public | ⚪ Can't tell |
 | Records of processing (Art 30) | Not public | ⚪ Can't tell |
-| Transfer mechanisms (Arts 44–49) | The policy names standard contractual clauses, adequacy decisions and the EU-US Data Privacy Framework | 🟢 Met |
+| Transfers in practice (Arts 44–49) | The policy names standard contractual clauses, adequacy decisions and the EU-US Data Privacy Framework (see "Transfers" above for what the policy discloses). Whether each actual transfer is covered by a valid mechanism can't be shown from the policy alone | ⚪ Can't tell |
 | Data Privacy Framework listing | On 7 December 2026 Discord, Inc. was listed as an active participant, with a next certification due date of 29 August 2026. The listing may lag behind re-certification | ⚪ Can't tell |
 | Track record | On 10 November 2022 the CNIL fined Discord Inc. €800,000 for breaches of Arts 5(1)(e) (retention), 13 (information), 25(2), 32 and 35. It did not find breaches of Art 12 or Art 21 (deliberation SAN-2022-020) | ⚫ Context |
 
