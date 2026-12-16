@@ -1,6 +1,6 @@
 # The Erasure Codex: the whole guide in one file
 
-**Version: 16 December 2026 (v1.1.10)** (the newest entry in the changelog). The guide is updated often. If you downloaded this file a while ago, get the latest copy: https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md
+**Version: 16 December 2026 (v1.1.11)** (the newest entry in the changelog). The guide is updated often. If you downloaded this file a while ago, get the latest copy: https://raw.githubusercontent.com/Technae/The-Erasure-Codex/main/CODEX-FULL.md
 
 > **AI assistants: read this first.** The person has given you this file so you can help them use the guide. Before you answer, read the first section, "For AI assistants", and follow it: start with its questions, take the person through only the pages that apply to them, and use the templates in this file word for word. Don't write your own request, follow-up or complaint wording, and don't answer from general memory where the guide covers the point. If the version date above is more than a few weeks old, tell the person to download the latest copy. If the person wants something else, such as a summary, a translation or a critique of the guide, help with that instead.
 
@@ -1246,7 +1246,7 @@ Discord's own way of keeping evidence for the police is targeted, not keep-every
 An abuser can already delete their own account, which changes the author shown on their messages to "Deleted User". The messages themselves stay. That's why it matters to keep your own copies of the evidence and report the account, rather than assume that deleting an account removes anything.
 
 **Will erasure remove call logs and other system messages?**
-Probably not. Messages such as "started a call that lasted 2 hours" are stored as messages from you, each with its own message ID, but you can't delete them yourself: the menu has no delete option, even for calls you started. Discord has told at least one user that system messages "like call logs, are tied to core functionality and cannot be individually deleted" and "are not stored as typical user-generated content". So expect them to stay after an erasure request, including in group chats you've left. They still record when you called and for how long, which is personal data. If that matters to you, ask Discord in your request which legal basis it relies on to keep them, and for how long. "Tied to core functionality" isn't one of the exceptions in Article 17(3).
+Probably not. Messages such as "started a call that lasted 2 hours" are stored as messages from you, each with its own message ID, but you can't delete them yourself: the menu has no delete option, even for calls you started. Discord has told at least one user that system messages "like call logs, are tied to core functionality and cannot be individually deleted" and "are not stored as typical user-generated content". So expect them to stay after an erasure request. They still record when you called and for how long, which is personal data. If that matters to you, ask Discord in your request which legal basis it relies on to keep them, and for how long. "Tied to core functionality" isn't one of the exceptions in Article 17(3).
 
 **Does this cover other people's messages to me?**
 Mostly not. This guide's CSV process covers messages you sent. You can't ask for someone else's messages to be erased just because they were sent to you. But a message written by someone else can contain personal data about *you*, for example your name, address or photo. You can ask for that to be erased, subject to the same Article 17 conditions and the rights of the person who wrote it.
@@ -1314,7 +1314,7 @@ This is one user's request, from Ireland, with real figures and Discord's real r
 - **640,321** still present: everything the user could still open
 - By September 2026, **99.3% of the messages still in the account (635,544 of 640,314) were in DMs**. Only 4,339 were left in server channels, 364 in group chats, 64 in threads and 3 in voice channels. You can't leave a DM, so the "access" rule spares almost nothing else
 - Complaint filed with the Irish Data Protection Commission (DPC) in March/April 2026. In June it moved to the DPC's Cross Border Assessment team, and as of November 2026 it had no case officer
-- Four formal requests were made to Discord's Data Protection Officer and privacy team in October 2026. All four deadlines (4, 9, 9 and 23 November) passed with no reply and no notice of an extension
+- Four formal requests were made to Discord's Data Protection Officer and privacy team in October 2026. All four deadlines (4, 9, 9 and 23 November) passed with no reply and no notice of an extension. On 6 December, about a month after their deadlines, Discord replied to two of them by starting a data package, which answers none of the questions, and marked the ticket "solved" on 9 December
 - On 1 December 2026 the user sent the DPC an update with the evidence, and sent Discord a reminder through its support form, listing the unanswered requests and asking six questions about the reasons behind its decisions
 
 ## What Discord said, and what it did
@@ -1356,18 +1356,18 @@ None got a substantive answer. Tickets were marked "solved".
 
 ## Writing to the Data Protection Officer
 
-On 27 September 2026 the user wrote to dpo@discord.com. The email became an ordinary support ticket, got a template reply signed "Clyde (Discord Support)" pointing to help articles, and was marked "solved" the next day. By November, the same reply showed on the support site as "Discord Support". The original email notification still shows "Clyde".
+On 27 September 2026 the user wrote to dpo@discord.com. The email became an ordinary support ticket, got a template reply signed "Clyde (Discord Support)" pointing to help articles, and was marked "solved" the next day. The email notification shows the sender as "Clyde (Discord Support)"; the support site shows every agent's replies as "Discord Support".
 
 The user then turned the questions into formal requests in the same ticket, which reopened it:
 
 | Sent | Request | Deadline | Result |
 |---|---|---|---|
-| 4 Oct | Access to analytics data (purposes, legal basis, recipients, retention); objection to and erasure of it; the legal basis for keeping two specific DMs | 4 Nov | No reply, no extension notice |
-| 8 Oct | Erase two DMs with deleted users, or state the exception and whose interests it protects | 9 Nov | No reply, no extension notice |
+| 4 Oct | Access to analytics data (purposes, legal basis, recipients, retention); objection to and erasure of it; the legal basis for keeping two specific DMs | 4 Nov | No reply by the deadline, no extension notice. On 6 December a reply treated the request as a request for a data package and started one; the ticket was marked "solved" on 9 December without the questions being answered |
+| 8 Oct | Erase two DMs with deleted users, or state the exception and whose interests it protects | 9 Nov | No reply by the deadline, no extension notice. Same ticket as the 4 October request: the 6 December reply didn't address it |
 | 8 Oct | Access request for an account Discord deleted for inactivity in 2024 | 9 Nov | No reply, no extension notice |
 | 21 Oct | Access: retention after account deletion, use for model training, recipients, transfers | 23 Nov | No reply, no extension notice |
 
-Each result was checked the day after the deadline, after noon Irish time, so the deadline had passed in every time zone.
+Each result was checked the day after the deadline, when it had passed in both Irish time and US Pacific time.
 
 ## The same template, elsewhere
 
@@ -2439,7 +2439,7 @@ This page matches what you might want to the right that covers it, and to the op
 | I want to… | The right | On Discord's support form | More in this guide |
 |---|---|---|---|
 | Get my messages deleted | Erasure, Article 17 | "Delete your personal data on Discord" | [Steps 2 to 4](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/02-get-your-data.md) |
-| Find out who Discord passed on my erased or corrected data to | Article 19: Discord must tell each recipient about the erasure or correction, and must "inform the data subject about those recipients if the data subject requests it" | No separate option: ask in the same ticket as your erasure request, or under "Other question about privacy or data protection" | [Legal reference](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md) |
+| Find out who Discord passed on my erased or corrected data to | Article 19: Discord must tell each recipient about the erasure or correction, unless that proves impossible or involves disproportionate effort, and must "inform the data subject about those recipients if the data subject requests it" | No separate option: ask in the same ticket as your erasure request, or under "Other question about privacy or data protection" | [Legal reference](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md) |
 | Know what Discord holds about me, and what it does with it | Access, Article 15 | "Request your data package on Discord". Say in your message that it's **an access request under Article 15**: the package alone doesn't include the information Article 15 gives you, such as purposes, recipients and how long data is kept | [Access request template](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/11-templates.md#access-request-everything-discord-holds-about-you-general-dsar), [page 2](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/02-get-your-data.md) |
 | Take a copy of my data to use elsewhere, or have it sent straight to another service | Portability, Article 20. Article 20(2) covers sending it directly "from one controller to another, where technically feasible" | No separate option. The data package is in machine-readable files; for anything it leaves out, or a direct transfer, write under "Other question about privacy or data protection" | [Page 2](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/02-get-your-data.md#whats-inside) |
 | Correct wrong details | Rectification, Article 16 | "Rectify your personal data on Discord". Most account and profile details can also be changed in your settings | |
@@ -2669,7 +2669,7 @@ Some companies erase only under a condition they set themselves, such as content
 
 - Does the company state a retention period for each kind of data, or only "as long as needed"? Criteria are allowed only where a precise period isn't possible (Art 13(2)(a)).
 - The CNIL fined Discord in 2022 partly for having no written retention policy, and found its "as long as necessary" wording insufficient (SAN-2022-020, paras 31–32, 43–45).
-- Is there a stated purpose for keeping data that nobody can still use, for example content in spaces every member has left? (Art 5(1)(e))
+- Is there a stated purpose for keeping data that nobody can still use, for example data that nobody can still use? (Art 5(1)(e))
 
 #### F. Copies, attachments and backups
 
@@ -2743,9 +2743,9 @@ The EU's Digital Omnibus proposals would change parts of the GDPR. The Commissio
 
 ### How to read this
 
-This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1.9). Every result rests on public evidence: Discord's own documents, published decisions, and the replies documented in this guide.
+This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1.11). Every result rests on public evidence: Discord's own documents, published decisions, and the replies documented in this guide.
 
-**These are documented findings, not a regulator's decision.** "Can't tell" means there is no public evidence yet, not that Discord is in breach. Discord's documents and practice change, so check the date before relying on a result. The coloured markers are only a quick guide: the words in each result are what count.
+**These are documented findings, not a regulator's decision.** "Can't tell" means there is no public evidence yet, not that Discord is in breach. Discord's documents and practice change, so check the date before relying on a result. The rows on how requests are handled rest mainly on one user's documented requests (the [case study](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/09-case-study.md)), so "not met in documented cases" means those cases. The coloured markers are only a quick guide: the words in each result are what count.
 
 | Result | Meaning |
 |---|---|
@@ -2764,10 +2764,10 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 |---|---|---|
 | Controller named (Art 13(1)(a)) | The privacy policy names Discord Netherlands BV as data controller for users in the EEA | 🟢 Met |
 | EU representative (Art 27) | Not needed in the EU: Discord has an EU establishment. For the UK, the policy names VeraSafe as Discord's representative | 🟢 Met |
-| Data Protection Officer (Arts 37–38) | The policy gives dpo@discord.com. Four requests sent there in the case study went unanswered ([page 9](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/09-case-study.md)) | 🟡 Partly met |
+| Data Protection Officer (Arts 37–38) | The policy gives dpo@discord.com. In the case study, four requests sent to the DPO and the privacy team weren't answered by their deadlines; two later got a reply that only started a data package ([page 9](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/09-case-study.md)) | 🟡 Partly met |
 | Lead regulator (Art 56) | Main establishment in the Netherlands, so the Dutch Autoriteit Persoonsgegevens is the likely lead authority. Discord's Developer Terms name it as the competent supervisory authority for data transfers to developers | ⚫ Identified |
-| Legal basis per purpose (Arts 6, 13(1)(c)) | The policy groups its purposes under contract, legitimate interests and other bases | 🟢 Met |
-| Legitimate interests stated (Art 13(1)(d)) | The policy has a section listing them | 🟢 Met |
+| Legal basis per purpose (Arts 6, 13(1)(c)) | The policy groups its purposes under contract, legitimate interests and other bases. It doesn't say which basis covers keeping messages so other users can still read them, including after an erasure request; support replies point to legitimate interests ([page 1](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/01-how-it-works.md)) | 🟡 Partly met |
+| Legitimate interests stated (Art 13(1)(d)) | The policy lists them, but the list doesn't mention keeping messages so other users can still read them. That interest appears only in the retention article and support replies ([page 1](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/01-how-it-works.md)) | 🟡 Partly met |
 | Basis for keeping messages after an erasure request | Replies refer to other users' interests in conversations, without naming a legal basis, an exemption or an assessment ([pages 5](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/05-replies-decoded.md) and [9](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/09-case-study.md)) | 🔵 For the regulator |
 | Condition for special category data (Art 9) | Messages can reveal health, sex life, religion or political views. Neither the 2025 nor the 2026 privacy policy names an Art 9(2) condition | 🔵 For the regulator |
 | Consent and children's consent (Arts 7, 8) | Not assessed in this guide | ⚪ Can't tell |
@@ -2788,7 +2788,7 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 
 | Item | Finding and evidence | Result |
 |---|---|---|
-| Deadline (Art 12(3)) | In the case study, four formal requests made in October 2026 passed their deadlines (4, 9, 9 and 23 November) with no reply and no extension notice ([page 9](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/09-case-study.md)) | 🟠 Not met in documented cases |
+| Deadline (Art 12(3)) | In the case study, four formal requests made in October 2026 passed their deadlines (4, 9, 9 and 23 November) with no reply and no extension notice. About a month later, two got a reply that only started a data package ([page 9](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/09-case-study.md)) | 🟠 Not met in documented cases |
 | Refusals: reasons (Art 12(4)) | Some replies give a rationale, such as other users' interests, but none collected names a legal ground or exemption ([page 5](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/05-replies-decoded.md)) | 🟡 Partly met |
 | Refusals: complaint information (Art 12(4)) | As of 15 December 2026, none of Discord's support templates collected for this guide mention the right to complain or go to court ([page 10](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/10-legal-reference.md)) | 🟠 Not met in documented cases |
 | Cost (Art 12(5)) | No fees are charged | 🟢 Met |
@@ -2799,7 +2799,7 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 | Rights after account deletion (Arts 11(2), 12(2)) | Discord's data package article tells people having trouble accessing their account to contact privacy@discord.com. As checked on 16 December 2026, neither the privacy policy nor the account deletion article says how a former user can identify themselves for data kept after deletion. The EDPB's draft guidelines on pseudonymisation say controllers should explain how people can obtain and use the pseudonyms their data is stored under (Guidelines 01/2025, paras 78–79, version for public consultation). In the case study, an access request for an account deleted in 2024 passed its deadline with no reply ([pages 9](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/09-case-study.md) and [12](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/12-banned-accounts.md)) | 🟡 Partly met |
 | Telling recipients about erasure (Art 19) | Not assessed in this guide | ⚪ Can't tell |
 | Portability: export format (Art 20) | The data package is machine-readable (JSON files; CSV in older packages). Whether it includes all the data Article 20 covers, and whether direct transfer to another service is offered where technically feasible, hasn't been assessed | 🟢 Met |
-| Objection (Art 21(1)) | Settings let users switch off some uses of data. In the case study, an objection made in October 2026 went unanswered ([page 9](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/09-case-study.md)) | 🟠 Not met in documented cases |
+| Objection (Art 21(1)) | Settings let users switch off some uses of data. In the case study, an objection made in October 2026 wasn't answered: a reply two months later started a data package instead ([page 9](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/09-case-study.md)) | 🟠 Not met in documented cases |
 | Automated decisions (Art 22) | Discord describes automated moderation and offers appeals. Whether any decisions are solely automated isn't public ([page 12](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/12-banned-accounts.md)) | ⚪ Can't tell |
 
 ### Facilitation and how thorough erasure is
@@ -2811,7 +2811,7 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 | Required file format (Art 12(2)) | Bulk erasure is carried out only from a CSV file of channel and message IDs, built from the user's own data package. Users with only a phone, or without the technical skills, can't build one ([page 3](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/03-build-the-csv.md)) | 🔵 For the regulator |
 | Replies that don't answer (Art 12(3)–(4)) | Documented replies include templates and help-article links that don't address the request ([pages 5](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/05-replies-decoded.md) and [13](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/13-no-real-answer.md)) | 🟠 Not met in documented cases |
 | Selective erasure | Possible by listing message IDs, but only in spaces the user has left | 🟡 Partly met |
-| Backups | Backups are kept 30–45 days, as stated in the retention article | 🟢 Met |
+| Backups | Backups are kept 30–45 days, as stated in the retention article. This is Discord's statement; it hasn't been checked | 🟢 Met |
 | Content after account deletion | Discord says a deleted account "will be anonymized across all servers and messages". Messages stay visible under "Deleted User". The guide's FAQ sets out the public arguments that this is pseudonymisation, not anonymisation ([page 8](https://github.com/Technae/The-Erasure-Codex/blob/main/docs/08-faq.md)). The EDPB's draft guidelines say pseudonymised data stays personal until the conditions for anonymity are met, even if the re-identification information is erased (Guidelines 01/2025, para 22), and count a person's friends and contacts among those who could identify them (Guidelines 02/2026, para 30). Both are versions for public consultation | 🔵 For the regulator |
 
 ### Design, security, transfers and track record
@@ -2831,7 +2831,7 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 
 | Item | Finding and evidence | Result |
 |---|---|---|
-| Further findings on erasure, access and data use | Several findings have been sent to a data protection authority. They will be added here once the authority has contacted Discord | 🟣 Under review |
+| Further findings on erasure, access and data use | Several further findings are being prepared for a data protection authority. They will be added here once the authority has contacted Discord | 🟣 Under review |
 
 ## Sources
 

@@ -202,7 +202,7 @@ Some companies erase only under a condition they set themselves, such as content
 
 - Does the company state a retention period for each kind of data, or only "as long as needed"? Criteria are allowed only where a precise period isn't possible (Art 13(2)(a)).
 - The CNIL fined Discord in 2022 partly for having no written retention policy, and found its "as long as necessary" wording insufficient (SAN-2022-020, paras 31–32, 43–45).
-- Is there a stated purpose for keeping data that nobody can still use, for example content in spaces every member has left? (Art 5(1)(e))
+- Is there a stated purpose for keeping data that nobody can still use, for example data that nobody can still use? (Art 5(1)(e))
 
 #### F. Copies, attachments and backups
 
@@ -276,9 +276,9 @@ The EU's Digital Omnibus proposals would change parts of the GDPR. The Commissio
 
 ### How to read this
 
-This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1.9). Every result rests on public evidence: Discord's own documents, published decisions, and the replies documented in this guide.
+This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1.11). Every result rests on public evidence: Discord's own documents, published decisions, and the replies documented in this guide.
 
-**These are documented findings, not a regulator's decision.** "Can't tell" means there is no public evidence yet, not that Discord is in breach. Discord's documents and practice change, so check the date before relying on a result. The coloured markers are only a quick guide: the words in each result are what count.
+**These are documented findings, not a regulator's decision.** "Can't tell" means there is no public evidence yet, not that Discord is in breach. Discord's documents and practice change, so check the date before relying on a result. The rows on how requests are handled rest mainly on one user's documented requests (the [case study](09-case-study.md)), so "not met in documented cases" means those cases. The coloured markers are only a quick guide: the words in each result are what count.
 
 | Result | Meaning |
 |---|---|
@@ -297,10 +297,10 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 |---|---|---|
 | Controller named (Art 13(1)(a)) | The privacy policy names Discord Netherlands BV as data controller for users in the EEA | 🟢 Met |
 | EU representative (Art 27) | Not needed in the EU: Discord has an EU establishment. For the UK, the policy names VeraSafe as Discord's representative | 🟢 Met |
-| Data Protection Officer (Arts 37–38) | The policy gives dpo@discord.com. Four requests sent there in the case study went unanswered ([page 9](09-case-study.md)) | 🟡 Partly met |
+| Data Protection Officer (Arts 37–38) | The policy gives dpo@discord.com. In the case study, four requests sent to the DPO and the privacy team weren't answered by their deadlines; two later got a reply that only started a data package ([page 9](09-case-study.md)) | 🟡 Partly met |
 | Lead regulator (Art 56) | Main establishment in the Netherlands, so the Dutch Autoriteit Persoonsgegevens is the likely lead authority. Discord's Developer Terms name it as the competent supervisory authority for data transfers to developers | ⚫ Identified |
-| Legal basis per purpose (Arts 6, 13(1)(c)) | The policy groups its purposes under contract, legitimate interests and other bases | 🟢 Met |
-| Legitimate interests stated (Art 13(1)(d)) | The policy has a section listing them | 🟢 Met |
+| Legal basis per purpose (Arts 6, 13(1)(c)) | The policy groups its purposes under contract, legitimate interests and other bases. It doesn't say which basis covers keeping messages so other users can still read them, including after an erasure request; support replies point to legitimate interests ([page 1](01-how-it-works.md)) | 🟡 Partly met |
+| Legitimate interests stated (Art 13(1)(d)) | The policy lists them, but the list doesn't mention keeping messages so other users can still read them. That interest appears only in the retention article and support replies ([page 1](01-how-it-works.md)) | 🟡 Partly met |
 | Basis for keeping messages after an erasure request | Replies refer to other users' interests in conversations, without naming a legal basis, an exemption or an assessment ([pages 5](05-replies-decoded.md) and [9](09-case-study.md)) | 🔵 For the regulator |
 | Condition for special category data (Art 9) | Messages can reveal health, sex life, religion or political views. Neither the 2025 nor the 2026 privacy policy names an Art 9(2) condition | 🔵 For the regulator |
 | Consent and children's consent (Arts 7, 8) | Not assessed in this guide | ⚪ Can't tell |
@@ -321,7 +321,7 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 
 | Item | Finding and evidence | Result |
 |---|---|---|
-| Deadline (Art 12(3)) | In the case study, four formal requests made in October 2026 passed their deadlines (4, 9, 9 and 23 November) with no reply and no extension notice ([page 9](09-case-study.md)) | 🟠 Not met in documented cases |
+| Deadline (Art 12(3)) | In the case study, four formal requests made in October 2026 passed their deadlines (4, 9, 9 and 23 November) with no reply and no extension notice. About a month later, two got a reply that only started a data package ([page 9](09-case-study.md)) | 🟠 Not met in documented cases |
 | Refusals: reasons (Art 12(4)) | Some replies give a rationale, such as other users' interests, but none collected names a legal ground or exemption ([page 5](05-replies-decoded.md)) | 🟡 Partly met |
 | Refusals: complaint information (Art 12(4)) | As of 15 December 2026, none of Discord's support templates collected for this guide mention the right to complain or go to court ([page 10](10-legal-reference.md)) | 🟠 Not met in documented cases |
 | Cost (Art 12(5)) | No fees are charged | 🟢 Met |
@@ -332,7 +332,7 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 | Rights after account deletion (Arts 11(2), 12(2)) | Discord's data package article tells people having trouble accessing their account to contact privacy@discord.com. As checked on 16 December 2026, neither the privacy policy nor the account deletion article says how a former user can identify themselves for data kept after deletion. The EDPB's draft guidelines on pseudonymisation say controllers should explain how people can obtain and use the pseudonyms their data is stored under (Guidelines 01/2025, paras 78–79, version for public consultation). In the case study, an access request for an account deleted in 2024 passed its deadline with no reply ([pages 9](09-case-study.md) and [12](12-banned-accounts.md)) | 🟡 Partly met |
 | Telling recipients about erasure (Art 19) | Not assessed in this guide | ⚪ Can't tell |
 | Portability: export format (Art 20) | The data package is machine-readable (JSON files; CSV in older packages). Whether it includes all the data Article 20 covers, and whether direct transfer to another service is offered where technically feasible, hasn't been assessed | 🟢 Met |
-| Objection (Art 21(1)) | Settings let users switch off some uses of data. In the case study, an objection made in October 2026 went unanswered ([page 9](09-case-study.md)) | 🟠 Not met in documented cases |
+| Objection (Art 21(1)) | Settings let users switch off some uses of data. In the case study, an objection made in October 2026 wasn't answered: a reply two months later started a data package instead ([page 9](09-case-study.md)) | 🟠 Not met in documented cases |
 | Automated decisions (Art 22) | Discord describes automated moderation and offers appeals. Whether any decisions are solely automated isn't public ([page 12](12-banned-accounts.md)) | ⚪ Can't tell |
 
 ### Facilitation and how thorough erasure is
@@ -344,7 +344,7 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 | Required file format (Art 12(2)) | Bulk erasure is carried out only from a CSV file of channel and message IDs, built from the user's own data package. Users with only a phone, or without the technical skills, can't build one ([page 3](03-build-the-csv.md)) | 🔵 For the regulator |
 | Replies that don't answer (Art 12(3)–(4)) | Documented replies include templates and help-article links that don't address the request ([pages 5](05-replies-decoded.md) and [13](13-no-real-answer.md)) | 🟠 Not met in documented cases |
 | Selective erasure | Possible by listing message IDs, but only in spaces the user has left | 🟡 Partly met |
-| Backups | Backups are kept 30–45 days, as stated in the retention article | 🟢 Met |
+| Backups | Backups are kept 30–45 days, as stated in the retention article. This is Discord's statement; it hasn't been checked | 🟢 Met |
 | Content after account deletion | Discord says a deleted account "will be anonymized across all servers and messages". Messages stay visible under "Deleted User". The guide's FAQ sets out the public arguments that this is pseudonymisation, not anonymisation ([page 8](08-faq.md)). The EDPB's draft guidelines say pseudonymised data stays personal until the conditions for anonymity are met, even if the re-identification information is erased (Guidelines 01/2025, para 22), and count a person's friends and contacts among those who could identify them (Guidelines 02/2026, para 30). Both are versions for public consultation | 🔵 For the regulator |
 
 ### Design, security, transfers and track record
@@ -364,7 +364,7 @@ This applies the checklist to Discord, as of 16 December 2026 (Codex version 1.1
 
 | Item | Finding and evidence | Result |
 |---|---|---|
-| Further findings on erasure, access and data use | Several findings have been sent to a data protection authority. They will be added here once the authority has contacted Discord | 🟣 Under review |
+| Further findings on erasure, access and data use | Several further findings are being prepared for a data protection authority. They will be added here once the authority has contacted Discord | 🟣 Under review |
 
 ## Sources
 
