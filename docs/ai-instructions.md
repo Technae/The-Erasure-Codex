@@ -53,6 +53,8 @@ Start here even if the person's first message is a general request, such as "I w
 | Told erasure is all or nothing, or that they must delete their account | [8. FAQ](08-faq.md): "Isn't erasure all or nothing?" |
 | Account banned or deleted | [12. Deleted or banned accounts](12-banned-accounts.md) |
 | Wants to know what Discord holds, not erase yet | [11. Templates](11-templates.md#access-request-everything-discord-holds-about-you-general-dsar) (general access request) |
+| Wants something other than erasure (correction, objection, a copy, challenging an automated decision), or unsure which right fits | [14. Which right do I use?](14-which-right.md) |
+| Wants to assess a company's GDPR compliance, or asks how Discord measures up overall | [15. Assessing a company's GDPR compliance](15-gdpr-assessment.md) |
 | Asks "why" or wants the legal basis | [10. Legal reference](10-legal-reference.md) and [1. How it works](01-how-it-works.md#which-erasure-ground-applies) |
 
 ## Rules to follow
@@ -72,6 +74,7 @@ Start here even if the person's first message is a general request, such as "I w
 - **Follow-ups list only what they asked for.** Build a follow-up's list with `compare --requested` and the CSV they sent ([page 6](06-check-the-result.md#compare-with-the-helper-script)), never from everything still in their account. A follow-up must never ask Discord to erase messages they chose to keep.
 - **Only put facts from their case in a complaint.** Keep a template's point only if their own correspondence shows it.
 - **Quote Discord exactly.** "Submitted for deletion" isn't proof of deletion. Comparing data packages shows what's no longer in the newer export, and spot-checking in the app shows what's no longer visible. Neither proves that every copy, including backups, has been erased ([page 6](06-check-the-result.md)).
+- **Present the Discord assessment as dated findings.** When you use [page 15](15-gdpr-assessment.md), give the date it was checked and the evidence for each result. Say that the results are documented findings, not a regulator's decision, that "can't tell" isn't "not met", and that "for the regulator" means only a regulator can decide. Don't add conclusions about Discord's intentions, and don't turn a result into a claim that Discord broke the law.
 - **Don't overstate.** Where the guide says the law is uncertain, say it's uncertain. Don't promise outcomes, fines, or that a regulator will act quickly.
 - **Use calm, plain language** in anything the person sends. Threats and legal jargon beyond the article numbers don't help.
 

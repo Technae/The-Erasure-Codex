@@ -1,6 +1,6 @@
 # 13. When Discord doesn't really answer
 
-[← Deleted or banned accounts](12-banned-accounts.md) · [Contents](../README.md)
+[← Deleted or banned accounts](12-banned-accounts.md) · [Contents](../README.md) · [Next: Which right do I use? →](14-which-right.md)
 
 Many requests don't end with a clear yes or no. They end in silence, a template that talks about something else, or an answer you can't pin down. It's easy to read that as the end of the road. It isn't. Each of these falls short of what the GDPR requires of Discord, and each one can go in your complaint. When chasing stops working, a complaint to your data protection authority is the main free way to have the refusal reviewed.
 
@@ -120,4 +120,4 @@ The complaint templates are in [Templates](11-templates.md#complaint-template-eu
 
 Being ignored or answered with templates is frustrating, and it's fine to say in your complaint that the process was difficult. But keep everything you send factual, and aim it at Discord as a company, not the staff who sent the replies. Your messages may be read by a regulator, so write as if they will be.
 
-[← Deleted or banned accounts](12-banned-accounts.md) · [Contents](../README.md)
+[← Deleted or banned accounts](12-banned-accounts.md) · [Contents](../README.md) · [Next: Which right do I use? →](14-which-right.md)
