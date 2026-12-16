@@ -8,6 +8,18 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
+## 16 December 2026 (v1.1.10)
+
+Corrections after an outside review of v1.1.9.
+
+### Changed
+- **UK complaints (pages 14 and 15):** now match page 7. You can complain to Discord under section 164A and to the ICO at any time; the ICO recommends going to Discord first and in most cases will ask you to. *Why:* both pages read as if complaining to Discord first were a legal requirement.
+- **Page 4, special category data:** explains that the "made public" exception (Article 9(2)(e)) is read strictly. It needs an explicit, clear choice to make the information accessible to the general public, made with full knowledge of the facts where there are visibility settings (C-252/21, paragraphs 77 and 82). Posting in a public server isn't enough by itself.
+- **FAQ, Discord's web features:** turning a setting off doesn't remove a Channel Message already sent or a summary already published; server admins can curate or turn off summaries.
+- **FAQ, "Won't erasure let abusers destroy evidence?":** clearer that deleting an account only changes the author shown to "Deleted User" and the messages stay, so keep your own evidence and report the account.
+- **Page 5:** "We don't offer" now describes a decision rather than "not a technical limit". Discord's bulk-deletion tools were built for other purposes; they show bulk deletion isn't impossible, not that any one system can be reused as it is. The 2017 limit on deleting old messages is described as a decision Discord made for a stated technical reason.
+- **Page 15, Discord assessment:** rectification and portability results are narrowed to what the evidence shows (account and profile details; the export format), with the rest marked as not assessed. "Transfer mechanisms" becomes "Transfers in practice", now "can't tell": the policy shows which mechanisms are used, not that every actual transfer is covered.
+
 ## 16 December 2026 (v1.1.9)
 
 ### Added

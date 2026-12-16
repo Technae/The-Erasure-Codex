@@ -188,7 +188,7 @@ If you keep any of them, please also tell me which condition under
 Article 9(2) you rely on.
 ```
 
-- **It's strongest for private conversations.** For messages you posted in large public servers, Discord could argue that you made the information public yourself (Article 9(2)(e)). DMs and small private groups are where this paragraph is strongest.
+- **It's strongest for private conversations.** For messages you posted in large public servers, Discord could argue that you made the information public yourself (Article 9(2)(e)). That exception is read strictly: it applies only where you intended, "explicitly and by a clear affirmative action", to make the information accessible to the general public, and where a service offers visibility settings, only if you chose with "full knowledge of the facts" ([C-252/21](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0252), 2023, paragraphs 77 and 82). Posting in a server that happens to be public isn't enough by itself. DMs and small private groups are where this paragraph is strongest.
 - **Only list messages that really reveal these things.** One doubtful message gives Discord an easy reason to dismiss the list. Say which categories, never what the messages say.
 - **Find them on your own computer.** Don't paste your messages into an online AI tool to sort them: they're the most private data in your package.
 - **It doesn't replace the main request.** The rest of your messages are still covered by the main CSV.
