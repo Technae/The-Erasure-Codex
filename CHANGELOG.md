@@ -8,6 +8,16 @@ Entries before 5 November 2026 were written up afterwards from the working notes
 
 ---
 
+## 16 December 2026 (v1.1.11)
+
+Corrections only, after a further review.
+
+### Changed
+- **Page 9, case study:** the two requests in the DPO ticket now show what happened after their deadlines: on 6 December a reply treated them as a request for a data package and started one, and the ticket was marked "solved" on 9 December without the questions being answered. The deadline check is described accurately (passed in both Irish time and US Pacific time). The sentence about the sender name now states the plain fact: the email shows "Clyde (Discord Support)", the support site shows every agent as "Discord Support".
+- **Page 15, Discord assessment:** "legal basis per purpose" and "legitimate interests stated" are now partly met, matching page 1: the policy doesn't say which basis covers keeping messages so other users can still read them, and its list of legitimate interests doesn't mention it. The DPO, deadline and objection rows reflect the 6 December reply. "How to read this" says the request-handling rows rest mainly on one user's documented requests. The backups row notes that it's Discord's statement. The "under review" row now says the further findings are being prepared, not sent. The version reference is updated.
+- **Page 14, Article 19:** adds the exception: recipients needn't be told where that proves impossible or involves disproportionate effort.
+- **FAQ, call records:** shortened to what Discord has said about them.
+
 ## 16 December 2026 (v1.1.10)
 
 Corrections after an outside review of v1.1.9.

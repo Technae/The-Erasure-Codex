@@ -11,7 +11,7 @@ This is one user's request, from Ireland, with real figures and Discord's real r
 - **640,321** still present: everything the user could still open
 - By September 2026, **99.3% of the messages still in the account (635,544 of 640,314) were in DMs**. Only 4,339 were left in server channels, 364 in group chats, 64 in threads and 3 in voice channels. You can't leave a DM, so the "access" rule spares almost nothing else
 - Complaint filed with the Irish Data Protection Commission (DPC) in March/April 2026. In June it moved to the DPC's Cross Border Assessment team, and as of November 2026 it had no case officer
-- Four formal requests were made to Discord's Data Protection Officer and privacy team in October 2026. All four deadlines (4, 9, 9 and 23 November) passed with no reply and no notice of an extension
+- Four formal requests were made to Discord's Data Protection Officer and privacy team in October 2026. All four deadlines (4, 9, 9 and 23 November) passed with no reply and no notice of an extension. On 6 December, about a month after their deadlines, Discord replied to two of them by starting a data package, which answers none of the questions, and marked the ticket "solved" on 9 December
 - On 1 December 2026 the user sent the DPC an update with the evidence, and sent Discord a reminder through its support form, listing the unanswered requests and asking six questions about the reasons behind its decisions
 
 ## What Discord said, and what it did
@@ -53,18 +53,18 @@ None got a substantive answer. Tickets were marked "solved".
 
 ## Writing to the Data Protection Officer
 
-On 27 September 2026 the user wrote to dpo@discord.com. The email became an ordinary support ticket, got a template reply signed "Clyde (Discord Support)" pointing to help articles, and was marked "solved" the next day. By November, the same reply showed on the support site as "Discord Support". The original email notification still shows "Clyde".
+On 27 September 2026 the user wrote to dpo@discord.com. The email became an ordinary support ticket, got a template reply signed "Clyde (Discord Support)" pointing to help articles, and was marked "solved" the next day. The email notification shows the sender as "Clyde (Discord Support)"; the support site shows every agent's replies as "Discord Support".
 
 The user then turned the questions into formal requests in the same ticket, which reopened it:
 
 | Sent | Request | Deadline | Result |
 |---|---|---|---|
-| 4 Oct | Access to analytics data (purposes, legal basis, recipients, retention); objection to and erasure of it; the legal basis for keeping two specific DMs | 4 Nov | No reply, no extension notice |
-| 8 Oct | Erase two DMs with deleted users, or state the exception and whose interests it protects | 9 Nov | No reply, no extension notice |
+| 4 Oct | Access to analytics data (purposes, legal basis, recipients, retention); objection to and erasure of it; the legal basis for keeping two specific DMs | 4 Nov | No reply by the deadline, no extension notice. On 6 December a reply treated the request as a request for a data package and started one; the ticket was marked "solved" on 9 December without the questions being answered |
+| 8 Oct | Erase two DMs with deleted users, or state the exception and whose interests it protects | 9 Nov | No reply by the deadline, no extension notice. Same ticket as the 4 October request: the 6 December reply didn't address it |
 | 8 Oct | Access request for an account Discord deleted for inactivity in 2024 | 9 Nov | No reply, no extension notice |
 | 21 Oct | Access: retention after account deletion, use for model training, recipients, transfers | 23 Nov | No reply, no extension notice |
 
-Each result was checked the day after the deadline, after noon Irish time, so the deadline had passed in every time zone.
+Each result was checked the day after the deadline, when it had passed in both Irish time and US Pacific time.
 
 ## The same template, elsewhere
 
